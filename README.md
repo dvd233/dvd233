@@ -96,7 +96,7 @@ Kept hook-created commits reachable after a failed checkout <a href="https://git
 
 </details>
 
-<p>📖 <a href="https://github.com/Tencent/WeKnora" title="Tencent/WeKnora"><img src="assets/project/tencent--weknora.svg" width="150" height="26" align="absmiddle" alt="Tencent/WeKnora"></a> &nbsp;<a href="https://github.com/Tencent/WeKnora" title="Upstream stars for Tencent/WeKnora"><kbd>⭐ <!--stars:Tencent/WeKnora-->38.6k<!--/stars--></kbd></a><br>
+<p>📖 <a href="https://github.com/Tencent/WeKnora" title="Tencent/WeKnora"><img src="assets/project/tencent--weknora.svg" width="150" height="26" align="absmiddle" alt="Tencent/WeKnora"></a> &nbsp;<a href="https://github.com/Tencent/WeKnora" title="Upstream stars for Tencent/WeKnora"><kbd>⭐ <!--stars:Tencent/WeKnora-->38.7k<!--/stars--></kbd></a><br>
 Fixed PDF text extraction that dropped all four values in a quantity column <a href="https://github.com/Tencent/WeKnora/pull/3228" title="Tencent/WeKnora#3228"><kbd>#3228</kbd></a>.</p>
 
 <details>
@@ -112,7 +112,7 @@ Fixed PDF text extraction that dropped all four values in a quantity column <a h
 
 </details>
 
-<p>🧠 <a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->43.1k<!--/stars--></kbd></a><br>
+<p>🧠 <a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->43.2k<!--/stars--></kbd></a><br>
 An AI-generated fix restored DeepSeek Harness memory injection with legacy replay support <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
 
 <details>
@@ -125,7 +125,7 @@ An AI-generated fix restored DeepSeek Harness memory injection with legacy repla
 
 </details>
 
-<p>🔍 <a href="https://github.com/alibaba/open-code-review" title="alibaba/open-code-review"><img src="assets/project/alibaba--open-code-review.svg" width="213" height="26" align="absmiddle" alt="alibaba/open-code-review"></a> &nbsp;<a href="https://github.com/alibaba/open-code-review" title="Upstream stars for alibaba/open-code-review"><kbd>⭐ <!--stars:alibaba/open-code-review-->57.7k<!--/stars--></kbd></a><br>
+<p>🔍 <a href="https://github.com/alibaba/open-code-review" title="alibaba/open-code-review"><img src="assets/project/alibaba--open-code-review.svg" width="213" height="26" align="absmiddle" alt="alibaba/open-code-review"></a> &nbsp;<a href="https://github.com/alibaba/open-code-review" title="Upstream stars for alibaba/open-code-review"><kbd>⭐ <!--stars:alibaba/open-code-review-->57.9k<!--/stars--></kbd></a><br>
 Kept interrupted writes from truncating existing reports <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
 
 <details>
@@ -155,7 +155,7 @@ Protected local edits when pushing to an explicit team branch <a href="https://g
 
 </details>
 
-<p>🤖 <a href="https://github.com/agentscope-ai/agentscope" title="agentscope-ai/agentscope"><img src="assets/project/agentscope-ai--agentscope.svg" width="207" height="26" align="absmiddle" alt="agentscope-ai/agentscope"></a> &nbsp;<a href="https://github.com/agentscope-ai/agentscope" title="Upstream stars for agentscope-ai/agentscope"><kbd>⭐ <!--stars:agentscope-ai/agentscope-->37.0k<!--/stars--></kbd></a><br>
+<p>🤖 <a href="https://github.com/agentscope-ai/agentscope" title="agentscope-ai/agentscope"><img src="assets/project/agentscope-ai--agentscope.svg" width="207" height="26" align="absmiddle" alt="agentscope-ai/agentscope"></a> &nbsp;<a href="https://github.com/agentscope-ai/agentscope" title="Upstream stars for agentscope-ai/agentscope"><kbd>⭐ <!--stars:agentscope-ai/agentscope-->37.1k<!--/stars--></kbd></a><br>
 Preserved tool data-block IDs when replay merged streamed Base64 chunks <a href="https://github.com/agentscope-ai/agentscope/pull/2551" title="agentscope-ai/agentscope#2551"><kbd>#2551</kbd></a>.</p>
 
 <details>
@@ -185,7 +185,7 @@ Emitted a stylesheet for every mini-program page sharing a CSS asset <a href="ht
 
 </details>
 
-<p>🧪 <a href="https://github.com/PKU-YuanGroup/OpenAI4S/pull/216" title="PKU-YuanGroup/OpenAI4S#216"><img src="assets/project/pku-yuangroup--openai4s.svg" width="240" height="26" align="absmiddle" alt="PKU-YuanGroup/OpenAI4S#216"></a> &nbsp;<a href="https://github.com/PKU-YuanGroup/OpenAI4S" title="Upstream stars for PKU-YuanGroup/OpenAI4S"><kbd>⭐ <!--stars:PKU-YuanGroup/OpenAI4S-->677<!--/stars--></kbd></a><br>
+<p>🧪 <a href="https://github.com/PKU-YuanGroup/OpenAI4S/pull/216" title="PKU-YuanGroup/OpenAI4S#216"><img src="assets/project/pku-yuangroup--openai4s.svg" width="240" height="26" align="absmiddle" alt="PKU-YuanGroup/OpenAI4S#216"></a> &nbsp;<a href="https://github.com/PKU-YuanGroup/OpenAI4S" title="Upstream stars for PKU-YuanGroup/OpenAI4S"><kbd>⭐ <!--stars:PKU-YuanGroup/OpenAI4S-->679<!--/stars--></kbd></a><br>
 Prevented stale execution-history responses from replacing newer cells through per-frame request ownership, with unit and browser regression coverage.</p>
 
 <p>📊 <a href="https://github.com/grafana/grafana-pathfinder-app" title="grafana/grafana-pathfinder-app"><img src="assets/project/grafana--grafana-pathfinder-app.svg" width="254" height="26" align="absmiddle" alt="grafana/grafana-pathfinder-app"></a> &nbsp;<a href="https://github.com/grafana/grafana-pathfinder-app" title="Upstream stars for grafana/grafana-pathfinder-app"><kbd>⭐ <!--stars:grafana/grafana-pathfinder-app-->24<!--/stars--></kbd></a><br>
@@ -250,7 +250,7 @@ Kept TreeSelect values in sync when users removed tags in all-value mode <a href
 
 </details>
 
-<p>🎚️ <a href="https://github.com/Tencent/tdesign-react/pull/4425" title="Tencent/tdesign-react#4425"><img src="assets/project/tencent--tdesign-react.svg" width="219" height="26" align="absmiddle" alt="Tencent/tdesign-react#4425"></a> &nbsp;<a href="https://github.com/Tencent/tdesign-react" title="Upstream stars for Tencent/tdesign-react"><kbd>⭐ <!--stars:Tencent/tdesign-react-->980<!--/stars--></kbd></a><br>
+<p>🎚️ <a href="https://github.com/Tencent/tdesign-react/pull/4425" title="Tencent/tdesign-react#4425"><img src="assets/project/tencent--tdesign-react.svg" width="219" height="26" align="absmiddle" alt="Tencent/tdesign-react#4425"></a> &nbsp;<a href="https://github.com/Tencent/tdesign-react" title="Upstream stars for Tencent/tdesign-react"><kbd>⭐ <!--stars:Tencent/tdesign-react-->981<!--/stars--></kbd></a><br>
 Restored two-handle Slider interactions for empty range values, preserving controlled behavior and scalar callbacks for explicit numeric inputs, with interaction regression tests.</p>
 
 <p>🧩 <a href="https://github.com/Tencent/wujie" title="Tencent/wujie"><img src="assets/project/tencent--wujie.svg" width="122" height="26" align="absmiddle" alt="Tencent/wujie"></a> &nbsp;<a href="https://github.com/Tencent/wujie" title="Upstream stars for Tencent/wujie"><kbd>⭐ <!--stars:Tencent/wujie-->5.1k<!--/stars--></kbd></a><br>
@@ -286,7 +286,7 @@ Stopped emitting empty package authors in SBOM documents.</p>
 <p>⚡ <a href="https://github.com/chakra-ui/chakra-ui/pull/10979" title="chakra-ui/chakra-ui#10979"><img src="assets/project/chakra-ui--chakra-ui.svg" width="207" height="26" align="absmiddle" alt="chakra-ui/chakra-ui#10979"></a> &nbsp;<a href="https://github.com/chakra-ui/chakra-ui" title="Upstream stars for chakra-ui/chakra-ui"><kbd>⭐ <!--stars:chakra-ui/chakra-ui-->40.8k<!--/stars--></kbd></a><br>
 Gave the file-upload delete trigger a proper disabled style.</p>
 
-<p>🐜 <a href="https://github.com/ant-design/ant-design/pull/59173" title="ant-design/ant-design#59173"><img src="assets/project/ant-design--ant-design.svg" width="226" height="26" align="absmiddle" alt="ant-design/ant-design#59173"></a> &nbsp;<a href="https://github.com/ant-design/ant-design" title="Upstream stars for ant-design/ant-design"><kbd>⭐ <!--stars:ant-design/ant-design-->100.4k<!--/stars--></kbd></a><br>
+<p>🐜 <a href="https://github.com/ant-design/ant-design/pull/59173" title="ant-design/ant-design#59173"><img src="assets/project/ant-design--ant-design.svg" width="226" height="26" align="absmiddle" alt="ant-design/ant-design#59173"></a> &nbsp;<a href="https://github.com/ant-design/ant-design" title="Upstream stars for ant-design/ant-design"><kbd>⭐ <!--stars:ant-design/ant-design-->100.5k<!--/stars--></kbd></a><br>
 Fixed the Chinese contribution guide to link the English locale list in its i18n step, so contributors update both locale lists.</p>
 
 <p>🗺️ <a href="https://github.com/open-city-ai/haidian" title="open-city-ai/haidian"><img src="assets/project/open-city-ai--haidian.svg" width="164" height="26" align="absmiddle" alt="open-city-ai/haidian"></a> &nbsp;<a href="https://github.com/open-city-ai/haidian" title="Upstream stars for open-city-ai/haidian"><kbd>⭐ <!--stars:open-city-ai/haidian-->419<!--/stars--></kbd></a><br>
@@ -418,72 +418,72 @@ Delivered a 41-file bilingual civic-data package for repository intake <a href="
 |:---|:---:|:---:|:---:|:---:|
 | [`grafana/grafana-pathfinder-app`](https://github.com/grafana/grafana-pathfinder-app) | 24 | 31 | 31 | 0 |
 | [`open-city-ai/haidian`](https://github.com/open-city-ai/haidian) | 419 | 28 | 27 | 0 |
-| [`Tencent/teamai-cli`](https://github.com/Tencent/teamai-cli) | 5986 | 11 | 9 | 0 |
-| [`PKU-YuanGroup/OpenAI4S`](https://github.com/PKU-YuanGroup/OpenAI4S) | 677 | 10 | 9 | 0 |
-| [`NervJS/taro`](https://github.com/NervJS/taro) | 37765 | 8 | 8 | 0 |
-| [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | 31068 | 12 | 8 | 2 |
-| [`Tencent/WeKnora`](https://github.com/Tencent/WeKnora) | 38587 | 11 | 6 | 2 |
-| [`alibaba/open-code-review`](https://github.com/alibaba/open-code-review) | 57678 | 6 | 5 | 0 |
+| [`Tencent/teamai-cli`](https://github.com/Tencent/teamai-cli) | 5995 | 11 | 9 | 0 |
+| [`PKU-YuanGroup/OpenAI4S`](https://github.com/PKU-YuanGroup/OpenAI4S) | 679 | 10 | 9 | 0 |
+| [`NervJS/taro`](https://github.com/NervJS/taro) | 37766 | 8 | 8 | 0 |
+| [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | 31099 | 12 | 8 | 2 |
+| [`Tencent/WeKnora`](https://github.com/Tencent/WeKnora) | 38680 | 11 | 6 | 2 |
+| [`alibaba/open-code-review`](https://github.com/alibaba/open-code-review) | 57900 | 6 | 5 | 0 |
 | [`Tencent/tdesign-vue-next`](https://github.com/Tencent/tdesign-vue-next) | 2210 | 5 | 4 | 1 |
 | [`michaelegner/architecture-intelligence-platform`](https://github.com/michaelegner/architecture-intelligence-platform) | 9 | 4 | 4 | 0 |
-| [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | 43104 | 5 | 3 | 1 |
-| [`alibaba/hooks`](https://github.com/alibaba/hooks) | 14986 | 4 | 3 | 1 |
+| [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | 43152 | 5 | 3 | 1 |
+| [`alibaba/hooks`](https://github.com/alibaba/hooks) | 14988 | 4 | 3 | 1 |
 | [`web-infra-dev/rsdoctor`](https://github.com/web-infra-dev/rsdoctor) | 1153 | 3 | 3 | 0 |
-| [`agentscope-ai/agentscope`](https://github.com/agentscope-ai/agentscope) | 37003 | 3 | 2 | 0 |
-| [`Tencent/omi`](https://github.com/Tencent/omi) | 13285 | 2 | 2 | 0 |
-| [`antvis/G2`](https://github.com/antvis/G2) | 12678 | 2 | 2 | 0 |
-| [`wxt-dev/wxt`](https://github.com/wxt-dev/wxt) | 10820 | 3 | 2 | 1 |
-| [`bytedance/xgplayer`](https://github.com/bytedance/xgplayer) | 9315 | 4 | 2 | 0 |
-| [`bytedance/flowgram.ai`](https://github.com/bytedance/flowgram.ai) | 8628 | 4 | 2 | 2 |
-| [`nuxt/ui`](https://github.com/nuxt/ui) | 7113 | 2 | 2 | 0 |
-| [`Tencent/wujie`](https://github.com/Tencent/wujie) | 5069 | 2 | 2 | 0 |
-| [`Tencent/cherry-markdown`](https://github.com/Tencent/cherry-markdown) | 4944 | 2 | 2 | 0 |
-| [`snapotter-hq/SnapOtter`](https://github.com/snapotter-hq/SnapOtter) | 3027 | 2 | 2 | 0 |
-| [`reticlehq/reticle`](https://github.com/reticlehq/reticle) | 1340 | 2 | 2 | 0 |
+| [`agentscope-ai/agentscope`](https://github.com/agentscope-ai/agentscope) | 37072 | 3 | 2 | 0 |
+| [`Tencent/omi`](https://github.com/Tencent/omi) | 13286 | 2 | 2 | 0 |
+| [`antvis/G2`](https://github.com/antvis/G2) | 12679 | 2 | 2 | 0 |
+| [`wxt-dev/wxt`](https://github.com/wxt-dev/wxt) | 10824 | 3 | 2 | 1 |
+| [`bytedance/xgplayer`](https://github.com/bytedance/xgplayer) | 9317 | 4 | 2 | 0 |
+| [`bytedance/flowgram.ai`](https://github.com/bytedance/flowgram.ai) | 8631 | 4 | 2 | 2 |
+| [`nuxt/ui`](https://github.com/nuxt/ui) | 7117 | 2 | 2 | 0 |
+| [`Tencent/wujie`](https://github.com/Tencent/wujie) | 5070 | 2 | 2 | 0 |
+| [`Tencent/cherry-markdown`](https://github.com/Tencent/cherry-markdown) | 4946 | 2 | 2 | 0 |
+| [`snapotter-hq/SnapOtter`](https://github.com/snapotter-hq/SnapOtter) | 3029 | 2 | 2 | 0 |
+| [`reticlehq/reticle`](https://github.com/reticlehq/reticle) | 1341 | 2 | 2 | 0 |
 | [`Tencent/tdesign-common`](https://github.com/Tencent/tdesign-common) | 195 | 2 | 2 | 0 |
-| [`ant-design/ant-design`](https://github.com/ant-design/ant-design) | 100448 | 1 | 1 | 0 |
+| [`ant-design/ant-design`](https://github.com/ant-design/ant-design) | 100465 | 1 | 1 | 0 |
 | [`mui/material-ui`](https://github.com/mui/material-ui) | 99435 | 1 | 1 | 0 |
-| [`storybookjs/storybook`](https://github.com/storybookjs/storybook) | 91838 | 4 | 1 | 0 |
-| [`cline/cline`](https://github.com/cline/cline) | 72029 | 1 | 1 | 0 |
-| [`chakra-ui/chakra-ui`](https://github.com/chakra-ui/chakra-ui) | 40764 | 1 | 1 | 0 |
-| [`CopilotKit/CopilotKit`](https://github.com/CopilotKit/CopilotKit) | 39081 | 1 | 1 | 0 |
-| [`pnpm/pnpm`](https://github.com/pnpm/pnpm) | 37201 | 2 | 1 | 0 |
-| [`mantinedev/mantine`](https://github.com/mantinedev/mantine) | 32049 | 1 | 1 | 0 |
-| [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31300 | 8 | 1 | 5 |
-| [`eslint/eslint`](https://github.com/eslint/eslint) | 27667 | 1 | 1 | 0 |
-| [`youzan/vant`](https://github.com/youzan/vant) | 24426 | 2 | 1 | 1 |
-| [`meta/lexical`](https://github.com/meta/lexical) | 24064 | 2 | 1 | 1 |
+| [`storybookjs/storybook`](https://github.com/storybookjs/storybook) | 91858 | 4 | 1 | 0 |
+| [`cline/cline`](https://github.com/cline/cline) | 72039 | 1 | 1 | 0 |
+| [`chakra-ui/chakra-ui`](https://github.com/chakra-ui/chakra-ui) | 40763 | 1 | 1 | 0 |
+| [`CopilotKit/CopilotKit`](https://github.com/CopilotKit/CopilotKit) | 39104 | 1 | 1 | 0 |
+| [`pnpm/pnpm`](https://github.com/pnpm/pnpm) | 37214 | 2 | 1 | 0 |
+| [`mantinedev/mantine`](https://github.com/mantinedev/mantine) | 32057 | 1 | 1 | 0 |
+| [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31321 | 8 | 1 | 5 |
+| [`eslint/eslint`](https://github.com/eslint/eslint) | 27668 | 1 | 1 | 0 |
+| [`youzan/vant`](https://github.com/youzan/vant) | 24425 | 2 | 1 | 1 |
+| [`meta/lexical`](https://github.com/meta/lexical) | 24067 | 2 | 1 | 1 |
 | [`camsong/You-Dont-Need-jQuery`](https://github.com/camsong/You-Dont-Need-jQuery) | 20123 | 1 | 1 | 0 |
 | [`eggjs/egg`](https://github.com/eggjs/egg) | 18988 | 1 | 1 | 0 |
-| [`baidu/amis`](https://github.com/baidu/amis) | 18888 | 3 | 1 | 2 |
+| [`baidu/amis`](https://github.com/baidu/amis) | 18889 | 3 | 1 | 2 |
 | [`langchain-ai/langchainjs`](https://github.com/langchain-ai/langchainjs) | 18380 | 2 | 1 | 1 |
-| [`antvis/G6`](https://github.com/antvis/G6) | 12409 | 3 | 1 | 2 |
-| [`Tencent/BrowserSkill`](https://github.com/Tencent/BrowserSkill) | 10860 | 1 | 1 | 0 |
-| [`DouyinFE/semi-design`](https://github.com/DouyinFE/semi-design) | 10505 | 2 | 1 | 1 |
-| [`gridstack/gridstack.js`](https://github.com/gridstack/gridstack.js) | 9267 | 1 | 1 | 0 |
-| [`dequelabs/axe-core`](https://github.com/dequelabs/axe-core) | 7944 | 1 | 1 | 0 |
-| [`Tencent/AI-Infra-Guard`](https://github.com/Tencent/AI-Infra-Guard) | 7825 | 1 | 1 | 0 |
-| [`antvis/Infographic`](https://github.com/antvis/Infographic) | 7205 | 2 | 1 | 1 |
-| [`kando-menu/kando`](https://github.com/kando-menu/kando) | 6716 | 1 | 1 | 0 |
-| [`conorbronsdon/avoid-ai-writing`](https://github.com/conorbronsdon/avoid-ai-writing) | 6470 | 1 | 1 | 0 |
-| [`callstack/agent-device`](https://github.com/callstack/agent-device) | 5588 | 1 | 1 | 0 |
-| [`microsoft/PyRIT`](https://github.com/microsoft/PyRIT) | 5234 | 1 | 1 | 0 |
+| [`antvis/G6`](https://github.com/antvis/G6) | 12410 | 3 | 1 | 2 |
+| [`Tencent/BrowserSkill`](https://github.com/Tencent/BrowserSkill) | 10883 | 1 | 1 | 0 |
+| [`DouyinFE/semi-design`](https://github.com/DouyinFE/semi-design) | 10510 | 2 | 1 | 1 |
+| [`gridstack/gridstack.js`](https://github.com/gridstack/gridstack.js) | 9269 | 1 | 1 | 0 |
+| [`dequelabs/axe-core`](https://github.com/dequelabs/axe-core) | 7958 | 1 | 1 | 0 |
+| [`Tencent/AI-Infra-Guard`](https://github.com/Tencent/AI-Infra-Guard) | 7836 | 1 | 1 | 0 |
+| [`antvis/Infographic`](https://github.com/antvis/Infographic) | 7207 | 2 | 1 | 1 |
+| [`kando-menu/kando`](https://github.com/kando-menu/kando) | 6721 | 1 | 1 | 0 |
+| [`conorbronsdon/avoid-ai-writing`](https://github.com/conorbronsdon/avoid-ai-writing) | 6502 | 1 | 1 | 0 |
+| [`callstack/agent-device`](https://github.com/callstack/agent-device) | 5605 | 1 | 1 | 0 |
+| [`microsoft/PyRIT`](https://github.com/microsoft/PyRIT) | 5248 | 1 | 1 | 0 |
 | [`tencentmusic/supersonic`](https://github.com/tencentmusic/supersonic) | 5201 | 1 | 1 | 0 |
-| [`ant-design/x`](https://github.com/ant-design/x) | 4859 | 5 | 1 | 3 |
+| [`ant-design/x`](https://github.com/ant-design/x) | 4863 | 5 | 1 | 3 |
 | [`crxjs/chrome-extension-tools`](https://github.com/crxjs/chrome-extension-tools) | 4188 | 1 | 1 | 0 |
-| [`Tencent/tdesign-miniprogram`](https://github.com/Tencent/tdesign-miniprogram) | 1810 | 3 | 1 | 0 |
-| [`astral-sh/ruff-vscode`](https://github.com/astral-sh/ruff-vscode) | 1686 | 1 | 1 | 0 |
+| [`Tencent/tdesign-miniprogram`](https://github.com/Tencent/tdesign-miniprogram) | 1812 | 3 | 1 | 0 |
+| [`astral-sh/ruff-vscode`](https://github.com/astral-sh/ruff-vscode) | 1687 | 1 | 1 | 0 |
 | [`add2cal/add-to-calendar-button`](https://github.com/add2cal/add-to-calendar-button) | 1491 | 1 | 1 | 0 |
-| [`libredb/libredb-studio`](https://github.com/libredb/libredb-studio) | 1381 | 1 | 1 | 0 |
-| [`Tencent/tdesign-react`](https://github.com/Tencent/tdesign-react) | 980 | 4 | 1 | 2 |
+| [`libredb/libredb-studio`](https://github.com/libredb/libredb-studio) | 1383 | 1 | 1 | 0 |
+| [`Tencent/tdesign-react`](https://github.com/Tencent/tdesign-react) | 981 | 4 | 1 | 2 |
 | [`react-component/select`](https://github.com/react-component/select) | 940 | 2 | 1 | 1 |
-| [`PostHog/posthog-js`](https://github.com/PostHog/posthog-js) | 708 | 1 | 1 | 0 |
+| [`PostHog/posthog-js`](https://github.com/PostHog/posthog-js) | 715 | 1 | 1 | 0 |
 | [`Tencent/tdesign-mobile-vue`](https://github.com/Tencent/tdesign-mobile-vue) | 442 | 1 | 1 | 0 |
-| [`OpsiMate/OpsiMate`](https://github.com/OpsiMate/OpsiMate) | 300 | 1 | 1 | 0 |
+| [`OpsiMate/OpsiMate`](https://github.com/OpsiMate/OpsiMate) | 301 | 1 | 1 | 0 |
 | [`VisActor/VRender`](https://github.com/VisActor/VRender) | 264 | 1 | 1 | 0 |
 | [`ant-design/ant-design-cli`](https://github.com/ant-design/ant-design-cli) | 263 | 1 | 1 | 0 |
 | [`agentic-ai-java/argi`](https://github.com/agentic-ai-java/argi) | 161 | 1 | 1 | 0 |
-| [`wandb/rai-toolkit`](https://github.com/wandb/rai-toolkit) | 46 | 1 | 1 | 0 |
+| [`wandb/rai-toolkit`](https://github.com/wandb/rai-toolkit) | 45 | 1 | 1 | 0 |
 | [`ant-design/x-markdown-mini`](https://github.com/ant-design/x-markdown-mini) | 31 | 1 | 1 | 0 |
 | [`NimbleBrainInc/nimblebrain`](https://github.com/NimbleBrainInc/nimblebrain) | 29 | 1 | 1 | 0 |
 | [`KnobanLabs/MeshCore-Desktop`](https://github.com/KnobanLabs/MeshCore-Desktop) | 11 | 1 | 1 | 0 |
@@ -499,91 +499,91 @@ Delivered a 41-file bilingual civic-data package for repository intake <a href="
 
 | Project | ⭐ | PRs | ✅ Merged | 🚀 Open |
 |:---|:---:|:---:|:---:|:---:|
-| [`bytedance/UI-TARS-desktop`](https://github.com/bytedance/UI-TARS-desktop) | 39593 | 9 | 0 | 8 |
-| [`MiniMax-AI/skills`](https://github.com/MiniMax-AI/skills) | 13938 | 5 | 0 | 5 |
-| [`adobe/react-spectrum`](https://github.com/adobe/react-spectrum) | 16093 | 4 | 0 | 4 |
-| [`MiniMax-AI/Mini-Agent`](https://github.com/MiniMax-AI/Mini-Agent) | 3083 | 4 | 0 | 4 |
+| [`bytedance/UI-TARS-desktop`](https://github.com/bytedance/UI-TARS-desktop) | 39595 | 9 | 0 | 8 |
+| [`MiniMax-AI/skills`](https://github.com/MiniMax-AI/skills) | 13941 | 5 | 0 | 5 |
+| [`adobe/react-spectrum`](https://github.com/adobe/react-spectrum) | 16096 | 4 | 0 | 4 |
+| [`MiniMax-AI/Mini-Agent`](https://github.com/MiniMax-AI/Mini-Agent) | 3084 | 4 | 0 | 4 |
 | [`MiniMax-AI/MiniMax-MCP-JS`](https://github.com/MiniMax-AI/MiniMax-MCP-JS) | 132 | 4 | 0 | 4 |
-| [`Tencent/vConsole`](https://github.com/Tencent/vConsole) | 17548 | 3 | 0 | 3 |
+| [`Tencent/vConsole`](https://github.com/Tencent/vConsole) | 17546 | 3 | 0 | 3 |
 | [`freshframework/fresh`](https://github.com/freshframework/fresh) | 13780 | 3 | 0 | 3 |
-| [`alibaba/formily`](https://github.com/alibaba/formily) | 12589 | 3 | 0 | 3 |
-| [`didi/LogicFlow`](https://github.com/didi/LogicFlow) | 11795 | 3 | 0 | 3 |
-| [`huggingface/chat-ui`](https://github.com/huggingface/chat-ui) | 11071 | 4 | 0 | 3 |
+| [`alibaba/formily`](https://github.com/alibaba/formily) | 12593 | 3 | 0 | 3 |
+| [`didi/LogicFlow`](https://github.com/didi/LogicFlow) | 11800 | 3 | 0 | 3 |
+| [`huggingface/chat-ui`](https://github.com/huggingface/chat-ui) | 11073 | 4 | 0 | 3 |
 | [`ecomfe/zrender`](https://github.com/ecomfe/zrender) | 6313 | 3 | 0 | 3 |
-| [`arco-design/arco-design`](https://github.com/arco-design/arco-design) | 5778 | 3 | 0 | 3 |
-| [`denoland/std`](https://github.com/denoland/std) | 3559 | 3 | 0 | 3 |
-| [`MiniMax-AI/cli`](https://github.com/MiniMax-AI/cli) | 2245 | 6 | 0 | 3 |
-| [`payloadcms/payload`](https://github.com/payloadcms/payload) | 46083 | 2 | 0 | 2 |
-| [`radix-ui/primitives`](https://github.com/radix-ui/primitives) | 19728 | 2 | 0 | 2 |
-| [`TanStack/router`](https://github.com/TanStack/router) | 15408 | 2 | 0 | 2 |
-| [`MoonshotAI/kimi-cli`](https://github.com/MoonshotAI/kimi-cli) | 11386 | 3 | 0 | 2 |
+| [`arco-design/arco-design`](https://github.com/arco-design/arco-design) | 5781 | 3 | 0 | 3 |
+| [`denoland/std`](https://github.com/denoland/std) | 3561 | 3 | 0 | 3 |
+| [`MiniMax-AI/cli`](https://github.com/MiniMax-AI/cli) | 2247 | 6 | 0 | 3 |
+| [`payloadcms/payload`](https://github.com/payloadcms/payload) | 46106 | 2 | 0 | 2 |
+| [`radix-ui/primitives`](https://github.com/radix-ui/primitives) | 19763 | 2 | 0 | 2 |
+| [`TanStack/router`](https://github.com/TanStack/router) | 15428 | 2 | 0 | 2 |
+| [`MoonshotAI/kimi-cli`](https://github.com/MoonshotAI/kimi-cli) | 11387 | 3 | 0 | 2 |
 | [`alibaba/x-render`](https://github.com/alibaba/x-render) | 7847 | 2 | 0 | 2 |
-| [`zai-org/GLM-OCR`](https://github.com/zai-org/GLM-OCR) | 7617 | 2 | 0 | 2 |
+| [`zai-org/GLM-OCR`](https://github.com/zai-org/GLM-OCR) | 7623 | 2 | 0 | 2 |
 | [`zai-org/GLM-4`](https://github.com/zai-org/GLM-4) | 7081 | 2 | 0 | 2 |
-| [`antvis/X6`](https://github.com/antvis/X6) | 6777 | 2 | 0 | 2 |
-| [`deepseek-ai/deepseek-recipe`](https://github.com/deepseek-ai/deepseek-recipe) | 2944 | 4 | 0 | 2 |
+| [`antvis/X6`](https://github.com/antvis/X6) | 6778 | 2 | 0 | 2 |
+| [`deepseek-ai/deepseek-recipe`](https://github.com/deepseek-ai/deepseek-recipe) | 2954 | 4 | 0 | 2 |
 | [`Tencent/WeSmartFlow`](https://github.com/Tencent/WeSmartFlow) | 1064 | 2 | 0 | 2 |
 | [`MoonshotAI/kimi-agent-sdk`](https://github.com/MoonshotAI/kimi-agent-sdk) | 584 | 2 | 0 | 2 |
-| [`MiniMax-AI/OpenAgentCore`](https://github.com/MiniMax-AI/OpenAgentCore) | 356 | 2 | 0 | 2 |
-| [`parcel-bundler/parcel`](https://github.com/parcel-bundler/parcel) | 44036 | 1 | 0 | 1 |
+| [`MiniMax-AI/OpenAgentCore`](https://github.com/MiniMax-AI/OpenAgentCore) | 357 | 2 | 0 | 2 |
+| [`parcel-bundler/parcel`](https://github.com/parcel-bundler/parcel) | 44038 | 1 | 0 | 1 |
 | [`streamich/react-use`](https://github.com/streamich/react-use) | 43974 | 1 | 0 | 1 |
-| [`continuedev/continue`](https://github.com/continuedev/continue) | 36599 | 1 | 0 | 1 |
-| [`floating-ui/floating-ui`](https://github.com/floating-ui/floating-ui) | 32892 | 1 | 0 | 1 |
-| [`alibaba/page-agent`](https://github.com/alibaba/page-agent) | 29786 | 2 | 0 | 1 |
-| [`tailwindlabs/headlessui`](https://github.com/tailwindlabs/headlessui) | 28854 | 1 | 0 | 1 |
-| [`OtterMind/Chat2DB`](https://github.com/OtterMind/Chat2DB) | 28382 | 1 | 0 | 1 |
-| [`zai-org/Open-AutoGLM`](https://github.com/zai-org/Open-AutoGLM) | 26707 | 1 | 0 | 1 |
-| [`browserbase/stagehand`](https://github.com/browserbase/stagehand) | 26214 | 1 | 0 | 1 |
-| [`ag-ui-protocol/ag-ui`](https://github.com/ag-ui-protocol/ag-ui) | 22373 | 1 | 0 | 1 |
-| [`desktop/desktop`](https://github.com/desktop/desktop) | 22171 | 1 | 0 | 1 |
-| [`QwenLM/Qwen-Agent`](https://github.com/QwenLM/Qwen-Agent) | 17301 | 1 | 0 | 1 |
-| [`organicmaps/organicmaps`](https://github.com/organicmaps/organicmaps) | 16224 | 1 | 0 | 1 |
-| [`lynx-family/lynx`](https://github.com/lynx-family/lynx) | 15292 | 1 | 0 | 1 |
-| [`alibaba/spring-ai-alibaba`](https://github.com/alibaba/spring-ai-alibaba) | 11203 | 1 | 0 | 1 |
-| [`evidence-dev/evidence`](https://github.com/evidence-dev/evidence) | 7157 | 1 | 0 | 1 |
+| [`continuedev/continue`](https://github.com/continuedev/continue) | 36606 | 1 | 0 | 1 |
+| [`floating-ui/floating-ui`](https://github.com/floating-ui/floating-ui) | 32906 | 1 | 0 | 1 |
+| [`alibaba/page-agent`](https://github.com/alibaba/page-agent) | 29792 | 2 | 0 | 1 |
+| [`tailwindlabs/headlessui`](https://github.com/tailwindlabs/headlessui) | 28857 | 1 | 0 | 1 |
+| [`OtterMind/Chat2DB`](https://github.com/OtterMind/Chat2DB) | 28386 | 1 | 0 | 1 |
+| [`zai-org/Open-AutoGLM`](https://github.com/zai-org/Open-AutoGLM) | 26714 | 1 | 0 | 1 |
+| [`browserbase/stagehand`](https://github.com/browserbase/stagehand) | 26231 | 1 | 0 | 1 |
+| [`ag-ui-protocol/ag-ui`](https://github.com/ag-ui-protocol/ag-ui) | 22495 | 1 | 0 | 1 |
+| [`desktop/desktop`](https://github.com/desktop/desktop) | 22176 | 1 | 0 | 1 |
+| [`QwenLM/Qwen-Agent`](https://github.com/QwenLM/Qwen-Agent) | 17304 | 1 | 0 | 1 |
+| [`organicmaps/organicmaps`](https://github.com/organicmaps/organicmaps) | 16237 | 1 | 0 | 1 |
+| [`lynx-family/lynx`](https://github.com/lynx-family/lynx) | 15299 | 1 | 0 | 1 |
+| [`alibaba/spring-ai-alibaba`](https://github.com/alibaba/spring-ai-alibaba) | 11209 | 1 | 0 | 1 |
+| [`evidence-dev/evidence`](https://github.com/evidence-dev/evidence) | 7163 | 1 | 0 | 1 |
 | [`jd-opensource/nutui`](https://github.com/jd-opensource/nutui) | 6517 | 1 | 0 | 1 |
 | [`jd-opensource/micro-app`](https://github.com/jd-opensource/micro-app) | 6260 | 1 | 0 | 1 |
-| [`coze-dev/coze-loop`](https://github.com/coze-dev/coze-loop) | 5803 | 1 | 0 | 1 |
+| [`coze-dev/coze-loop`](https://github.com/coze-dev/coze-loop) | 5804 | 1 | 0 | 1 |
 | [`web-infra-dev/modern.js`](https://github.com/web-infra-dev/modern.js) | 5055 | 1 | 0 | 1 |
 | [`Tencent/tmagic-editor`](https://github.com/Tencent/tmagic-editor) | 4968 | 1 | 0 | 1 |
-| [`alibaba/ChatUI`](https://github.com/alibaba/ChatUI) | 4464 | 1 | 0 | 1 |
-| [`zai-org/GLM-4.5`](https://github.com/zai-org/GLM-4.5) | 4429 | 1 | 0 | 1 |
-| [`VisActor/VTable`](https://github.com/VisActor/VTable) | 3689 | 1 | 0 | 1 |
-| [`arco-design/arco-design-vue`](https://github.com/arco-design/arco-design-vue) | 3124 | 1 | 0 | 1 |
+| [`alibaba/ChatUI`](https://github.com/alibaba/ChatUI) | 4465 | 1 | 0 | 1 |
+| [`zai-org/GLM-4.5`](https://github.com/zai-org/GLM-4.5) | 4430 | 1 | 0 | 1 |
+| [`VisActor/VTable`](https://github.com/VisActor/VTable) | 3692 | 1 | 0 | 1 |
+| [`arco-design/arco-design-vue`](https://github.com/arco-design/arco-design-vue) | 3125 | 1 | 0 | 1 |
 | [`opentiny/tiny-engine`](https://github.com/opentiny/tiny-engine) | 2790 | 1 | 0 | 1 |
 | [`antvis/S2`](https://github.com/antvis/S2) | 1697 | 1 | 0 | 1 |
-| [`MiniMax-AI/MiniMax-MCP`](https://github.com/MiniMax-AI/MiniMax-MCP) | 1616 | 1 | 0 | 1 |
+| [`MiniMax-AI/MiniMax-MCP`](https://github.com/MiniMax-AI/MiniMax-MCP) | 1617 | 1 | 0 | 1 |
 | [`react-component/table`](https://github.com/react-component/table) | 1373 | 1 | 0 | 1 |
-| [`MiniMax-AI/OpenRoom`](https://github.com/MiniMax-AI/OpenRoom) | 1272 | 1 | 0 | 1 |
+| [`MiniMax-AI/OpenRoom`](https://github.com/MiniMax-AI/OpenRoom) | 1271 | 1 | 0 | 1 |
 | [`Tencent/tdesign-vue`](https://github.com/Tencent/tdesign-vue) | 1035 | 1 | 0 | 1 |
 | [`XiaoMi/hiui`](https://github.com/XiaoMi/hiui) | 881 | 1 | 0 | 1 |
-| [`zai-org/Synapse`](https://github.com/zai-org/Synapse) | 567 | 1 | 0 | 1 |
+| [`zai-org/Synapse`](https://github.com/zai-org/Synapse) | 568 | 1 | 0 | 1 |
 | [`MetaGLM/zhipuai-sdk-python-v4`](https://github.com/MetaGLM/zhipuai-sdk-python-v4) | 198 | 1 | 0 | 1 |
 | [`DSpace/dspace-angular`](https://github.com/DSpace/dspace-angular) | 181 | 1 | 0 | 1 |
-| [`zai-org/zcode-plugins`](https://github.com/zai-org/zcode-plugins) | 168 | 2 | 0 | 1 |
+| [`zai-org/zcode-plugins`](https://github.com/zai-org/zcode-plugins) | 169 | 2 | 0 | 1 |
 | [`NervJS/taro-project-templates`](https://github.com/NervJS/taro-project-templates) | 92 | 1 | 0 | 1 |
 | [`MetaGLM/zhipuai-sdk-nodejs-v4`](https://github.com/MetaGLM/zhipuai-sdk-nodejs-v4) | 64 | 1 | 0 | 1 |
 | [`NervJS/taro-docs`](https://github.com/NervJS/taro-docs) | 32 | 1 | 0 | 1 |
 | [`alibaba/loongsuite-js`](https://github.com/alibaba/loongsuite-js) | 26 | 1 | 0 | 1 |
-| [`ChatGPTNextWeb/NextChat`](https://github.com/ChatGPTNextWeb/NextChat) | 88997 | 1 | 0 | 0 |
-| [`vitejs/vite`](https://github.com/vitejs/vite) | 84263 | 1 | 0 | 0 |
-| [`code-yeongyu/oh-my-openagent`](https://github.com/code-yeongyu/oh-my-openagent) | 71252 | 1 | 0 | 0 |
-| [`TanStack/query`](https://github.com/TanStack/query) | 50755 | 1 | 0 | 0 |
-| [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | 45671 | 1 | 0 | 0 |
-| [`trpc/trpc`](https://github.com/trpc/trpc) | 40949 | 1 | 0 | 0 |
-| [`recharts/recharts`](https://github.com/recharts/recharts) | 27847 | 1 | 0 | 0 |
-| [`vitest-dev/vitest`](https://github.com/vitest-dev/vitest) | 17578 | 2 | 0 | 0 |
-| [`typescript-eslint/typescript-eslint`](https://github.com/typescript-eslint/typescript-eslint) | 16480 | 4 | 0 | 0 |
-| [`umijs/umi`](https://github.com/umijs/umi) | 16055 | 1 | 0 | 0 |
-| [`assistant-ui/assistant-ui`](https://github.com/assistant-ui/assistant-ui) | 13498 | 1 | 0 | 0 |
-| [`deepseek-ai/DeepEP`](https://github.com/deepseek-ai/DeepEP) | 10489 | 1 | 0 | 0 |
+| [`ChatGPTNextWeb/NextChat`](https://github.com/ChatGPTNextWeb/NextChat) | 88999 | 1 | 0 | 0 |
+| [`vitejs/vite`](https://github.com/vitejs/vite) | 84314 | 1 | 0 | 0 |
+| [`code-yeongyu/oh-my-openagent`](https://github.com/code-yeongyu/oh-my-openagent) | 71294 | 1 | 0 | 0 |
+| [`TanStack/query`](https://github.com/TanStack/query) | 50789 | 1 | 0 | 0 |
+| [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | 45731 | 1 | 0 | 0 |
+| [`trpc/trpc`](https://github.com/trpc/trpc) | 40980 | 1 | 0 | 0 |
+| [`recharts/recharts`](https://github.com/recharts/recharts) | 27867 | 1 | 0 | 0 |
+| [`vitest-dev/vitest`](https://github.com/vitest-dev/vitest) | 17610 | 2 | 0 | 0 |
+| [`typescript-eslint/typescript-eslint`](https://github.com/typescript-eslint/typescript-eslint) | 16482 | 4 | 0 | 0 |
+| [`umijs/umi`](https://github.com/umijs/umi) | 16056 | 1 | 0 | 0 |
+| [`assistant-ui/assistant-ui`](https://github.com/assistant-ui/assistant-ui) | 13514 | 1 | 0 | 0 |
+| [`deepseek-ai/DeepEP`](https://github.com/deepseek-ai/DeepEP) | 10497 | 1 | 0 | 0 |
 | [`ant-design/pro-components`](https://github.com/ant-design/pro-components) | 4866 | 2 | 0 | 0 |
-| [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev) | 3686 | 3 | 0 | 0 |
+| [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev) | 3684 | 3 | 0 | 0 |
 | [`eclipse-paho/paho.mqtt.golang`](https://github.com/eclipse-paho/paho.mqtt.golang) | 3136 | 1 | 0 | 0 |
-| [`Gamote/lottie-react`](https://github.com/Gamote/lottie-react) | 969 | 1 | 0 | 0 |
+| [`Gamote/lottie-react`](https://github.com/Gamote/lottie-react) | 970 | 1 | 0 | 0 |
 | [`w3c/aria`](https://github.com/w3c/aria) | 761 | 1 | 0 | 0 |
-| [`web-infra-dev/rstest`](https://github.com/web-infra-dev/rstest) | 516 | 2 | 0 | 0 |
-| [`astral-sh/ty-vscode`](https://github.com/astral-sh/ty-vscode) | 386 | 1 | 0 | 0 |
+| [`web-infra-dev/rstest`](https://github.com/web-infra-dev/rstest) | 517 | 2 | 0 | 0 |
+| [`astral-sh/ty-vscode`](https://github.com/astral-sh/ty-vscode) | 387 | 1 | 0 | 0 |
 | [`pnpm/pnpm.io`](https://github.com/pnpm/pnpm.io) | 314 | 1 | 0 | 0 |
 | [`backblaze-labs/b2-mcp`](https://github.com/backblaze-labs/b2-mcp) | 50 | 1 | 0 | 0 |
 
