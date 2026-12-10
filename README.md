@@ -41,7 +41,7 @@ I was responsible for the lightweight reconstruction model and dataset. I also b
 - **[WeKnora · PDF extraction](https://github.com/Tencent/WeKnora/pull/3228)** — The PDF parser kept a quantity heading but discarded all four values beneath it. It now keeps those rows and uses the surrounding layout to identify page numbers and chart labels.
 - **[OpenViking · Agent memory](https://github.com/volcengine/OpenViking/pull/5318)** — DeepSeek Harness rejected the old memory tag before it could save a turn. The plugin now writes its own source tag and still recognizes the legacy tag when replaying older sessions. This merged PR was AI-generated.
 
-[Explore merged contributions across 24 selected projects](#user-content-selected-projects)
+[Explore merged contributions across 26 selected projects](#user-content-selected-projects)
 
 ## Tech stack
 
@@ -268,6 +268,12 @@ Exposed <code>clearAssetsCache</code> in the React, Vue 2 and Vue 3 wrappers <a 
 <p>🎨 <a href="https://github.com/DouyinFE/semi-design/pull/3352" title="DouyinFE/semi-design#3352"><img src="assets/project/douyinfe--semi-design.svg" width="222" height="26" align="absmiddle" alt="DouyinFE/semi-design#3352"></a> &nbsp;<a href="https://github.com/DouyinFE/semi-design" title="Upstream stars for DouyinFE/semi-design"><kbd>⭐ <!--stars:DouyinFE/semi-design-->10.5k<!--/stars--></kbd></a><br>
 Made ESC close only the top-most modal, so stacked modals no longer collapse together.</p>
 
+<p>📱 <a href="https://github.com/baidu/amis/pull/21529" title="baidu/amis#21529"><img src="assets/project/baidu--amis.svg" width="154" height="26" align="absmiddle" alt="baidu/amis#21529"></a> &nbsp;<a href="https://github.com/baidu/amis" title="Upstream stars for baidu/amis"><kbd>⭐ <!--stars:baidu/amis-->18.9k<!--/stars--></kbd></a><br>
+Fixed mobile CityArea when restoring a county or county-level city with no district level. Added 18 component tests covering saved values, picker navigation, and output.</p>
+
+<p>📊 <a href="https://github.com/antvis/G6/pull/7682" title="antvis/G6#7682"><img src="assets/project/antvis--g6.svg" width="146" height="26" align="absmiddle" alt="antvis/G6#7682"></a> &nbsp;<a href="https://github.com/antvis/G6" title="Upstream stars for antvis/G6"><kbd>⭐ <!--stars:antvis/G6-->12.4k<!--/stars--></kbd></a><br>
+Kept the full label scan on first render and limited subsequent collision checks to labels in the viewport. Added a zoom regression test.</p>
+
 <p>🍒 <a href="https://github.com/Tencent/cherry-markdown" title="Tencent/cherry-markdown"><img src="assets/project/tencent--cherry-markdown.svg" width="213" height="26" align="absmiddle" alt="Tencent/cherry-markdown"></a> &nbsp;<a href="https://github.com/Tencent/cherry-markdown" title="Upstream stars for Tencent/cherry-markdown"><kbd>⭐ <!--stars:Tencent/cherry-markdown-->5.0k<!--/stars--></kbd></a><br>
 Prevented late image callbacks from updating a destroyed previewer <a href="https://github.com/Tencent/cherry-markdown/pull/1871" title="Tencent/cherry-markdown#1871"><kbd>#1871</kbd></a>.</p>
 
@@ -332,13 +338,13 @@ Delivered a 41-file bilingual civic-data package for repository intake <a href="
 |---|---|---|---|
 | 🎓 **Interactive learning tooling** | [grafana/grafana-pathfinder-app](https://github.com/grafana/grafana-pathfinder-app) | `31 PRs · 31 merged` | Block editor bulk actions, coda VM lifecycle, docs retrieval, Windows check-runner fixes, and lint plus e2e coverage |
 | 🏙️ **Civic data delivery** | [open-city-ai/haidian](https://github.com/open-city-ai/haidian) | `28 PRs · 27 merged` | Structured submissions, geometry sources, deterministic artifacts, review semantics, and a CJK font screenshot regression |
-| 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 3 open` | Windows event-loop compatibility, tool data-block replay, post-checkout commit safety, and MCP registration and status fixes merged. Open PRs cover output language, model selection and session titles |
-| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `16 merged · 7 open` | AI request loading state, i18n guide links, modal stacking, ref types, infinite-scroll cancellation, storage documentation, input and selection behavior, toolbar alignment, and upload triggers |
+| 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 2 open` | Windows event-loop compatibility, tool data-block replay, post-checkout commit safety, and MCP registration and status fixes merged. Open PRs cover model selection and session titles |
+| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `16 merged · 6 open` | AI request loading state, i18n guide links, modal stacking, ref types, infinite-scroll cancellation, storage documentation, input and selection behavior, toolbar alignment, and upload triggers |
 | 🔍 **Code review tooling** | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | `6 PRs · 5 merged` | Pug and Jinja support, atomic report writes, unknown config-field preservation, and mobile viewer wrapping merged |
 | 🔐 **AI safety & evaluation** | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) · [wandb/rai-toolkit](https://github.com/wandb/rai-toolkit) | `2 merged` | Feedback-dialog restore after secret confirmation; explicit adapter call-time options |
 | 🛠️ **Web & build tooling** | [pnpm/pnpm](https://github.com/pnpm/pnpm) · [crxjs/chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) · [storybookjs/storybook](https://github.com/storybookjs/storybook) · [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) · [web-infra-dev/rsdoctor](https://github.com/web-infra-dev/rsdoctor) · [ant-design/ant-design-cli](https://github.com/ant-design/ant-design-cli) | `7 merged · 1 open` | JSX-in-.js analysis, SBOM, sourcemap paths, bundle-size filters and sorting, and Next.js-Vite resolution fixes merged; resolver BOM parsing fix remains open |
 | 💻 **Desktop UX** | [desktop/desktop](https://github.com/desktop/desktop) · [kando-menu/kando](https://github.com/kando-menu/kando) | `1 merged · 1 open` | WebSocket message action merged; pull-request suggestion fix remains open |
-| 🧠 **Agent memory & Node.js** | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `1 merged · 5 open` | Auto-Sync documentation merged; open PRs address Gateway lifecycle, timestamps, proxy preservation, SQLite filtering, and store initialization |
+| 🧠 **Agent memory & Node.js** | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `2 merged · 4 open` | Auto-Sync documentation and [Knowledge logger time zone alignment](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1272) merged. Open PRs cover Gateway lifecycle, proxy preservation, SQLite filtering, and store initialization |
 | 📱 **Cross-end frontend** | [NervJS/taro](https://github.com/NervJS/taro) · [NervJS/taro-docs](https://github.com/NervJS/taro-docs) | `8 merged · 1 open` | Shared CSS output, image centering, typings, swan input, and RN upload plus Babel preset fixes merged; documentation update remains open |
 | 🖥️ **Agent desktop UI** | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | `8 open` | Agent server streaming, MCP initialization, device actions, and workspace search ordering |
 | 📖 **Knowledge & RAG** | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | `6 merged · 2 open` | Wiki MCP structured content, container lookup errors, CLI pagination, Markdown caret handling, and PDF numeric-row preservation merged; open PRs address spreadsheet previews and SQL uploads |
@@ -358,10 +364,9 @@ Delivered a 41-file bilingual civic-data package for repository intake <a href="
 </details>
 
 <details>
-  <summary><strong>🤖 AI agent systems · 18 open PRs</strong></summary>
+  <summary><strong>🤖 AI agent systems · 16 open PRs</strong></summary>
 
   - [TencentCloud/TencentDB-Agent-Memory#1383](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1383): terminate the Gateway process tree on Windows.
-  - [TencentCloud/TencentDB-Agent-Memory#1272](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1272): emit local-time ISO 8601 timestamps from the knowledge logger.
   - [TencentCloud/TencentDB-Agent-Memory#1173](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1173): honor <code>recordIds</code> filtering in the SQLite L1 query path.
   - [TencentCloud/TencentDB-Agent-Memory#1172](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1172): self-heal the store-init cache after failed initialization or a closed store.
   - [TencentCloud/TencentDB-Agent-Memory#1171](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1171): keep Node's global proxy dispatcher intact while loading <code>undici@8</code>.
@@ -374,7 +379,6 @@ Delivered a 41-file bilingual civic-data package for repository intake <a href="
   - [bytedance/UI-TARS-desktop#1958](https://github.com/bytedance/UI-TARS-desktop/pull/1958): await asynchronous ADB device actions.
   - [bytedance/UI-TARS-desktop#1957](https://github.com/bytedance/UI-TARS-desktop/pull/1957): release the exclusive slot when agent-server stream startup fails.
   - [QwenLM/qwen-code#12484](https://github.com/QwenLM/qwen-code/pull/12484): explain discontinued qwen-oauth typed model selections.
-  - [QwenLM/qwen-code#11794](https://github.com/QwenLM/qwen-code/pull/11794): honor the configured output language in stateless generation.
   - [QwenLM/qwen-code#10580](https://github.com/QwenLM/qwen-code/pull/10580): localize untitled session search in the VS Code integration.
   - [Tencent/WeKnora#3592](https://github.com/Tencent/WeKnora/pull/3592): prevent large spreadsheet preview crashes.
   - [Tencent/WeKnora#3499](https://github.com/Tencent/WeKnora/pull/3499): accept SQL uploads and route them through MarkItDown.
