@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" role="img" aria-labelledby="title desc">
+  <title id="title">Ant Design X · Merged PR #2066</title>
+  <desc id="desc">A JSON business error in request A arrives after B has started. Finishing A must leave B loading.</desc>
+  <defs>
+    <linearGradient id="night" x1="1" y1="0" x2=".1" y2="1"><stop stop-color="#122e4b"/><stop offset=".87" stop-color="#0c1622"/></linearGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".75" fill="#c4d6dc" opacity=".17"/></pattern>
+  </defs>
+  <style>
+    text {font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f6f8ff}
+    .muted {font-size:17px;fill:#c2cfdf}
+    .code,.figure {font-family:ui-monospace,Consolas,monospace;font-size:18px;fill:#e2ecff}
+    .figure {font-size:24px;font-weight:600;fill:#77ceff}
+    .axis {stroke:#8096af;opacity:.6;fill:none;stroke-width:1.35}
+    .route,.stroke,.tag,.dot,.highlight {stroke:#77ceff;fill:none;stroke-width:1.8}
+    .route {opacity:.85;stroke-width:2.3}
+    .stroke {opacity:0;stroke:white;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:14 101}
+    .tag {stroke-opacity:.6;fill:#122e4b}
+    .dot {fill:#11202f;stroke-width:2.4}
+    .bright {fill:#77ceff;stroke:white;stroke-width:1.4}
+    .highlight {opacity:0;animation:soft 8s ease-in-out infinite}
+    #motion:target .stroke {animation:travel 6s ease-in-out infinite}
+    #motion:target .highlight {animation:arrive 6s ease-in-out infinite}
+    @keyframes soft {0%,100% {opacity:.04} 50% {opacity:.38}}
+    @keyframes travel {0% {stroke-dashoffset:14;opacity:0} 12%,40% {opacity:1} 54%,100% {stroke-dashoffset:-100;opacity:0}}
+    @keyframes arrive {0%,26%,81%,100%{opacity:0} 44%,57%{opacity:.94}}
+  </style>
+  <rect x="3.5" y="3" width="413" height="208" rx="15" fill="url(#night)" stroke="#34465b" stroke-width="1.25"/>
+  <rect x="15" y="53" width="390" height="106" fill="url(#grid)"/>
+  <path d="M27 50H393M27 164H393" class="axis" style="opacity:.24"/>
+  <text x="26" y="36" font-size="22" font-weight="630">Ant Design X</text>
+
+  <text class="code" x="370" y="35" text-anchor="end" style="fill:#77ceff">#2066</text>
+  <path d="M381 34l11-11m-10 0h10v10" fill="none" stroke="#77ceff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g aria-hidden="true"><g class="code">
+   <text x="28" y="87">A</text><text x="28" y="136">B</text>
+  </g>
+  <path d="M242 55V151" class="axis" stroke-dasharray="4 5"/>
+  <path d="M58 80H236" class="route"/><path pathLength="100" class="stroke" style="animation-delay:-0.6s" d="M58 80H236"/>
+  <circle cx="58" cy="80" r="5.5" class="dot"/>
+  <path d="M236 74l12 12m-12 0 12-12" fill="none" stroke="#ffab96" stroke-width="3" stroke-linecap="round"/>
+  <text x="256" y="86" class="code" style="fill:#ffc4ae;font-size:16px">success: false</text>
+  <path d="M134 130H269" class="route"/><path pathLength="100" class="stroke" style="animation-delay:0s" d="M134 130H269"/>
+  <circle cx="134" cy="130" r="5.5" class="dot"/>
+  <g transform="translate(270 113)">
+    <rect class="tag" width="121" height="34" rx="8"/>
+    <rect class="highlight" x="-2" y="-2" width="125" height="38" rx="10" style="animation-delay:0.66s"/>
+    <text text-anchor="middle" x="60.5" y="23" class="code">loading</text>
+  </g></g>
+  <text x="26" y="194" font-size="19.5" font-weight="600" letter-spacing="-.25">Let B finish even when A fails</text>
+</svg>

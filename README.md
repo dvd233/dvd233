@@ -6,24 +6,39 @@
     <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer">
   </picture><a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
     <source media="(max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-film-mobile.webp">
-    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The camera frame, 30 reconstructed bands and the selected pixel’s spectrum update together.">
+    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The ring marks pixel (301, 324). The highlighted band follows the peak in its spectrum as the scene changes.">
   </picture></a>
 </p>
 
-I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built the desktop controls to capture frames, plot a selected pixel’s spectrum and save the results.
+I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built the desktop tools to capture frames, inspect a pixel’s spectrum and save the results.
 
 [**Play 10.75 s**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Merged&nbsp;PRs](#selected-engineering-work) · [Contact](#contact)
 
 <details>
-<summary>Earlier private prototype · public demo (code and data remain private)</summary>
+<summary><strong>Compare one pixel</strong> · 650&nbsp;nm and 540&nbsp;nm</summary>
+
+The ring stays at pixel `(301, 324)` as the scene changes. In the preview, the outlined band matches the peak marked by the app. Select a frame to play the recording from that moment.
+
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" srcset="assets/sample-650.webp" width="420">
+    <img src="assets/sample-650.webp" width="49%" alt="At 1.46 seconds, the spectrum at pixel (301, 324) peaks at 650 nm. Play from this point.">
+  </picture></a>
+  <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=4.13"><picture>
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" srcset="assets/sample-540.webp" width="420">
+    <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, the spectrum at pixel (301, 324) peaks at 540 nm. Play from this point.">
+  </picture></a>
+</p>
 
 [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
 </details>
 
+<sub>Earlier private prototype · public demo. Code&nbsp;and&nbsp;data&nbsp;remain&nbsp;private.</sub>
+
 ## Drop the Act
 
-How does a coding agent explain two extra files after a one-line edit? I published [Drop the Act](https://github.com/dvd233/drop-the-act) so you can compare how Codex answered four prompts under three sets of project instructions. All 12 first replies are available in Chinese with English translations.
+In [Drop the Act](https://github.com/dvd233/drop-the-act), I compared how Codex responds to the same feedback under three conditions — default settings, four lines of guidance and a longer set of conversation rules. I published all **12 first replies** to four prompts in Chinese with English translations.
 
 [中文演示](https://dvd233.github.io/drop-the-act/zh.html#demo) · [English demo](https://dvd233.github.io/drop-the-act/#demo) · [Method](https://github.com/dvd233/drop-the-act/blob/main/docs/conversation-method.md) · [Replay earlier coding checks](https://github.com/dvd233/drop-the-act/blob/main/replay/README.md)
 
@@ -31,26 +46,31 @@ How does a coding agent explain two extra files after a one-line edit? I publish
 
 <p align="center">
   <a href="https://github.com/QwenLM/qwen-code/pull/11300"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 1100px)" width="346" srcset="assets/case-qwen.svg">
-    <source media="(prefers-reduced-motion: reduce)" width="32%" srcset="assets/case-qwen.svg">
-    <source media="(max-width: 1100px)" width="346" srcset="assets/case-qwen.svg#motion">
-    <img src="assets/case-qwen.svg#motion" width="32%" alt="Qwen Code #11300. Rollback keeps a branch if a failing checkout hook committed to it."></picture></a>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-qwen.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-qwen.svg">
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-qwen.svg#motion">
+    <img src="assets/case-qwen.svg#motion" width="49%" alt="Qwen Code #11300. A hook commits and then fails. Rollback keeps the new branch so the commit remains reachable."></picture></a>
   <a href="https://github.com/Tencent/WeKnora/pull/3228"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 1100px)" width="346" srcset="assets/case-weknora.svg">
-    <source media="(prefers-reduced-motion: reduce)" width="32%" srcset="assets/case-weknora.svg">
-    <source media="(max-width: 1100px)" width="346" srcset="assets/case-weknora.svg#motion">
-    <img src="assets/case-weknora.svg#motion" width="32%" alt="WeKnora #3228. PDF extraction preserves all four quantities, 124, 237, 68 and 91."></picture></a>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-weknora.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-weknora.svg">
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-weknora.svg#motion">
+    <img src="assets/case-weknora.svg#motion" width="49%" alt="WeKnora #3228. PDF extraction preserves all four quantities, 124, 237, 68 and 91."></picture></a>
+  <a href="https://github.com/ant-design/x/pull/2066"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-request.svg">
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg#motion">
+    <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X #2066. A JSON business error from request A leaves the newer request B active."></picture></a>
   <a href="https://github.com/volcengine/OpenViking/pull/5318"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 1100px)" width="346" srcset="assets/case-openviking.svg">
-    <source media="(prefers-reduced-motion: reduce)" width="32%" srcset="assets/case-openviking.svg">
-    <source media="(max-width: 1100px)" width="346" srcset="assets/case-openviking.svg#motion">
-    <img src="assets/case-openviking.svg#motion" width="32%" alt="OpenViking #5318. New writes use a plugin-specific tag and old sessions still replay. AI-generated PR."></picture></a>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-openviking.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-openviking.svg">
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-openviking.svg#motion">
+    <img src="assets/case-openviking.svg#motion" width="49%" alt="OpenViking #5318. New writes use a plugin-specific tag and old sessions still replay. Fully AI-generated PR."></picture></a>
 </p>
 
-- **[Qwen Code · Git rollback](https://github.com/QwenLM/qwen-code/pull/11300)** — A checkout hook can commit and then fail. I changed rollback to keep the branch if its tip has moved, so the commit stays reachable.
-- **[WeKnora · PDF extraction](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup kept the `Quantity` heading but dropped all four values. The parser now checks the layout before discarding page numbers or chart labels.
-- **[OpenViking · Agent memory](https://github.com/volcengine/OpenViking/pull/5318)** — DeepSeek Harness rejected the old tag when saving a turn. The plugin now writes `plugin:openviking-memory` and still recognizes the old tag on replay. This PR was fully AI-generated.
-- **[Ant Design X · Request state](https://github.com/ant-design/x/pull/2066)** — An HTTP 200 response with `success: false` left the UI loading. I tied cleanup to the request’s signal and added five tests, including one where an older failure arrives during a new request.
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I changed rollback to keep the new branch if a checkout hook committed to it before failing.
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup kept the `Quantity` heading but lost the values. The fix uses layout to distinguish table entries from page numbers and chart labels.
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I tied cleanup to each request’s signal so a late business error can’t clear a newer request’s loading state. Five regression tests cover the fix.
+- **[OpenViking](https://github.com/volcengine/OpenViking/pull/5318)** — The memory plugin writes `plugin:openviking-memory` for DeepSeek Harness and still reads the old tag on replay. This PR was fully AI-generated.
 
 [Browse merged PRs in 26 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
 
