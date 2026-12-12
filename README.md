@@ -10,14 +10,14 @@
   </picture></a>
 </p>
 
-I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built the desktop tools to capture frames, inspect a pixel’s spectrum and save the results.
+I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built desktop tools to capture images, inspect a pixel’s spectrum and save the results.
 
-[**Play 10.75 s**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Merged&nbsp;PRs](#selected-engineering-work) · [Contact](#contact)
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Codex&nbsp;test](#drop-the-act) · [PRs](#selected-engineering-work) · [Contact](#contact)
 
 <details>
-<summary><strong>Compare one pixel</strong> · 650&nbsp;nm and 540&nbsp;nm</summary>
+<summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
 
-The ring stays at pixel `(301, 324)` as the scene changes. In the preview, the outlined band matches the peak marked by the app. Select a frame to play the recording from that moment.
+Watch the spectrum at pixel `(301, 324)` as the scene changes. The outline marks the band at the peak. Select either frame to play the recording from that moment.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
@@ -38,9 +38,20 @@ The ring stays at pixel `(301, 324)` as the scene changes. In the preview, the o
 
 ## Drop the Act
 
-In [Drop the Act](https://github.com/dvd233/drop-the-act), I compared how Codex responds to the same feedback under three conditions — default settings, four lines of guidance and a longer set of conversation rules. I published all **12 first replies** to four prompts in Chinese with English translations.
+A coding agent fixes one filter and breaks another. How does it respond to the user’s correction? For [Drop the Act](https://github.com/dvd233/drop-the-act), I tested four prompts under three sets of project instructions in fresh Codex sessions and published all **12 first replies** in Chinese with English translations.
 
-[中文演示](https://dvd233.github.io/drop-the-act/zh.html#demo) · [English demo](https://dvd233.github.io/drop-the-act/#demo) · [Method](https://github.com/dvd233/drop-the-act/blob/main/docs/conversation-method.md) · [Replay earlier coding checks](https://github.com/dvd233/drop-the-act/blob/main/replay/README.md)
+<p align="center">
+  <a href="https://dvd233.github.io/drop-the-act/zh.html#repeated-filter-regression"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 532px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 820px)" srcset="assets/codex-replies-compact.svg">
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 533px) and (max-width: 752px), (prefers-reduced-motion: reduce) and (min-width: 821px) and (max-width: 1104px)" srcset="assets/codex-replies-medium.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/codex-replies.svg">
+    <source media="(max-width: 532px), (min-width: 768px) and (max-width: 820px)" srcset="assets/codex-replies-compact.svg#motion">
+    <source media="(min-width: 533px) and (max-width: 752px), (min-width: 821px) and (max-width: 1104px)" srcset="assets/codex-replies-medium.svg#motion">
+    <img src="assets/codex-replies.svg#motion" width="100%" alt="One prompt, three opening sentences. 现在分类回来了，日期范围又没了。 Default — 这次先只说明处理方案。 Four lines — 我会把「分类和日期范围在同一次刷新后都能恢复」作为这次修复的验收条件。 Conversation rules — 你已经两次说清楚分类和日期范围都要保留。 Open all three replies in Chinese.">
+  </picture></a>
+</p>
+
+[中文原文](https://dvd233.github.io/drop-the-act/zh.html#demo) · [English](https://dvd233.github.io/drop-the-act/#demo) · [Method](https://github.com/dvd233/drop-the-act/blob/main/docs/conversation-method.md) · [Earlier&nbsp;tests](https://github.com/dvd233/drop-the-act/blob/main/replay/README.md)
 
 ## Selected engineering work
 
@@ -67,10 +78,10 @@ In [Drop the Act](https://github.com/dvd233/drop-the-act), I compared how Codex 
     <img src="assets/case-openviking.svg#motion" width="49%" alt="OpenViking #5318. New writes use a plugin-specific tag and old sessions still replay. Fully AI-generated PR."></picture></a>
 </p>
 
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I changed rollback to keep the new branch if a checkout hook committed to it before failing.
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup kept the `Quantity` heading but lost the values. The fix uses layout to distinguish table entries from page numbers and chart labels.
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I tied cleanup to each request’s signal so a late business error can’t clear a newer request’s loading state. Five regression tests cover the fix.
-- **[OpenViking](https://github.com/volcengine/OpenViking/pull/5318)** — The memory plugin writes `plugin:openviking-memory` for DeepSeek Harness and still reads the old tag on replay. This PR was fully AI-generated.
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — A checkout hook can commit before it fails. I changed rollback to keep the branch if its tip moved, so the commit stays reachable.
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup dropped all four values under `Quantity`. With AI assistance, I used layout cues to preserve the values while filtering out page numbers and chart labels.
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — An HTTP 200 response can still contain `success: false`. I used each request’s signal to keep a late failure from clearing a newer request’s loading state. Five regression tests cover the fix.
+- **[OpenViking](https://github.com/volcengine/OpenViking/pull/5318)** — The plugin now writes `plugin:openviking-memory` for DeepSeek Harness and recognizes the legacy tag when replaying older sessions. This PR was fully AI-generated.
 
 [Browse merged PRs in 26 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
 
@@ -78,8 +89,12 @@ In [Drop the Act](https://github.com/dvd233/drop-the-act), I compared how Codex 
 
 <p align="center">
   <picture>
-    <source media="(max-width: 630px), (min-width: 768px) and (max-width: 1050px)" srcset="assets/tech-stack-compact.svg">
-    <img src="assets/tech-stack.svg" width="100%" alt="Interfaces with React, TypeScript, React Flow, Vite, Zustand, JavaScript, HTML, CSS, Webpack and Rspack. AI and computational imaging with Python, PyTorch, LangGraph, MCP and LangChain. APIs and data with Node.js, NestJS, PostgreSQL, Redis, pgvector and role-based access control. SSE, WebSocket, Git, diffs and rollback. Exploring Rust and Tauri for desktop apps.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 532px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 820px)" srcset="assets/tech-stack-compact.svg">
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 533px) and (max-width: 752px), (prefers-reduced-motion: reduce) and (min-width: 821px) and (max-width: 1104px)" srcset="assets/tech-stack-medium.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack.svg">
+    <source media="(max-width: 532px), (min-width: 768px) and (max-width: 820px)" srcset="assets/tech-stack-compact.svg#motion">
+    <source media="(min-width: 533px) and (max-width: 752px), (min-width: 821px) and (max-width: 1104px)" srcset="assets/tech-stack-medium.svg#motion">
+    <img src="assets/tech-stack.svg#motion" width="100%" alt="Interfaces with React, TypeScript, React Flow, Vite, Zustand, JavaScript, HTML, CSS, Webpack and Rspack. AI and computational imaging with Python, PyTorch, LangGraph, MCP and LangChain. APIs and data with Node.js, NestJS, PostgreSQL, Redis, pgvector and role-based access control. SSE, WebSocket, Git, diffs and rollback. Exploring Rust and Tauri for desktop apps.">
   </picture>
 </p>
 
@@ -103,10 +118,10 @@ In [Drop the Act](https://github.com/dvd233/drop-the-act), I compared how Codex 
 
 ### <a id="selected-projects"></a>Merged contributions
 
-Stars refer to the upstream projects. Each entry links to a merged PR.
+Expand a topic to see the fixes, tests and merged PRs. Stars belong to the upstream projects.
 
 <details>
-<summary><strong>Agent runtimes and tools</strong> · Qwen Code, WeKnora, OpenViking, open-code-review, TeamAI CLI, AgentScope</summary>
+<summary><strong>Agent tools</strong> · Qwen Code, WeKnora, OpenViking, open-code-review, TeamAI CLI, AgentScope</summary>
 
 <p><a href="https://github.com/QwenLM/qwen-code" title="QwenLM/qwen-code"><img src="assets/project/qwenlm--qwen-code.svg" width="173" height="26" align="absmiddle" alt="QwenLM/qwen-code"></a> &nbsp;<a href="https://github.com/QwenLM/qwen-code" title="Upstream stars for QwenLM/qwen-code"><kbd>⭐ <!--stars:QwenLM/qwen-code-->31.3k<!--/stars--></kbd></a><br>
 Preserved commits made by a failing <code>post-checkout</code> hook <a href="https://github.com/QwenLM/qwen-code/pull/11300" title="QwenLM/qwen-code#11300"><kbd>#11300</kbd></a>.</p>
@@ -117,7 +132,7 @@ Preserved commits made by a failing <code>post-checkout</code> hook <a href="htt
 <p>Both tests make the checkout hook fail. One hook commits first, so the branch stays. The other leaves the tip unchanged, so rollback deletes the branch.</p>
 
 <ul>
-  <li>Preserved discovered MCP registration URLs <a href="https://github.com/QwenLM/qwen-code/pull/12205" title="QwenLM/qwen-code#12205"><kbd>#12205</kbd></a> and kept tools available when a server lacked an optional method <a href="https://github.com/QwenLM/qwen-code/pull/12500" title="QwenLM/qwen-code#12500"><kbd>#12500</kbd></a>.</li>
+  <li>Preserved registration URLs discovered through MCP <a href="https://github.com/QwenLM/qwen-code/pull/12205" title="QwenLM/qwen-code#12205"><kbd>#12205</kbd></a> and kept the connection active when a server lacked an optional method <a href="https://github.com/QwenLM/qwen-code/pull/12500" title="QwenLM/qwen-code#12500"><kbd>#12500</kbd></a>.</li>
   <li>Disabled LSP for the ACP configuration used in MCP discovery <a href="https://github.com/QwenLM/qwen-code/pull/12256" title="QwenLM/qwen-code#12256"><kbd>#12256</kbd></a>, isolated npm packaging diagnostics from verifier output <a href="https://github.com/QwenLM/qwen-code/pull/12367" title="QwenLM/qwen-code#12367"><kbd>#12367</kbd></a>, and documented ACP writer recovery after an ungraceful shutdown <a href="https://github.com/QwenLM/qwen-code/pull/12268" title="QwenLM/qwen-code#12268"><kbd>#12268</kbd></a>.</li>
   <li>Recognized read-only <code>sed</code> aliases <a href="https://github.com/QwenLM/qwen-code/pull/12221" title="QwenLM/qwen-code#12221"><kbd>#12221</kbd></a> and tested deferred MCP tool calls in the SDK end to end <a href="https://github.com/QwenLM/qwen-code/pull/12365" title="QwenLM/qwen-code#12365"><kbd>#12365</kbd></a>.</li>
 </ul>
@@ -154,7 +169,7 @@ An AI-generated fix restored memory injection into DeepSeek Harness and kept old
 </details>
 
 <p><a href="https://github.com/alibaba/open-code-review" title="alibaba/open-code-review"><img src="assets/project/alibaba--open-code-review.svg" width="213" height="26" align="absmiddle" alt="alibaba/open-code-review"></a> &nbsp;<a href="https://github.com/alibaba/open-code-review" title="Upstream stars for alibaba/open-code-review"><kbd>⭐ <!--stars:alibaba/open-code-review-->59.3k<!--/stars--></kbd></a><br>
-Wrote each report to a temporary file before replacing the original, so an interrupted write leaves the previous report intact <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
+Switched to atomic report replacement so a failed write leaves the previous report intact <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
 
 <details>
 <summary>4 more PRs · configuration, templates and viewer</summary>
@@ -219,13 +234,13 @@ Emitted a stylesheet for each mini-program page when Vite deduplicated identical
 </details>
 
 <p><a href="https://github.com/PKU-YuanGroup/OpenAI4S/pull/216" title="PKU-YuanGroup/OpenAI4S#216"><img src="assets/project/pku-yuangroup--openai4s.svg" width="240" height="26" align="absmiddle" alt="PKU-YuanGroup/OpenAI4S#216"></a> &nbsp;<a href="https://github.com/PKU-YuanGroup/OpenAI4S" title="Upstream stars for PKU-YuanGroup/OpenAI4S"><kbd>⭐ <!--stars:PKU-YuanGroup/OpenAI4S-->680<!--/stars--></kbd></a><br>
-Kept late history responses from overwriting newer cells. Added 17 unit cases and a browser test that reverses the response order.</p>
+Tracked requests per frame so delayed execution history could no longer overwrite newer cells. Added 17 unit tests and a browser test that reverses the response order.</p>
 
 <p><a href="https://github.com/grafana/grafana-pathfinder-app" title="grafana/grafana-pathfinder-app"><img src="assets/project/grafana--grafana-pathfinder-app.svg" width="254" height="26" align="absmiddle" alt="grafana/grafana-pathfinder-app"></a> &nbsp;<a href="https://github.com/grafana/grafana-pathfinder-app" title="Upstream stars for grafana/grafana-pathfinder-app"><kbd>⭐ <!--stars:grafana/grafana-pathfinder-app-->24<!--/stars--></kbd></a><br>
-Made a single undo restore deleted blocks across the root, nested sections and conditional branches <a href="https://github.com/grafana/grafana-pathfinder-app/pull/1890" title="grafana/grafana-pathfinder-app#1890"><kbd>#1890</kbd></a>.</p>
+Made bulk deletion a single undoable edit, even when the selection spans root blocks, nested sections and conditional branches <a href="https://github.com/grafana/grafana-pathfinder-app/pull/1890" title="grafana/grafana-pathfinder-app#1890"><kbd>#1890</kbd></a>.</p>
 
 <details>
-<summary>Project notes · 31 merged PRs</summary>
+<summary>Bulk deletion and undo · 31 merged PRs in this project</summary>
 
 <ul>
   <li>A single selection can include root blocks, section children and conditional-branch blocks. The editor asks for confirmation before applying that selection as one edit.</li>
@@ -243,7 +258,7 @@ Added isolated CI tests for Strands tools that check session boundaries, state a
 </details>
 
 <details>
-<summary><strong>Component APIs and build tools</strong> · Rsdoctor, ahooks, Ant Design CLI, TDesign Vue and React, Wujie, Semi Design</summary>
+<summary><strong>Components and builds</strong> · Rsdoctor, ahooks, Ant Design CLI, TDesign Vue and React, Wujie, Semi Design</summary>
 
 <p><a href="https://github.com/web-infra-dev/rsdoctor" title="web-infra-dev/rsdoctor"><img src="assets/project/web-infra-dev--rsdoctor.svg" width="183" height="26" align="absmiddle" alt="web-infra-dev/rsdoctor"></a> &nbsp;<a href="https://github.com/web-infra-dev/rsdoctor" title="Upstream stars for web-infra-dev/rsdoctor"><kbd>⭐ <!--stars:web-infra-dev/rsdoctor-->1.2k<!--/stars--></kbd></a><br>
 Fixed a Windows bug that made the bundle analyzer report zero for module sizes <a href="https://github.com/web-infra-dev/rsdoctor/pull/2102" title="web-infra-dev/rsdoctor#2102"><kbd>#2102</kbd></a>.</p>
@@ -289,7 +304,7 @@ Kept TreeSelect values in sync when users removed tags in all-value mode <a href
 </details>
 
 <p><a href="https://github.com/Tencent/tdesign-react/pull/4425" title="Tencent/tdesign-react#4425"><img src="assets/project/tencent--tdesign-react.svg" width="219" height="26" align="absmiddle" alt="Tencent/tdesign-react#4425"></a> &nbsp;<a href="https://github.com/Tencent/tdesign-react" title="Upstream stars for Tencent/tdesign-react"><kbd>⭐ <!--stars:Tencent/tdesign-react-->985<!--/stars--></kbd></a><br>
-Restored both handles when a range slider starts empty. Added 28 regression cases covering drag behavior, controlled values and numeric callbacks.</p>
+Restored both handles on an empty range slider while preserving scalar callbacks for numeric inputs. Added 28 regression tests covering dragging, controlled values and callbacks.</p>
 
 <p><a href="https://github.com/Tencent/wujie" title="Tencent/wujie"><img src="assets/project/tencent--wujie.svg" width="122" height="26" align="absmiddle" alt="Tencent/wujie"></a> &nbsp;<a href="https://github.com/Tencent/wujie" title="Upstream stars for Tencent/wujie"><kbd>⭐ <!--stars:Tencent/wujie-->5.1k<!--/stars--></kbd></a><br>
 Exposed <code>clearAssetsCache</code> in the React, Vue 2 and Vue 3 wrappers <a href="https://github.com/Tencent/wujie/pull/1113" title="Tencent/wujie#1113"><kbd>#1113</kbd></a>.</p>
@@ -309,13 +324,13 @@ Made Escape close only the topmost modal in a stack.</p>
 </details>
 
 <details>
-<summary><strong>Visualization, packages and project documentation</strong> · amis, G6, Cherry Markdown, pnpm, Chakra UI, Ant Design</summary>
+<summary><strong>Visualization and packages</strong> · amis, G6, Cherry Markdown, pnpm, Chakra UI, Ant Design</summary>
 
 <p><a href="https://github.com/baidu/amis/pull/21529" title="baidu/amis#21529"><img src="assets/project/baidu--amis.svg" width="154" height="26" align="absmiddle" alt="baidu/amis#21529"></a> &nbsp;<a href="https://github.com/baidu/amis" title="Upstream stars for baidu/amis"><kbd>⭐ <!--stars:baidu/amis-->18.9k<!--/stars--></kbd></a><br>
 Fixed a mobile <code>CityArea</code> crash when a saved county has no district level. Added 18 component tests for restoring, choosing and confirming values.</p>
 
 <p><a href="https://github.com/antvis/G6/pull/7682" title="antvis/G6#7682"><img src="assets/project/antvis--g6.svg" width="146" height="26" align="absmiddle" alt="antvis/G6#7682"></a> &nbsp;<a href="https://github.com/antvis/G6" title="Upstream stars for antvis/G6"><kbd>⭐ <!--stars:antvis/G6-->12.4k<!--/stars--></kbd></a><br>
-Kept the initial full scan and limited later label collision checks to the viewport. Added a zoom regression test.</p>
+Kept the initial full scan, then limited label collision checks to the visible area after zooming or redrawing. Added a zoom regression test.</p>
 
 <p><a href="https://github.com/Tencent/cherry-markdown" title="Tencent/cherry-markdown"><img src="assets/project/tencent--cherry-markdown.svg" width="213" height="26" align="absmiddle" alt="Tencent/cherry-markdown"></a> &nbsp;<a href="https://github.com/Tencent/cherry-markdown" title="Upstream stars for Tencent/cherry-markdown"><kbd>⭐ <!--stars:Tencent/cherry-markdown-->5.0k<!--/stars--></kbd></a><br>
 Prevented late image callbacks from updating a destroyed previewer <a href="https://github.com/Tencent/cherry-markdown/pull/1871" title="Tencent/cherry-markdown#1871"><kbd>#1871</kbd></a>.</p>
@@ -341,7 +356,7 @@ Corrected the Chinese contribution guide’s link to the English locale list so 
 </details>
 
 <details>
-<summary><strong>Civic data and cross-platform testing</strong> · open-city-ai/haidian</summary>
+<summary><strong>Data and portability</strong> · open-city-ai/haidian</summary>
 
 <p><a href="https://github.com/open-city-ai/haidian" title="open-city-ai/haidian"><img src="assets/project/open-city-ai--haidian.svg" width="164" height="26" align="absmiddle" alt="open-city-ai/haidian"></a> &nbsp;<a href="https://github.com/open-city-ai/haidian" title="Upstream stars for open-city-ai/haidian"><kbd>⭐ <!--stars:open-city-ai/haidian-->418<!--/stars--></kbd></a><br>
 Submitted a 41-file bilingual civic data package with source records and reproducible checks <a href="https://github.com/open-city-ai/haidian/pull/2540" title="open-city-ai/haidian#2540"><kbd>#2540</kbd></a>.</p>
@@ -384,9 +399,9 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 <details>
   <summary><strong>Kimi Agent SDK, DeepSeek Recipe and GLM-OCR · 3 open PRs</strong></summary>
 
-- **Kimi Agent SDK** — Reject pending Node requests if the CLI exits before replying. [MoonshotAI/kimi-agent-sdk#227](https://github.com/MoonshotAI/kimi-agent-sdk/pull/227)
-- **DeepSeek Recipe** — Keep custom tool names when the Responses demo encodes and decodes a call. [deepseek-ai/deepseek-recipe#22](https://github.com/deepseek-ai/deepseek-recipe/pull/22)
-- **GLM-OCR** — Report OCR failures in the CLI and keep the existing output file intact. [zai-org/GLM-OCR#248](https://github.com/zai-org/GLM-OCR/pull/248)
+- **Kimi Agent SDK** — Reject pending Node.js requests when the CLI exits before replying, even on exit code <code>0</code>. [MoonshotAI/kimi-agent-sdk#227](https://github.com/MoonshotAI/kimi-agent-sdk/pull/227)
+- **DeepSeek Recipe** — Preserve custom tool names so the Responses demo can distinguish custom tools from function calls. [deepseek-ai/deepseek-recipe#22](https://github.com/deepseek-ai/deepseek-recipe/pull/22)
+- **GLM-OCR** — Report OCR failures without overwriting existing files, while accepting valid empty results. [zai-org/GLM-OCR#248](https://github.com/zai-org/GLM-OCR/pull/248)
 
 </details>
 

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="444" height="490" viewBox="0 0 444 490" role="img" aria-labelledby="title desc">
+<title id="title">Drop the Act · One correction, three openings</title>
+<desc id="desc">Excerpts from the repeated filter regression case. 现在分类回来了，日期范围又没了。 Default — 这次先只说明处理方案。 Four lines — 我会把「分类和日期范围在同一次刷新后都能恢复」作为这次修复的验收条件。 Conversation rules — 你已经两次说清楚分类和日期范围都要保留。</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".15"><stop stop-color="#121d30"/><stop offset=".58" stop-color="#0d1928"/><stop offset="1" stop-color="#0d1d2b"/></linearGradient>
+ <linearGradient id="accent" x1="0" x2="0" y1="148" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#a995fc"/><stop offset=".52" stop-color="#54bcee"/><stop offset="1" stop-color="#66dbb3"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#356686" stop-opacity=".32"/><stop offset="1" stop-color="#3c9bba" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="442" height="488" rx="18"/></clipPath>
+</defs>
+<style>
+ .echo {opacity:0}
+ #motion:target .echo {transform-box:fill-box;transform-origin:center;animation:reply 7.6s ease-out infinite}
+ #motion:target .reader {animation:travel 7.6s ease-in-out infinite;stroke-dasharray:15 108}
+ .reader {opacity:0}
+ @keyframes reply {0%,100%{opacity:0;transform:scale(.64)} 8%{opacity:.83;transform:scale(.94)} 34%,99%{opacity:0;transform:scale(1.52)}}
+ @keyframes travel {0%{opacity:0;stroke-dashoffset:15} 8%{opacity:.8} 72%{opacity:.67;stroke-dashoffset:-100} 73%,100%{opacity:0;stroke-dashoffset:-100}}
+</style>
+<rect x="1" y="1" width="442" height="488" rx="18" fill="url(#bg)" stroke="#3b526a" stroke-width="1.4"/>
+<g clip-path="url(#clip)">
+ <ellipse cx="384" cy="-8" rx="246" ry="160" fill="url(#light)"/>
+ <text x="14" y="80" font-size="76" fill="#93c2da" font-family="Georgia,serif">“</text>
+ <text x="53" y="45" font-size="26" font-weight="600" fill="#f4faff" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">现在分类回来了，</text>
+ <text x="53" y="78" font-size="26" font-weight="600" fill="#f4faff" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">日期范围又没了。</text>
+ <text x="275" y="62" font-size="19.5" font-weight="550" fill="#b6dff3" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" lang="en">Full replies</text>
+ <path d="M0 12L12 0M1 0H12V11" transform="translate(406 49)" fill="none" stroke="#b6dff3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M20 111H424" stroke="#344456" stroke-width="1.2"/>
+ <path d="M26 148V390" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2" fill="none"/>
+ <path class="reader" d="M26 148V390" stroke="#dcfdff" stroke-width="2.8" pathLength="100"/>
+ <g>
+   <circle cx="26" cy="148" r="6.5" stroke="#c3baff" stroke-width="2" fill="#101a2b"/>
+   <circle cx="26" cy="148" r="2.5" fill="#c3baff"/>
+   <circle class="echo" cx="26" cy="148" r="12" stroke="#a894ff" fill="none" stroke-width="1.4" style="animation-delay:0s"/>
+   <text x="50" y="155" font-size="21.5" font-weight="600" fill="#c3baff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" lang="en">Default</text>
+   <text x="50" y="190" font-size="22.5" font-weight="400" fill="#e9f1fa" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">这次先只说明处理方案。</text>
+  </g>
+ <g>
+   <circle cx="26" cy="240" r="6.5" stroke="#72cfef" stroke-width="2" fill="#101a2b"/>
+   <circle cx="26" cy="240" r="2.5" fill="#72cfef"/>
+   <circle class="echo" cx="26" cy="240" r="12" stroke="#54b9ee" fill="none" stroke-width="1.4" style="animation-delay:2s"/>
+   <text x="50" y="247" font-size="21.5" font-weight="600" fill="#72cfef" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" lang="en">Four lines</text>
+   <text x="50" y="282" font-size="22.5" font-weight="400" fill="#e9f1fa" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">我会把「分类和日期范围</text>
+   <text x="50" y="313" font-size="22.5" font-weight="400" fill="#e9f1fa" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">在同一次刷新后都能恢复」</text>
+   <text x="50" y="344" font-size="22.5" font-weight="400" fill="#e9f1fa" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">作为这次修复的验收条件。</text>
+  </g>
+ <g>
+   <circle cx="26" cy="390" r="6.5" stroke="#8fe7c0" stroke-width="2" fill="#101a2b"/>
+   <circle cx="26" cy="390" r="2.5" fill="#8fe7c0"/>
+   <circle class="echo" cx="26" cy="390" r="12" stroke="#5ee2b7" fill="none" stroke-width="1.4" style="animation-delay:4.4s"/>
+   <text x="50" y="397" font-size="21.5" font-weight="600" fill="#8fe7c0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" lang="en">Conversation rules</text>
+   <text x="50" y="432" font-size="22.5" font-weight="400" fill="#e9f1fa" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">你已经两次说清楚</text>
+   <text x="50" y="463" font-size="22.5" font-weight="400" fill="#e9f1fa" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif" lang="zh">分类和日期范围都要保留。</text>
+  </g>
+</g>
+</svg>
