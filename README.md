@@ -12,7 +12,7 @@
 
 I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built desktop tools to capture images, inspect a pixel’s spectrum and save the results.
 
-[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Codex&nbsp;test](#drop-the-act) · [PRs](#selected-engineering-work) · [Contact](#contact)
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Merged&nbsp;PRs](#selected-engineering-work) · [Contact](#contact)
 
 <details>
 <summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
@@ -36,23 +36,6 @@ Watch the spectrum at pixel `(301, 324)` as the scene changes. The outline marks
 
 <sub>Earlier private prototype · public demo. Code&nbsp;and&nbsp;data&nbsp;remain&nbsp;private.</sub>
 
-## Drop the Act
-
-A coding agent fixes one filter and breaks another. How does it respond to the user’s correction? For [Drop the Act](https://github.com/dvd233/drop-the-act), I tested four prompts under three sets of project instructions in fresh Codex sessions and published all **12 first replies** in Chinese with English translations.
-
-<p align="center">
-  <a href="https://dvd233.github.io/drop-the-act/zh.html#repeated-filter-regression"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 532px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 820px)" srcset="assets/codex-replies-compact.svg">
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 533px) and (max-width: 752px), (prefers-reduced-motion: reduce) and (min-width: 821px) and (max-width: 1104px)" srcset="assets/codex-replies-medium.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/codex-replies.svg">
-    <source media="(max-width: 532px), (min-width: 768px) and (max-width: 820px)" srcset="assets/codex-replies-compact.svg#motion">
-    <source media="(min-width: 533px) and (max-width: 752px), (min-width: 821px) and (max-width: 1104px)" srcset="assets/codex-replies-medium.svg#motion">
-    <img src="assets/codex-replies.svg#motion" width="100%" alt="One prompt, three opening sentences. 现在分类回来了，日期范围又没了。 Default — 这次先只说明处理方案。 Four lines — 我会把「分类和日期范围在同一次刷新后都能恢复」作为这次修复的验收条件。 Conversation rules — 你已经两次说清楚分类和日期范围都要保留。 Open all three replies in Chinese.">
-  </picture></a>
-</p>
-
-[中文原文](https://dvd233.github.io/drop-the-act/zh.html#demo) · [English](https://dvd233.github.io/drop-the-act/#demo) · [Method](https://github.com/dvd233/drop-the-act/blob/main/docs/conversation-method.md) · [Earlier&nbsp;tests](https://github.com/dvd233/drop-the-act/blob/main/replay/README.md)
-
 ## Selected engineering work
 
 <p align="center">
@@ -71,19 +54,19 @@ A coding agent fixes one filter and breaks another. How does it respond to the u
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-request.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg#motion">
     <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X #2066. A JSON business error from request A leaves the newer request B active."></picture></a>
-  <a href="https://github.com/volcengine/OpenViking/pull/5318"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-openviking.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-openviking.svg">
-    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-openviking.svg#motion">
-    <img src="assets/case-openviking.svg#motion" width="49%" alt="OpenViking #5318. New writes use a plugin-specific tag and old sessions still replay. Fully AI-generated PR."></picture></a>
+  <a href="https://github.com/bytedance/flowgram.ai/pull/1223"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-flowgram.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-flowgram.svg">
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-flowgram.svg#motion">
+    <img src="assets/case-flowgram.svg#motion" width="49%" alt="ByteDance FlowGram #1223. Reserving IDs in a paste batch keeps two connected nodes distinct and prevents a self-loop."></picture></a>
 </p>
 
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — A checkout hook can commit before it fails. I changed rollback to keep the branch if its tip moved, so the commit stays reachable.
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup dropped all four values under `Quantity`. With AI assistance, I used layout cues to preserve the values while filtering out page numbers and chart labels.
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — An HTTP 200 response can still contain `success: false`. I used each request’s signal to keep a late failure from clearing a newer request’s loading state. Five regression tests cover the fix.
-- **[OpenViking](https://github.com/volcengine/OpenViking/pull/5318)** — The plugin now writes `plugin:openviking-memory` for DeepSeek Harness and recognizes the legacy tag when replaying older sessions. This PR was fully AI-generated.
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I changed rollback to keep a new branch if a checkout hook made a commit before failing.
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup dropped all four values under `Quantity`. With AI assistance, I used page layout to distinguish table entries from page numbers and chart labels.
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I tied cleanup to each request’s signal so a late `success: false` response can’t clear a newer request’s loading state. Five regression tests cover the fix.
+- **[FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** — Pasting two connected nodes could turn their edge into a self-loop. I reserved IDs across the entire paste batch in both workflow editor demos.
 
-[Browse merged PRs in 26 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
+[Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
 
 ## Tech stack
 
@@ -111,6 +94,8 @@ A coding agent fixes one filter and breaks another. How does it respond to the u
   <a href="https://github.com/zai-org/zcode-plugins" title="ZCode"><picture><source media="(max-width: 388px)" srcset="assets/tool-zcode.svg" width="114" height="42"><img src="assets/tool-zcode.svg" alt="ZCode"></picture></a>
   <a href="https://github.com/deepseek-ai/deepseek-harness" title="DeepSeek Harness"><picture><source media="(max-width: 388px)" srcset="assets/tool-deepseek-harness.svg" width="114" height="42"><img src="assets/tool-deepseek-harness.svg" alt="DeepSeek Harness"></picture></a>
 </p>
+
+<a id="drop-the-act"></a>[Drop the Act](https://github.com/dvd233/drop-the-act) (in progress) explores how Codex responds to user corrections.
 
 </details>
 
@@ -159,7 +144,14 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 An AI-generated fix restored memory injection into DeepSeek Harness and kept older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
 
 <details>
-<summary>2 more AI-generated PRs</summary>
+<summary>Memory replay diagram and two more AI-generated PRs</summary>
+
+<p align="center">
+  <a href="https://github.com/volcengine/OpenViking/pull/5318"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-openviking.svg">
+    <img src="assets/case-openviking.svg#motion" width="420" alt="OpenViking #5318. New writes use plugin:openviking-memory and old sessions still replay. Fully AI-generated PR.">
+  </picture></a>
+</p>
 
 <ul>
   <li>Kept broad MCP recall queries from being narrowed to the process workspace <a href="https://github.com/volcengine/OpenViking/pull/5346" title="volcengine/OpenViking#5346"><kbd>#5346</kbd></a>.</li>
@@ -213,7 +205,7 @@ Reassembled streamed Base64 chunks with matching block IDs so replay restores on
 </details>
 
 <details>
-<summary><strong>AI interfaces and editors</strong> · Ant Design X, Taro, OpenAI4S, Grafana, MUI, CopilotKit</summary>
+<summary><strong>AI interfaces and editors</strong> · Ant Design X, Taro, FlowGram, OpenAI4S, Grafana, MUI, CopilotKit</summary>
 
 <p><a href="https://github.com/ant-design/x/pull/2066" title="ant-design/x#2066"><img src="assets/project/ant-design--x.svg" width="150" height="26" align="absmiddle" alt="ant-design/x#2066"></a> &nbsp;<a href="https://github.com/ant-design/x" title="Upstream stars for ant-design/x"><kbd>⭐ <!--stars:ant-design/x-->4.9k<!--/stars--></kbd></a><br>
 Cleared <code>XRequest</code>’s loading state on a JSON business error only if the failing request was still current.</p>
@@ -232,6 +224,9 @@ Emitted a stylesheet for each mini-program page when Vite deduplicated identical
 </ul>
 
 </details>
+
+<p><a href="https://github.com/bytedance/flowgram.ai/pull/1223" title="bytedance/flowgram.ai#1223"><img src="assets/project/bytedance--flowgram-ai.svg" width="219" height="26" align="absmiddle" alt="bytedance/flowgram.ai#1223"></a> &nbsp;<a href="https://github.com/bytedance/flowgram.ai" title="Upstream stars for bytedance/flowgram.ai"><kbd>⭐ <!--stars:bytedance/flowgram.ai-->8.6k<!--/stars--></kbd></a><br>
+Reserved clipboard IDs and newly assigned IDs during paste in two workflow editor demos. Eight of the 12 regression tests failed with the old allocator. All 12 passed with the fix.</p>
 
 <p><a href="https://github.com/PKU-YuanGroup/OpenAI4S/pull/216" title="PKU-YuanGroup/OpenAI4S#216"><img src="assets/project/pku-yuangroup--openai4s.svg" width="240" height="26" align="absmiddle" alt="PKU-YuanGroup/OpenAI4S#216"></a> &nbsp;<a href="https://github.com/PKU-YuanGroup/OpenAI4S" title="Upstream stars for PKU-YuanGroup/OpenAI4S"><kbd>⭐ <!--stars:PKU-YuanGroup/OpenAI4S-->680<!--/stars--></kbd></a><br>
 Tracked requests per frame so delayed execution history could no longer overwrite newer cells. Added 17 unit tests and a browser test that reverses the response order.</p>

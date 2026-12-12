@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" role="img" aria-labelledby="title desc">
+  <title id="title">FlowGram · Merged PR #1223</title>
+  <desc id="desc">A pasted edge can turn into a self-loop when two workflow nodes receive ID B. Reserving IDs keeps the two nodes distinct. B and C are illustrative identifiers.</desc>
+  <defs>
+    <linearGradient id="night" x1="1" y1="0" x2=".1" y2="1"><stop stop-color="#392738"/><stop offset=".87" stop-color="#0c1622"/></linearGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".75" fill="#c4d6dc" opacity=".17"/></pattern>
+  </defs>
+  <style>
+    text {font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f6f8ff}
+    .muted {font-size:17px;fill:#c2cfdf}
+    .code,.figure {font-family:ui-monospace,Consolas,monospace;font-size:18px;fill:#e2ecff}
+    .figure {font-size:24px;font-weight:600;fill:#ffc18f}
+    .axis {stroke:#8096af;opacity:.6;fill:none;stroke-width:1.35}
+    .route,.stroke,.tag,.dot,.highlight {stroke:#ffc18f;fill:none;stroke-width:1.8}
+    .route {opacity:.85;stroke-width:2.3}
+    .stroke {opacity:0;stroke:white;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:14 101}
+    .tag {stroke-opacity:.6;fill:#392738}
+    .dot {fill:#11202f;stroke-width:2.4}
+    .bright {fill:#ffc18f;stroke:white;stroke-width:1.4}
+    .highlight {opacity:0;animation:soft 8s ease-in-out infinite}
+    #motion:target .stroke {animation:travel 6s ease-in-out infinite}
+    #motion:target .highlight {animation:arrive 6s ease-in-out infinite}
+    .loop {fill:none;stroke:#fb9285;stroke-width:2.3;stroke-linecap:round}
+    .ring {opacity:.6;fill:none;stroke:#ffc18f;stroke-width:1.8}
+    .flow {fill:none;stroke:#fff4d9;stroke-width:3;stroke-linecap:round;opacity:0}
+    #motion:target .flow {stroke-dasharray:13 112;animation:carry 6s ease-in-out infinite}
+    @keyframes carry {0%,23% {opacity:0;stroke-dashoffset:15} 26%,52% {opacity:1} 63%,100% {opacity:0;stroke-dashoffset:-100}}
+    @keyframes soft {0%,100% {opacity:.04} 50% {opacity:.38}}
+    @keyframes travel {0% {stroke-dashoffset:14;opacity:0} 12%,40% {opacity:1} 54%,100% {stroke-dashoffset:-100;opacity:0}}
+    @keyframes arrive {0%,26%,81%,100%{opacity:0} 44%,57%{opacity:.94}}
+  </style>
+  <rect x="3.5" y="3" width="413" height="208" rx="15" fill="url(#night)" stroke="#34465b" stroke-width="1.25"/>
+  <rect x="15" y="53" width="390" height="106" fill="url(#grid)"/>
+  <path d="M27 50H393M27 164H393" class="axis" style="opacity:.24"/>
+  <text x="26" y="36" font-size="22" font-weight="630">FlowGram</text>
+  <text x="150" y="35" font-size="16" style="fill:#ffd3ae">ByteDance</text>
+  <text class="code" x="370" y="35" text-anchor="end" style="fill:#ffc18f">#1223</text>
+  <path d="M381 34l11-11m-10 0h10v10" fill="none" stroke="#ffc18f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g aria-hidden="true">
+    <path class="axis" d="M184 65v83" stroke-dasharray="3 5"/>
+    <path class="loop" d="M79 99C36 99 48 63 100 63S163 99 124 99"/>
+    <path class="loop" stroke-linejoin="round" d="M132 93l-9 6 9 6"/>
+    <g transform="translate(101 98)">
+      <rect x="-21" y="-17" rx="8" width="42" height="34" fill="#1a1e2c" stroke="#fb9285" stroke-width="1.9"/>
+      <text x="0" y="7" text-anchor="middle" class="code" style="font-size:20px">B</text>
+
+    </g>
+    <text class="muted" x="101" y="147" text-anchor="middle">ID collision</text>
+    <path d="M256 98H339" class="route"/>
+    <path d="M256 98H339" pathLength="100" class="flow"/>
+    <path d="M330 92l9 6-9 6" class="route" stroke-linejoin="round"/>
+    <g transform="translate(234 98)">
+      <rect x="-21" y="-17" rx="8" width="42" height="34" fill="#1a1e2c" stroke="#ffc18f" stroke-width="1.9"/>
+      <text x="0" y="7" text-anchor="middle" class="code" style="font-size:20px">C</text>
+      <rect x="-24" y="-20" width="48" height="40" rx="10" class="highlight" style="animation-delay:-0.91s"/>
+    </g>
+    <g transform="translate(361 98)">
+      <rect x="-21" y="-17" rx="8" width="42" height="34" fill="#1a1e2c" stroke="#ffc18f" stroke-width="1.9"/>
+      <text x="0" y="7" text-anchor="middle" class="code" style="font-size:20px">B</text>
+      <rect x="-24" y="-20" width="48" height="40" rx="10" class="highlight" style="animation-delay:0.46s"/>
+    </g>
+    <text class="muted" x="298" y="147" text-anchor="middle">IDs reserved</text>
+  </g>
+  <text x="26" y="194" font-size="19.5" font-weight="600" letter-spacing="-.25">Keep pasted nodes distinct</text>
+</svg>
