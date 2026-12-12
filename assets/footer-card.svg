@@ -1,54 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116" role="img">
-  <title>Spectral trace, 400 to 700 nm</title>
-  <style>.paper{fill:#192128}.legend{fill:#dce4e1}.rule{stroke:#6c827e}</style>
-  <rect x="1" y="1" width="958" height="114" rx="11" class="paper"/>
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" width="960" height="78" viewBox="0 0 960 78" role="img">
+  <title>Wavelength scale from 400 to 700 nm. Back to top</title>
+  <style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#eff6fc} .hint{fill:#b5c8da} .mono{font-family:ui-monospace,Consolas,monospace}
+    .reveal {opacity:0}
+    #motion:target .reveal{animation:pass 8s ease-in-out infinite}
+      @keyframes pass{0%,100%{opacity:.1;transform:translateX(0)}50%{opacity:1;transform:translateX(896px)}}
+  </style>
   <defs>
-    <linearGradient id="trace">
-      <stop offset="0" stop-color="#ad99da"/>
-      <stop offset="0.3" stop-color="#86c8d8"/>
-      <stop offset="0.5" stop-color="#a5d4ba"/>
-      <stop offset="0.7" stop-color="#ded697"/>
-      <stop offset="1" stop-color="#db9ca9"/>
-    </linearGradient>
+    <linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="32" x2="928"><stop offset="0" stop-color="#9c84ff"/><stop offset="0.16666666666666666" stop-color="#649aff"/><stop offset="0.3333333333333333" stop-color="#53d1f1"/><stop offset="0.5" stop-color="#52e7b6"/><stop offset="0.6666666666666666" stop-color="#edd876"/><stop offset="0.8333333333333334" stop-color="#ffa762"/><stop offset="1" stop-color="#fa707e"/></linearGradient>
+    <radialGradient id="glint"><stop stop-color="#fff"/><stop offset="1" stop-color="#b4f8ff" stop-opacity="0"/></radialGradient>
   </defs>
-  <text x="44" y="28" font-size="14" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-weight="600" class="legend">Spectral trace</text>
-  <path d="M44 61C87.6 61.0 87.6 59.0 131.2 59.0C174.8 59.0 174.8 62.0 218.4 62.0C257.6 62.0 257.6 60.0 296.9 60.0C340.5 60.0 340.5 64.0 384.1 64.0C427.7 64.0 427.7 57.0 471.3 57.0C501.8 57.0 501.8 46.0 532.3 46.0C571.6 46.0 571.6 50.0 610.8 50.0C641.3 50.0 641.3 56.0 671.8 56.0C706.7 56.0 706.7 52.0 741.6 52.0C785.2 52.0 785.2 58.0 828.8 58.0C872.4 58.0 872.4 61.0 916.0 61.0" fill="none" stroke="url(#trace)" stroke-width="2"/>
-  <path d="M44.0 71v5" class="rule"/>
-  <path d="M73.1 71v2" class="rule"/>
-  <path d="M102.1 71v2" class="rule"/>
-  <path d="M131.2 71v2" class="rule"/>
-  <path d="M160.3 71v2" class="rule"/>
-  <path d="M189.3 71v2" class="rule"/>
-  <path d="M218.4 71v2" class="rule"/>
-  <path d="M247.5 71v2" class="rule"/>
-  <path d="M276.5 71v2" class="rule"/>
-  <path d="M305.6 71v2" class="rule"/>
-  <path d="M334.7 71v5" class="rule"/>
-  <path d="M363.7 71v2" class="rule"/>
-  <path d="M392.8 71v2" class="rule"/>
-  <path d="M421.9 71v2" class="rule"/>
-  <path d="M450.9 71v2" class="rule"/>
-  <path d="M480.0 71v2" class="rule"/>
-  <path d="M509.1 71v2" class="rule"/>
-  <path d="M538.1 71v2" class="rule"/>
-  <path d="M567.2 71v2" class="rule"/>
-  <path d="M596.3 71v2" class="rule"/>
-  <path d="M625.3 71v5" class="rule"/>
-  <path d="M654.4 71v2" class="rule"/>
-  <path d="M683.5 71v2" class="rule"/>
-  <path d="M712.5 71v2" class="rule"/>
-  <path d="M741.6 71v2" class="rule"/>
-  <path d="M770.7 71v2" class="rule"/>
-  <path d="M799.7 71v2" class="rule"/>
-  <path d="M828.8 71v2" class="rule"/>
-  <path d="M857.9 71v2" class="rule"/>
-  <path d="M886.9 71v2" class="rule"/>
-  <path d="M916.0 71v5" class="rule"/>
-  <text x="44.0" y="92" text-anchor="start" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="11" class="legend">400 nm</text>
-  <text x="334.6666666666667" y="92" text-anchor="middle" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="11" class="legend">500</text>
-  <text x="625.3333333333334" y="92" text-anchor="middle" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="11" class="legend">600</text>
-  <text x="916.0" y="92" text-anchor="end" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="11" class="legend">700 nm</text>
-  <circle r="3.1" fill="#f1dfab">
-    <animateMotion path="M44 61C87.6 61.0 87.6 59.0 131.2 59.0C174.8 59.0 174.8 62.0 218.4 62.0C257.6 62.0 257.6 60.0 296.9 60.0C340.5 60.0 340.5 64.0 384.1 64.0C427.7 64.0 427.7 57.0 471.3 57.0C501.8 57.0 501.8 46.0 532.3 46.0C571.6 46.0 571.6 50.0 610.8 50.0C641.3 50.0 641.3 56.0 671.8 56.0C706.7 56.0 706.7 52.0 741.6 52.0C785.2 52.0 785.2 58.0 828.8 58.0C872.4 58.0 872.4 61.0 916.0 61.0" dur="12s" keyPoints="0;0;1;1;0" keyTimes="0;.11;.59;.68;1" calcMode="linear" repeatCount="indefinite"/>
-  </circle>
+  <rect width="960" height="78" rx="12" fill="#0d1826"/>
+  <path d="M32 23H928" stroke="url(#ribbon)" stroke-width="2.6"/>
+  <path d="M32 27v10
+M61.87 27v4
+M91.73 27v4
+M121.6 27v4
+M151.47 27v4
+M181.33 27v10
+M211.2 27v4
+M241.07 27v4
+M270.93 27v4
+M300.8 27v4
+M330.67 27v10
+M360.53 27v4
+M390.4 27v4
+M420.27 27v4
+M450.13 27v4
+M480 27v10
+M509.87 27v4
+M539.73 27v4
+M569.6 27v4
+M599.47 27v4
+M629.33 27v10
+M659.2 27v4
+M689.07 27v4
+M718.93 27v4
+M748.8 27v4
+M778.67 27v10
+M808.53 27v4
+M838.4 27v4
+M868.27 27v4
+M898.13 27v4
+M928 27v10" stroke="#9bb4c9"/>
+  <g class="reveal"><circle cx="32" cy="23" r="14" fill="url(#glint)"/><circle cx="32" cy="23" r="3" fill="white"/></g>
+  <text class="mono" x="32" y="61" text-anchor="start" font-size="17">400 nm</text>
+<text class="mono" x="181.33" y="61" text-anchor="middle" font-size="17">450</text>
+<text class="mono" x="330.67" y="61" text-anchor="middle" font-size="17">500</text>
+<text class="mono" x="480" y="61" text-anchor="middle" font-size="17">550</text>
+<text class="mono" x="629.33" y="61" text-anchor="middle" font-size="17">600</text>
+<text class="mono" x="778.67" y="61" text-anchor="middle" font-size="17">650</text>
+<text class="mono" x="928" y="61" text-anchor="end" font-size="17">700 nm</text>
 </svg>

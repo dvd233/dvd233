@@ -1,82 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="280" height="208" viewBox="-3 0 280 208" role="img" aria-labelledby="title desc">
-  <title id="title">Tencent/WeKnora #3228</title>
-  <desc id="desc">A PDF Quantity field contains four standalone values: 124, 237, 68 and 91. The parser retains all four after cleanup. Layout helps identify removable page numbers and chart labels. Merged PR 3228. The star count belongs to the upstream repository.</desc>
-  <style>
-    text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
-    .micro, .val, .ticket, .stars { font-family: ui-monospace, Consolas, 'Liberation Mono', monospace; }
-    .micro { font-size: 11.5px; }
-    .val { font-size: 15px; font-variant-numeric: tabular-nums; }
-    .ticket { font-size: 13px; }
-    .stars { font-size: 12px; font-weight: 600; }
-    .trace, .signal { opacity: 0; }
-    #motion:target .trace { stroke-dasharray: 9 40; animation: transfer 6s ease-out infinite; }
-    #motion:target .signal { animation: confirm 6s ease-out var(--phase) infinite; }
-    #motion:target .input-cell { animation: select-cell 6s ease-out var(--phase) infinite; }
-    @keyframes select-cell {
-      0%, 9%, 37%, 100% { opacity: 0; }
-      16%, 26% { opacity: .85; }
-    }
-    @keyframes transfer {
-      0%, 8% { opacity: 0; stroke-dashoffset: 9; }
-      13% { opacity: 1; }
-      26%, 100% { opacity: 0; stroke-dashoffset: -32; }
-    }
-    @keyframes confirm {
-      0%, 20%, 52%, 100% { opacity: 0; }
-      28%, 34% { opacity: .75; }
-    }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="280" height="192" viewBox="0 0 280 192" role="img" aria-labelledby="title desc">
+  <title id="title">Tencent/WeKnora #3228 · merged</title>
+  <desc id="desc">The PDF parser keeps the four numbers under Quantity and uses layout to identify page numbers and chart labels. Stars belong to the upstream repository.</desc>
   <defs>
-    <linearGradient id="ink-weknora" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c3030"/><stop offset="1" stop-color="#10161d"/></linearGradient>
-    <linearGradient id="gilt" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#fff1ba"/><stop offset=".53" stop-color="#f3c66e"/><stop offset="1" stop-color="#d79b48"/></linearGradient>
-    <path id="star" d="m8 .8 2.05 4.34 4.76 .64-3.48 3.36 .85 4.82L8 11.6 3.82 13.96l.85-4.82L1.2 5.78l4.75-.64z"/>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#adbbc0"/></pattern>
+    <linearGradient id="base" x1=".83" x2=".28" y1="0" y2="1"><stop stop-color="#103641"/><stop offset="1" stop-color="#0c1622"/></linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="#c4d6dc" opacity=".19"/></pattern>
   </defs>
-  <rect x=".6" y=".6" width="272.8" height="206.8" rx="10" fill="url(#ink-weknora)" stroke="#47525d" stroke-width="1.2"/>
-  <path d="M15 35h244" stroke="#48515e" opacity=".62"/>
-  <rect x="15" y="39" width="244" height="77" fill="url(#dots)" opacity=".21"/>
-  <text x="15" y="25" fill="#f0f3f2" font-size="17.5" font-weight="650">WeKnora</text>
-  <rect x="192" y="8.5" width="67" height="21" rx="10.5" fill="#292920" stroke="#826b43" stroke-opacity=".65"/>
-  <use href="#star" transform="translate(198 12) scale(.82)" fill="url(#gilt)"/>
-  <text x="253" y="23.5" text-anchor="end" class="stars" fill="#fbe4a6"><!--stars:Tencent/WeKnora-->39.4k<!--/stars--></text>
-  <g aria-hidden="true">
-    <text x="18" y="52" class="micro" fill="#c8e6db">Quantity</text>
-    <rect x="18" y="60" width="94" height="49" rx="4" fill="#142b2f" stroke="#547f7e"/>
-    <path d="M65 60v49 M18 84.5h94" stroke="#365357"/>
-    <g fill="#24463e" stroke="#a4eccb" stroke-width="1.3">
-      <rect class="input-cell" opacity="0" style="--phase:0s" x="19" y="61" width="45" height="23" rx="2"/>
-      <rect class="input-cell" opacity="0" style="--phase:.14s" x="66" y="61" width="45" height="23" rx="2"/>
-      <rect class="input-cell" opacity="0" style="--phase:.28s" x="19" y="85.5" width="45" height="22.5" rx="2"/>
-      <rect class="input-cell" opacity="0" style="--phase:.42s" x="66" y="85.5" width="45" height="22.5" rx="2"/>
-    </g>
-    <g class="val" fill="#dbebe5" text-anchor="middle">
-      <text x="41.5" y="77.5">124</text><text x="88.5" y="77.5">237</text>
-      <text x="41.5" y="102">68</text><text x="88.5" y="102">91</text>
-    </g>
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M119 84.5h34m-4-4 4 4-4 4" stroke="#72ad9d" stroke-width="1.6"/>
-      <path class="trace" d="M119 84.5h34" stroke="#c0f3da" stroke-width="2.2"/>
-    </g>
-    <text x="162" y="52" class="micro" fill="#bde9d5">Extracted</text>
-    <g fill="#193531" stroke="#4d8071">
-      <rect x="162" y="60" width="43" height="23" rx="3"/><rect x="212" y="60" width="43" height="23" rx="3"/>
-      <rect x="162" y="86" width="43" height="23" rx="3"/><rect x="212" y="86" width="43" height="23" rx="3"/>
-    </g>
-    <g class="val" fill="#c4f5d7" text-anchor="middle">
-      <text x="183.5" y="77">124</text><text x="233.5" y="77">237</text>
-      <text x="183.5" y="103">68</text><text x="233.5" y="103">91</text>
-    </g>
-    <g fill="none" stroke="#a4eccb" stroke-width="1.5">
-      <rect class="signal" style="--phase:0s" x="162" y="60" width="43" height="23" rx="3"/>
-      <rect class="signal" style="--phase:.14s" x="212" y="60" width="43" height="23" rx="3"/>
-      <rect class="signal" style="--phase:.28s" x="162" y="86" width="43" height="23" rx="3"/>
-      <rect class="signal" style="--phase:.42s" x="212" y="86" width="43" height="23" rx="3"/>
-    </g>
-  </g>
-  <path d="M15 123h244" stroke="#47515b" opacity=".69"/>
-  <text x="15" y="144" fill="#eef2ef" font-size="16" font-weight="610">Keep all four PDF quantities</text>
-  <text x="15" y="163" font-size="15.5" fill="#cedad6">Use layout to identify page</text>
-  <text x="15" y="180" font-size="15.5" fill="#cedad6">numbers and chart labels.</text>
-  <text x="15" y="199" class="ticket" fill="#9fdbc4">PDF extraction</text>
-  <text x="259" y="199" text-anchor="end" class="ticket" fill="#d2d9da">#3228 ↗</text>
+  <style>
+    text {font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#eff6ff}
+    .mono,.ticket {font:13px ui-monospace,Consolas,monospace}
+    .minor,.ticket {font-size:13px;fill:#cbdae7}
+    .flow,.lit,.pulse,.node {stroke:#7ae8d3;fill:none;stroke-width:1.6}
+    .flow {opacity:.68}
+    .lit {stroke:#fff;stroke-linecap:round;stroke-width:2.8;stroke-dasharray:12 100;opacity:0}
+    .node {fill:#103641}
+    .pulse {opacity:0}
+    .pulse {animation:soft 9s ease-in-out infinite}
+    @keyframes soft {0%,100%{opacity:.04}50%{opacity:.4}}
+    #motion:target .lit {animation:send 5.4s ease-in-out infinite}
+    #motion:target .pulse {animation:mark 5.4s ease-in-out infinite}
+    @keyframes send {0%{stroke-dashoffset:13;opacity:0} 12%,37%{opacity:.94} 50%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes mark {0%,13%,73%,100%{opacity:0} 30%,49%{opacity:1}}
+  </style>
+  <rect x="3.5" y=".6" width="273" height="190.8" rx="12" stroke="#3b4c61" fill="url(#base)"/>
+  <path d="M21 35H259M21 125H259" stroke="#aac6df" opacity=".2"/>
+  <rect x="17" y="40" width="246" height="81" fill="url(#grid)"/>
+  <text x="20" y="25" font-size="18" font-weight="650">WeKnora</text>
+  <path transform="translate(198 10) scale(.9)" d="M8 0l2.2 5.2 5.6.4-4.3 3.7 1.4 5.5L8 11.9l-4.9 2.9 1.4-5.5L.2 5.6l5.6-.4z" fill="#f0cb8c"/>
+  <text class="ticket" x="259" y="23" text-anchor="end" style="fill:#fce0ac"><!--stars:Tencent/WeKnora-->39.4k<!--/stars--></text>
+  <g aria-hidden="true"><text x="21" y="60" class="minor">Quantity</text>
+   <g class="mono" text-anchor="end"><g transform="translate(21 72)">
+    <rect width="56" height="36" rx="5" fill="#112e39" stroke="#416773"/>
+    <rect width="56" height="36" rx="5" class="pulse" style="animation-delay:-1s"/>
+    <text x="28" y="24" text-anchor="middle" fill="#d1fff4" font-size="17">124</text>
+   </g><g transform="translate(81 72)">
+    <rect width="56" height="36" rx="5" fill="#112e39" stroke="#416773"/>
+    <rect width="56" height="36" rx="5" class="pulse" style="animation-delay:-0.62s"/>
+    <text x="28" y="24" text-anchor="middle" fill="#d1fff4" font-size="17">237</text>
+   </g><g transform="translate(141 72)">
+    <rect width="56" height="36" rx="5" fill="#112e39" stroke="#416773"/>
+    <rect width="56" height="36" rx="5" class="pulse" style="animation-delay:-0.24s"/>
+    <text x="28" y="24" text-anchor="middle" fill="#d1fff4" font-size="17">68</text>
+   </g><g transform="translate(201 72)">
+    <rect width="56" height="36" rx="5" fill="#112e39" stroke="#416773"/>
+    <rect width="56" height="36" rx="5" class="pulse" style="animation-delay:0.14000000000000012s"/>
+    <text x="28" y="24" text-anchor="middle" fill="#d1fff4" font-size="17">91</text>
+   </g></g>
+   <path d="M115 55H256" class="flow" opacity=".5"/><path d="M115 55H256" class="lit" pathLength="100"/>
+   <path d="M21 115H257" class="flow" opacity=".32"/><path d="M21 115H257" class="lit" pathLength="100"/></g>
+  <text x="20" y="150" font-size="18" letter-spacing="-.25" font-weight="610">Preserve all four values</text>
+  <text x="20" y="176" font-size="14" style="fill:#7ae8d3">PDF extraction</text>
+  <text x="243" y="176" class="ticket" text-anchor="end">#3228</text>
+  <path d="M250 175l8-8m-7 0h7v7" fill="none" stroke="#b8cede" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
