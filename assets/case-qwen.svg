@@ -1,48 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" role="img" aria-labelledby="title desc">
   <title id="title">Qwen Code · Merged PR #11300</title>
-  <desc id="desc">A failing checkout hook can make a commit. Rollback keeps a new branch whose tip has moved. Upstream stars: <!--stars:QwenLM/qwen-code-->31.3k<!--/stars-->.</desc>
+  <desc id="desc">If a post-checkout hook fails, rollback keeps the new branch when its tip has moved. It deletes the branch only if the tip still points to the starting commit. Upstream stars: <!--stars:QwenLM/qwen-code-->31.3k<!--/stars-->.</desc>
   <defs>
-    <linearGradient id="night" x1="1" y1="0" x2=".1" y2="1"><stop stop-color="#262441"/><stop offset=".87" stop-color="#0c1622"/></linearGradient>
-    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".75" fill="#c4d6dc" opacity=".17"/></pattern>
+    <linearGradient id="ink" x1="0" y1="1" x2=".88" y2=".16"><stop stop-color="#0b1320"/><stop offset="1" stop-color="#151931"/></linearGradient>
+    <radialGradient id="light" cx=".89" cy="0" r=".83"><stop stop-color="#302953"/><stop offset="1" stop-color="#302953" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#39475c"/><stop offset=".6" stop-color="#364354"/><stop offset="1" stop-color="#bcaeff" stop-opacity=".55"/></linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".78" opacity=".13" fill="#b1c5de"/></pattern>
   </defs>
   <style>
-    text {font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f6f8ff}
-    .muted {font-size:17px;fill:#c2cfdf}
-    .code,.figure {font-family:ui-monospace,Consolas,monospace;font-size:18px;fill:#e2ecff}
-    .figure {font-size:24px;font-weight:600;fill:#b5abff}
-    .axis {stroke:#8096af;opacity:.6;fill:none;stroke-width:1.35}
-    .route,.stroke,.tag,.dot,.highlight {stroke:#b5abff;fill:none;stroke-width:1.8}
-    .route {opacity:.85;stroke-width:2.3}
-    .stroke {opacity:0;stroke:white;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:14 101}
-    .tag {stroke-opacity:.6;fill:#262441}
-    .dot {fill:#11202f;stroke-width:2.4}
-    .bright {fill:#b5abff;stroke:white;stroke-width:1.4}
-    .highlight {opacity:0;animation:soft 8s ease-in-out infinite}
-    #motion:target .stroke {animation:travel 6s ease-in-out infinite}
-    #motion:target .highlight {animation:arrive 6s ease-in-out infinite}
-    @keyframes soft {0%,100% {opacity:.04} 50% {opacity:.38}}
-    @keyframes travel {0% {stroke-dashoffset:14;opacity:0} 12%,40% {opacity:1} 54%,100% {stroke-dashoffset:-100;opacity:0}}
-    @keyframes arrive {0%,26%,81%,100%{opacity:0} 44%,57%{opacity:.94}}
+    text {fill:#f4f7ff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+    .heading {font-size:22.5px;font-weight:650;letter-spacing:-.45px}
+    .pr,.mono {font:18px ui-monospace,Consolas,monospace}
+    .pr,.merged {fill:#bcaeff}
+    .merged {font-size:16px}
+    .note {fill:#bfccdc;font-size:17px}
+    .caption {font-size:20px;font-weight:610;letter-spacing:-.3px}
+    .base,.track,.pulse,.rim {fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .base {stroke:#869ab7;stroke-width:1.6}
+    .track,.rim {stroke:#bcaeff;stroke-width:2.1}
+    .track {opacity:.82}
+    .pulse {stroke:#fff;stroke-width:3.4;stroke-dasharray:12 104;opacity:0}
+    .node {fill:#151931;stroke:#bcaeff;stroke-width:2}
+    .rim {opacity:.18;animation:breathe 8s ease-in-out infinite}
+    @keyframes breathe {0%,100%{opacity:.1} 50%{opacity:.44}}
+    #motion:target .pulse {animation-name:flow;animation-duration:7.2s;animation-timing-function:linear;animation-iteration-count:infinite}
+    #motion:target .rim {animation-name:hold;animation-duration:7.2s}
+    @keyframes flow {0%{opacity:0;stroke-dashoffset:13} 4%,32%{opacity:.98} 37%,100%{opacity:0;stroke-dashoffset:-100}}
+    @keyframes hold {0%,26%,64%,100%{opacity:0} 36%,47%{opacity:1}}
   </style>
-  <rect x="3.5" y="3" width="413" height="208" rx="15" fill="url(#night)" stroke="#34465b" stroke-width="1.25"/>
-  <rect x="15" y="53" width="390" height="106" fill="url(#grid)"/>
-  <path d="M27 50H393M27 164H393" class="axis" style="opacity:.24"/>
-  <text x="26" y="36" font-size="22" font-weight="630">Qwen Code</text>
-
-  <text class="code" x="370" y="35" text-anchor="end" style="fill:#b5abff">#11300</text>
-  <path d="M381 34l11-11m-10 0h10v10" fill="none" stroke="#b5abff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <g aria-hidden="true"><path d="M44 125H231" class="axis" stroke-dasharray="5 5"/>
-  <path d="M62 125C113 125 113 91 158 91H272" class="route"/><path pathLength="100" class="stroke" style="animation-delay:0s" d="M62 125C113 125 113 91 158 91H272"/>
-  <circle cx="62" cy="125" r="6" class="dot"/>
-  <circle cx="171" cy="91" r="6.5" class="bright"/>
-  <circle cx="171" cy="91" r="12" class="highlight"/>
-  <text x="62" y="152" text-anchor="middle" class="code">start</text>
-  <text x="171" y="74" text-anchor="middle" class="code">hook commits</text>
-  <text x="171" y="152" text-anchor="middle" class="muted">then exits 1</text>
-  <g transform="translate(269 74)">
-    <rect class="tag" width="123" height="34" rx="8"/>
-    <rect class="highlight" x="-2" y="-2" width="127" height="38" rx="10" style="animation-delay:0.6s"/>
-    <text text-anchor="middle" x="61.5" y="23" class="code">keep branch</text>
-  </g></g>
-  <text x="26" y="194" font-size="19.5" font-weight="600" letter-spacing="-.25">Protect commits during rollback</text>
+  <rect x="3" y="3" width="414" height="208" rx="16" fill="url(#ink)"/>
+  <rect x="3" y="3" width="414" height="208" rx="16" fill="url(#light)" stroke="url(#edge)" stroke-width="1.3"/>
+  <rect x="13" y="52" width="394" height="108" fill="url(#dots)"/>
+  <path d="M26 50H394M26 163H394" stroke="#abc1db" opacity=".21"/>
+  <g aria-hidden="true">
+    <text x="25" y="35" class="heading">Qwen Code</text>
+    <text x="298" y="34.5" text-anchor="end" class="merged">Merged</text>
+    <text x="370" y="35" text-anchor="end" class="pr">#11300</text>
+    <path d="M382 34l11-11m-10 0h10v10" class="track"/>
+    <path class="track" d="M52 106C105 106 92 89 138 89H255"/>
+    <path d="M52 106C105 106 92 89 138 89H255" pathLength="100" class="pulse" style="animation-delay:0s"/>
+    <path d="M52 106C105 106 92 125 138 125H255" class="base" stroke-dasharray="4 5"/>
+    <path d="M52 106C105 106 92 125 138 125H255" pathLength="100" class="pulse" style="animation-delay:3.25s;stroke:#b4c9e1"/>
+    <circle cx="52" cy="106" r="6.4" class="node"/>
+    <text x="52" y="138" class="mono" text-anchor="middle">start</text>
+    <circle cx="163" cy="89" r="6" fill="#bcaeff" stroke="white" stroke-width="1.4"/>
+    <circle cx="163" cy="89" r="11.5" class="rim" style="animation-delay:-1.05s"/>
+    <text x="163" y="74" class="mono" text-anchor="middle">new commit</text>
+    <text x="163" y="148" class="note" text-anchor="middle">no commit</text>
+    <rect x="255" y="70" width="139" height="35" rx="8" class="node" style="stroke-opacity:.7"/>
+    <rect x="253" y="68" width="143" height="39" rx="10" class="rim"/>
+    <text x="324.5" y="94" class="mono" text-anchor="middle">keep branch</text>
+    <rect x="255" y="111" width="139" height="32" rx="8" fill="#121b29" stroke="#728099"/>
+    <rect x="253" y="109" width="143" height="36" rx="10" class="rim" style="animation-delay:3.25s;stroke:#a8bad1"/>
+    <text x="324.5" y="133" text-anchor="middle" class="mono" style="fill:#c2cfe2">drop branch</text>
+    <text x="25" y="194" class="caption">Keep commits when a hook fails</text>
+  </g>
 </svg>

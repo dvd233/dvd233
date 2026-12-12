@@ -1,11 +1,15 @@
 <p align="center">
   <a id="dvd--ai-full-stack-engineer"></a><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/spectral-intro.svg" width="828" height="138">
+    <source media="(min-width: 1280px)" srcset="assets/spectral-intro.svg#motion" width="828" height="138">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 640px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-intro-compact.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-intro.svg">
     <source media="(max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-intro-compact.svg#motion">
     <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer">
   </picture><a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
-    <source media="(max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-film-mobile.webp">
+    <source media="(min-width: 1280px)" srcset="assets/spectral-film.webp" width="828" height="328">
+    <source media="(min-width: 480px) and (max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-film-medium.webp">
+    <source media="(max-width: 640px)" srcset="assets/spectral-film-mobile.webp">
     <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The ring marks pixel (301, 324). The outlined band and the marker on the wavelength scale follow the peak in its spectrum as the scene changes.">
   </picture></a>
 </p>
@@ -17,20 +21,18 @@ I developed a **lightweight deep learning model** that reconstructs **30 spectra
 <details>
 <summary><strong>650&nbsp;nm vs. 540&nbsp;nm</strong> · 同一像素对照</summary>
 
-The ring stays at pixel `(301, 324)`. Select a frame to see how its spectral peak changes as the scene moves.
+The outline marks the peak band at pixel `(301, 324)`. Select either frame to play the video from that moment.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" srcset="assets/sample-650.webp" width="420">
-    <img src="assets/sample-650.webp" width="49%" alt="At 1.46 seconds, the spectrum at pixel (301, 324) peaks at 650 nm. Play from this point.">
-  </picture></a>
+    <img src="assets/sample-650.webp" width="49%" alt="At 1.46 seconds, compare the camera frame and pixel spectrum with the 540 and 650 nm reconstructions below. The peak is at 650 nm. Play from this point."></picture></a>
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=4.13"><picture>
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" srcset="assets/sample-540.webp" width="420">
-    <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, the spectrum at pixel (301, 324) peaks at 540 nm. Play from this point.">
-  </picture></a>
+    <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, compare the camera frame and pixel spectrum with the 540 and 650 nm reconstructions below. The peak is at 540 nm. Play from this point."></picture></a>
 </p>
 
-选点固定在 `(301, 324)`。1.46 秒时，这个像素落在红色物体上，峰值波长为 **650 nm**。到 4.13 秒，绿色色块移到同一位置，峰值波长变为 **540 nm**。每帧的 30 个波段都由一张相机图像重建。
+选点固定在 `(301, 324)`。1.46 秒时，选点落在红色物体上，光谱峰值在 **650 nm**。4.13 秒时，绿色色块移到选点处，峰值转到 **540 nm**。下排放大每帧 30 个重建波段中的两个，亮框标出峰值所在的波段。
 
 [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
@@ -42,31 +44,39 @@ The ring stays at pixel `(301, 324)`. Select a frame to see how its spectral pea
 
 <p align="center">
   <a href="https://github.com/QwenLM/qwen-code/pull/11300"><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-qwen.svg" width="408" height="208">
+    <source media="(min-width: 1280px)" srcset="assets/case-qwen.svg#motion" width="408" height="208">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-qwen.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-qwen.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-qwen.svg#motion">
-    <img src="assets/case-qwen.svg#motion" width="49%" alt="Qwen Code #11300. A hook commits and then fails. Rollback keeps the new branch so the commit remains reachable."></picture></a>
+    <img src="assets/case-qwen.svg#motion" width="49%" alt="Qwen Code, merged PR #11300. If a checkout hook fails, rollback keeps the new branch when its tip has moved and removes it when the tip is unchanged."></picture></a>
   <a href="https://github.com/Tencent/WeKnora/pull/3228"><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-weknora.svg" width="408" height="208">
+    <source media="(min-width: 1280px)" srcset="assets/case-weknora.svg#motion" width="408" height="208">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-weknora.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-weknora.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-weknora.svg#motion">
-    <img src="assets/case-weknora.svg#motion" width="49%" alt="WeKnora #3228. PDF extraction preserves all four quantities, 124, 237, 68 and 91."></picture></a>
+    <img src="assets/case-weknora.svg#motion" width="49%" alt="WeKnora, merged PR #3228. PDF extraction keeps all four rows under Quantity, with values 124, 237, 68 and 91."></picture></a>
   <a href="https://github.com/ant-design/x/pull/2066"><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-request.svg" width="408" height="208">
+    <source media="(min-width: 1280px)" srcset="assets/case-request.svg#motion" width="408" height="208">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-request.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg#motion">
-    <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X #2066. A JSON business error from request A leaves the newer request B active."></picture></a>
+    <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X, merged PR #2066. Request B starts before A returns success: false. B stays active after A finishes."></picture></a>
   <a href="https://github.com/bytedance/flowgram.ai/pull/1223"><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-flowgram.svg" width="408" height="208">
+    <source media="(min-width: 1280px)" srcset="assets/case-flowgram.svg#motion" width="408" height="208">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-flowgram.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-flowgram.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-flowgram.svg#motion">
-    <img src="assets/case-flowgram.svg#motion" width="49%" alt="ByteDance FlowGram #1223. Reserving IDs in a paste batch keeps two connected nodes distinct and prevents a self-loop."></picture></a>
+    <img src="assets/case-flowgram.svg#motion" width="49%" alt="ByteDance FlowGram, merged PR #1223. Reserving IDs during paste keeps two nodes distinct, so their edge no longer loops back to the same node."></picture></a>
 </p>
 
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I changed rollback to keep the new branch if a checkout hook makes a commit before failing. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — With AI assistance, I used page layout to preserve all four values under `Quantity` while filtering out page numbers and chart labels. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I tied cleanup to each request’s signal so a late `success: false` response can’t clear a newer request’s loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
-- **[FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** — I reserved node IDs across each paste batch in two workflow editor demos so a copied edge keeps two distinct endpoints. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I added a branch tip check so rollback keeps commits from a failing `post-checkout` hook. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — With AI assistance, I used page layout to filter out page numbers and chart labels while keeping all four `Quantity` rows in the test PDF. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I used request signals to stop a late `success: false` response from clearing a newer request’s loading state. I added five regression tests. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
+- **[ByteDance FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** — I reserved node IDs across each paste batch in two workflow editor demos. Eight of 12 tests failed with the old allocator. All 12 passed with the fix. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
 
 [Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
 
@@ -74,6 +84,8 @@ The ring stays at pixel `(301, 324)`. Select a frame to see how its spectral pea
 
 <p align="center">
   <picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/tech-stack.svg" width="846" height="290">
+    <source media="(min-width: 1280px)" srcset="assets/tech-stack.svg#motion" width="846" height="290">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 532px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 820px)" srcset="assets/tech-stack-compact.svg">
     <source media="(prefers-reduced-motion: reduce) and (min-width: 533px) and (max-width: 752px), (prefers-reduced-motion: reduce) and (min-width: 821px) and (max-width: 1104px)" srcset="assets/tech-stack-medium.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack.svg">
@@ -105,7 +117,7 @@ The ring stays at pixel `(301, 324)`. Select a frame to see how its spectral pea
 
 ### <a id="selected-projects"></a>Merged contributions
 
-Expand a topic to see the fixes, tests and merged PRs. Stars belong to the upstream projects.
+Expand a topic for PRs, tests and notes on AI assistance. Stars belong to the upstream projects.
 
 <details>
 <summary><strong>Agent tools</strong> · Qwen Code, WeKnora, OpenViking, open-code-review, TeamAI CLI, AgentScope</summary>
@@ -136,7 +148,8 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 
 <ul>
   <li>Exposed structured wiki output in MCP results <a href="https://github.com/Tencent/WeKnora/pull/3590" title="Tencent/WeKnora#3590"><kbd>#3590</kbd></a>.</li>
-  <li>Reported host-project lookup failures <a href="https://github.com/Tencent/WeKnora/pull/3611" title="Tencent/WeKnora#3611"><kbd>#3611</kbd></a> and interrupted pagination reads <a href="https://github.com/Tencent/WeKnora/pull/3983" title="Tencent/WeKnora#3983"><kbd>#3983</kbd></a>, and restored paginated results in CLI text mode <a href="https://github.com/Tencent/WeKnora/pull/3984" title="Tencent/WeKnora#3984"><kbd>#3984</kbd></a>.</li>
+  <li>Propagated host-project lookup errors to the caller <a href="https://github.com/Tencent/WeKnora/pull/3611" title="Tencent/WeKnora#3611"><kbd>#3611</kbd></a>.</li>
+  <li>Coding agents prepared and reviewed two CLI fixes that report interrupted reads during pagination <a href="https://github.com/Tencent/WeKnora/pull/3983" title="Tencent/WeKnora#3983"><kbd>#3983</kbd></a> and restore paginated results in text mode <a href="https://github.com/Tencent/WeKnora/pull/3984" title="Tencent/WeKnora#3984"><kbd>#3984</kbd></a>.</li>
   <li>Kept the caret in place when outdenting Markdown lists <a href="https://github.com/Tencent/WeKnora/pull/4071" title="Tencent/WeKnora#4071"><kbd>#4071</kbd></a>.</li>
 </ul>
 
@@ -228,10 +241,10 @@ Emitted a stylesheet for each mini-program page when Vite deduplicated identical
 </details>
 
 <p><a href="https://github.com/bytedance/flowgram.ai/pull/1223" title="bytedance/flowgram.ai#1223"><img src="assets/project/bytedance--flowgram-ai.svg" width="219" height="26" align="absmiddle" alt="bytedance/flowgram.ai#1223"></a> &nbsp;<a href="https://github.com/bytedance/flowgram.ai" title="Upstream stars for bytedance/flowgram.ai"><kbd>⭐ <!--stars:bytedance/flowgram.ai-->8.6k<!--/stars--></kbd></a><br>
-Reserved clipboard IDs and newly assigned IDs during paste in two workflow editor demos. Eight of the 12 regression tests failed with the old allocator. All 12 passed with the fix.</p>
+The paste handler reserves both clipboard IDs and newly generated IDs. If a proposed ID is already taken, it retries before adding the node to the canvas.</p>
 
 <p><a href="https://github.com/PKU-YuanGroup/OpenAI4S/pull/216" title="PKU-YuanGroup/OpenAI4S#216"><img src="assets/project/pku-yuangroup--openai4s.svg" width="240" height="26" align="absmiddle" alt="PKU-YuanGroup/OpenAI4S#216"></a> &nbsp;<a href="https://github.com/PKU-YuanGroup/OpenAI4S" title="Upstream stars for PKU-YuanGroup/OpenAI4S"><kbd>⭐ <!--stars:PKU-YuanGroup/OpenAI4S-->680<!--/stars--></kbd></a><br>
-Tracked requests per frame so delayed execution history could no longer overwrite newer cells. Added 17 unit tests and a browser test that reverses the response order.</p>
+An AI-assisted fix tracks requests per frame so late execution history cannot overwrite newer cells. The PR includes 17 unit tests and a browser test that reverses the response order.</p>
 
 <p><a href="https://github.com/grafana/grafana-pathfinder-app" title="grafana/grafana-pathfinder-app"><img src="assets/project/grafana--grafana-pathfinder-app.svg" width="254" height="26" align="absmiddle" alt="grafana/grafana-pathfinder-app"></a> &nbsp;<a href="https://github.com/grafana/grafana-pathfinder-app" title="Upstream stars for grafana/grafana-pathfinder-app"><kbd>⭐ <!--stars:grafana/grafana-pathfinder-app-->24<!--/stars--></kbd></a><br>
 Made bulk deletion a single undoable edit, even when the selection spans root blocks, nested sections and conditional branches <a href="https://github.com/grafana/grafana-pathfinder-app/pull/1890" title="grafana/grafana-pathfinder-app#1890"><kbd>#1890</kbd></a>.</p>
@@ -675,7 +688,10 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 </details>
 
 <p align="center">
-  <a href="#user-content-dvd--ai-full-stack-engineer"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="assets/footer-compact.svg">
+  <a href="#user-content-dvd--ai-full-stack-engineer"><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/footer-card.svg" width="846" height="69">
+    <source media="(min-width: 1280px)" srcset="assets/footer-card.svg#motion" width="846" height="69">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="assets/footer-compact.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-card.svg">
     <source media="(max-width: 650px)" srcset="assets/footer-compact.svg#motion">
     <img class="footer-card" src="assets/footer-card.svg#motion" width="100%" alt="Back to top · 400–700 nm wavelength scale"></picture></a>
