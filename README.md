@@ -6,18 +6,18 @@
     <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer">
   </picture><a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
     <source media="(max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-film-mobile.webp">
-    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The ring marks pixel (301, 324). The highlighted band follows the peak in its spectrum as the scene changes.">
+    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The ring marks pixel (301, 324). The outlined band and the marker on the wavelength scale follow the peak in its spectrum as the scene changes.">
   </picture></a>
 </p>
 
-I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built desktop tools to capture images, inspect a pixel’s spectrum and save the results.
+I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built desktop tools to capture frames, plot a selected pixel’s spectrum and save the results.
 
-[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Merged&nbsp;PRs](#selected-engineering-work) · [Contact](#contact)
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Code&nbsp;&amp;&nbsp;tests](#selected-engineering-work) · [Contact](#contact)
 
 <details>
-<summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
+<summary><strong>650&nbsp;nm vs. 540&nbsp;nm</strong> · 同一像素对照</summary>
 
-Watch the spectrum at pixel `(301, 324)` as the scene changes. The outline marks the band at the peak. Select either frame to play the recording from that moment.
+The ring stays at pixel `(301, 324)`. Select a frame to see how its spectral peak changes as the scene moves.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
@@ -29,6 +29,8 @@ Watch the spectrum at pixel `(301, 324)` as the scene changes. The outline marks
     <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, the spectrum at pixel (301, 324) peaks at 540 nm. Play from this point.">
   </picture></a>
 </p>
+
+选点固定在 `(301, 324)`。1.46 秒时，这个像素落在红色物体上，峰值波长为 **650 nm**。到 4.13 秒，绿色色块移到同一位置，峰值波长变为 **540 nm**。每帧的 30 个波段都由一张相机图像重建。
 
 [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
@@ -61,10 +63,10 @@ Watch the spectrum at pixel `(301, 324)` as the scene changes. The outline marks
     <img src="assets/case-flowgram.svg#motion" width="49%" alt="ByteDance FlowGram #1223. Reserving IDs in a paste batch keeps two connected nodes distinct and prevents a self-loop."></picture></a>
 </p>
 
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I changed rollback to keep a new branch if a checkout hook made a commit before failing.
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — PDF cleanup dropped all four values under `Quantity`. With AI assistance, I used page layout to distinguish table entries from page numbers and chart labels.
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I tied cleanup to each request’s signal so a late `success: false` response can’t clear a newer request’s loading state. Five regression tests cover the fix.
-- **[FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** — Pasting two connected nodes could turn their edge into a self-loop. I reserved IDs across the entire paste batch in both workflow editor demos.
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I changed rollback to keep the new branch if a checkout hook makes a commit before failing. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — With AI assistance, I used page layout to preserve all four values under `Quantity` while filtering out page numbers and chart labels. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I tied cleanup to each request’s signal so a late `success: false` response can’t clear a newer request’s loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
+- **[FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** — I reserved node IDs across each paste batch in two workflow editor demos so a copied edge keeps two distinct endpoints. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
 
 [Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
 
