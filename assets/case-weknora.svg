@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" role="img" aria-labelledby="title desc">
   <title id="title">WeKnora · Merged PR #3228</title>
-  <desc id="desc">The PDF parser uses page layout to distinguish numeric rows under Quantity from page numbers and chart labels. All four values survive extraction. Upstream stars: <!--stars:Tencent/WeKnora-->39.4k<!--/stars-->.</desc>
+  <desc id="desc">The PDF parser uses page layout to distinguish numeric rows under Quantity from page numbers and chart labels. All four values survive extraction. Upstream stars: <!--stars:Tencent/WeKnora-->39.5k<!--/stars-->.</desc>
   <defs>
     <linearGradient id="ink" x1="0" y1="1" x2=".88" y2=".16"><stop stop-color="#0b1320"/><stop offset="1" stop-color="#0c242f"/></linearGradient>
     <radialGradient id="light" cx=".89" cy="0" r=".83"><stop stop-color="#124641"/><stop offset="1" stop-color="#124641" stop-opacity="0"/></radialGradient>
