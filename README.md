@@ -19,9 +19,9 @@ I developed a **lightweight deep learning model** that reconstructs **30 spectra
 [**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Code&nbsp;&amp;&nbsp;tests](#selected-engineering-work) · [Contact](#contact)
 
 <details>
-<summary><strong>650&nbsp;nm vs. 540&nbsp;nm</strong> · 同一像素对照</summary>
+<summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
 
-The outline marks the peak band at pixel `(301, 324)`. Select either frame to play the video from that moment.
+At 1.46 s, pixel `(301, 324)` falls on the red figure and its spectrum peaks at **650&nbsp;nm**. At 4.13 s, a green tile covers the same pixel and the peak shifts to **540&nbsp;nm**.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
@@ -32,7 +32,7 @@ The outline marks the peak band at pixel `(301, 324)`. Select either frame to pl
     <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, compare the camera frame and pixel spectrum with the 540 and 650 nm reconstructions below. The peak is at 540 nm. Play from this point."></picture></a>
 </p>
 
-选点固定在 `(301, 324)`。1.46 秒时，选点落在红色物体上，光谱峰值在 **650 nm**。4.13 秒时，绿色色块移到选点处，峰值转到 **540 nm**。下排放大每帧 30 个重建波段中的两个，亮框标出峰值所在的波段。
+The bottom row of each image shows two of the 30 reconstructed bands. The outline marks the peak band. Select either image to play the video from that moment.
 
 [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
