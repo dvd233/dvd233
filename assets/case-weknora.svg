@@ -1,78 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" role="img" aria-labelledby="title desc">
-  <title id="title">WeKnora · Merged PR #3228</title>
-  <desc id="desc">The PDF parser uses page layout to distinguish numeric rows under Quantity from page numbers and chart labels. All four values survive extraction. Upstream stars: <!--stars:Tencent/WeKnora-->39.8k<!--/stars-->.</desc>
-  <defs>
-    <linearGradient id="ink" x1="0" y1="1" x2=".88" y2=".16"><stop stop-color="#0b1320"/><stop offset="1" stop-color="#0c242f"/></linearGradient>
-    <radialGradient id="light" cx=".89" cy="0" r=".83"><stop stop-color="#124641"/><stop offset="1" stop-color="#124641" stop-opacity="0"/></radialGradient>
-    <linearGradient id="edge" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#39475c"/><stop offset=".6" stop-color="#364354"/><stop offset="1" stop-color="#75e5ca" stop-opacity=".55"/></linearGradient>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".78" opacity=".13" fill="#b1c5de"/></pattern>
-  </defs>
-  <style>
-    text {fill:#f4f7ff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
-    .heading {font-size:22.5px;font-weight:650;letter-spacing:-.45px}
-    .pr,.mono {font:18px ui-monospace,Consolas,monospace}
-    .pr,.merged {fill:#75e5ca}
-    .merged {font-size:16px}
-    .note {fill:#bfccdc;font-size:17px}
-    .caption {font-size:20px;font-weight:610;letter-spacing:-.3px}
-    .base,.track,.pulse,.rim {fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .base {stroke:#869ab7;stroke-width:1.6}
-    .track,.rim {stroke:#75e5ca;stroke-width:2.1}
-    .track {opacity:.82}
-    .pulse {stroke:#fff;stroke-width:3.4;stroke-dasharray:12 104;opacity:0}
-    .node {fill:#0c242f;stroke:#75e5ca;stroke-width:2}
-    .rim {opacity:.18;animation:breathe 8s ease-in-out infinite}
-    @keyframes breathe {0%,100%{opacity:.1} 50%{opacity:.44}}
-    #motion:target .pulse {animation-name:flow;animation-duration:7.2s;animation-timing-function:linear;animation-iteration-count:infinite}
-    #motion:target .rim {animation-name:hold;animation-duration:7.2s}
-    @keyframes flow {0%{opacity:0;stroke-dashoffset:13} 4%,32%{opacity:.98} 37%,100%{opacity:0;stroke-dashoffset:-100}}
-    @keyframes hold {0%,26%,64%,100%{opacity:0} 36%,47%{opacity:1}}
-    .value {text-anchor:middle;font-size:21.5px;font-weight:650;fill:#96f6de;font-variant-numeric:tabular-nums}
-    .scanner {stroke:#c5fff4;stroke-width:2;opacity:0}
-    #motion:target .scanner {animation:scan 7.2s linear -1.5s infinite}
-    @keyframes scan {0%{opacity:0;transform:translateY(0)} 4%,18%{opacity:1} 23%,100%{opacity:0;transform:translateY(51px)}}
-  </style>
-  <rect x="3" y="3" width="414" height="208" rx="16" fill="url(#ink)"/>
-  <rect x="3" y="3" width="414" height="208" rx="16" fill="url(#light)" stroke="url(#edge)" stroke-width="1.3"/>
-  <rect x="13" y="52" width="394" height="108" fill="url(#dots)"/>
-  <path d="M26 50H394M26 163H394" stroke="#abc1db" opacity=".21"/>
-  <g aria-hidden="true">
-    <text x="25" y="35" class="heading">WeKnora</text>
-    <text x="307" y="34.5" text-anchor="end" class="merged">Merged</text>
-    <text x="370" y="35" text-anchor="end" class="pr">#3228</text>
-    <path d="M382 34l11-11m-10 0h10v10" class="track"/>
-    <path d="M31 60H93L111 78V146Q111 153 104 153H31Q25 153 25 147V66Q25 60 31 60Z" fill="#142e38" stroke="#7dd5c5" stroke-width="1.6"/>
-    <path d="M93 60V74Q93 78 97 78H111" fill="#245557" stroke="#7dd5c5" stroke-width="1.6"/>
-    <text x="36" y="84" font-size="17" font-weight="650">PDF</text>
-    <path d="M36 91H100" stroke="#63808b"/>
-    <text x="142" y="79" class="mono">Quantity</text>
-    <path d="M236 73H260" class="base"/>
-    <text x="393" y="79" text-anchor="end" class="note">extracted text</text>
-    <path d="M36 100h23M81 100h19" class="base" style="stroke:#8fddcc;stroke-width:2.8"/>
-    <path d="M100 100H126Q130 100 130 104V135Q130 139 134 139H157.5Q162.5 139 162.5 134V133" class="base" style="stroke:#74d8c3;opacity:.35"/>
-    <path d="M100 100H126Q130 100 130 104V135Q130 139 134 139H157.5Q162.5 139 162.5 134V133" pathLength="100" class="pulse" style="animation-delay:-1.5s;stroke:#a6fae1;stroke-width:2"/>
-    <rect x="134" y="92" width="57" height="41" rx="7" class="node" style="stroke-opacity:.6"/>
-    <rect x="132.5" y="90.5" width="60" height="44" rx="8.5" class="rim" style="animation-delay:-1.5s"/>
-    <text x="162.5" y="120" class="value">124</text>
-    <path d="M36 113h30M81 113h19" class="base" style="stroke:#8fddcc;stroke-width:2.8"/>
-    <path d="M100 113H121Q125 113 125 117V141Q125 145 129 145H222.5Q227.5 145 227.5 140V133" class="base" style="stroke:#74d8c3;opacity:.35"/>
-    <path d="M100 113H121Q125 113 125 117V141Q125 145 129 145H222.5Q227.5 145 227.5 140V133" pathLength="100" class="pulse" style="animation-delay:-1.07s;stroke:#a6fae1;stroke-width:2"/>
-    <rect x="199" y="92" width="57" height="41" rx="7" class="node" style="stroke-opacity:.6"/>
-    <rect x="197.5" y="90.5" width="60" height="44" rx="8.5" class="rim" style="animation-delay:-1.07s"/>
-    <text x="227.5" y="120" class="value">237</text>
-    <path d="M36 126h23M81 126h19" class="base" style="stroke:#8fddcc;stroke-width:2.8"/>
-    <path d="M100 126H116Q120 126 120 130V147Q120 151 124 151H287.5Q292.5 151 292.5 146V133" class="base" style="stroke:#74d8c3;opacity:.35"/>
-    <path d="M100 126H116Q120 126 120 130V147Q120 151 124 151H287.5Q292.5 151 292.5 146V133" pathLength="100" class="pulse" style="animation-delay:-0.64s;stroke:#a6fae1;stroke-width:2"/>
-    <rect x="264" y="92" width="57" height="41" rx="7" class="node" style="stroke-opacity:.6"/>
-    <rect x="262.5" y="90.5" width="60" height="44" rx="8.5" class="rim" style="animation-delay:-0.64s"/>
-    <text x="292.5" y="120" class="value">68</text>
-    <path d="M36 139h30M81 139h19" class="base" style="stroke:#8fddcc;stroke-width:2.8"/>
-    <path d="M100 139H111Q115 139 115 143V153Q115 157 119 157H352.5Q357.5 157 357.5 152V133" class="base" style="stroke:#74d8c3;opacity:.35"/>
-    <path d="M100 139H111Q115 139 115 143V153Q115 157 119 157H352.5Q357.5 157 357.5 152V133" pathLength="100" class="pulse" style="animation-delay:-0.21s;stroke:#a6fae1;stroke-width:2"/>
-    <rect x="329" y="92" width="57" height="41" rx="7" class="node" style="stroke-opacity:.6"/>
-    <rect x="327.5" y="90.5" width="60" height="44" rx="8.5" class="rim" style="animation-delay:-0.21s"/>
-    <text x="357.5" y="120" class="value">91</text>
-    <path d="M32 95H104" class="scanner"/>
-    <text x="25" y="194" class="caption">Preserve all four PDF quantities</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" color="#77e6c4" role="img" aria-labelledby="title desc">
+<title id="title">WeKnora · Merged PR #3228</title>
+<desc id="desc">PDF cleanup keeps the four numeric rows under Quantity (124, 237, 68, 91) while filtering page numbers. Upstream stars: <!--stars:Tencent/WeKnora-->39.8k<!--/stars-->.</desc>
+<style>
+  text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f1f6fc}
+  .project{font-size:23px;font-weight:650;letter-spacing:-.5px}
+  .pr{font-size:16px;fill:currentColor}
+  .caption{font-size:19px;font-weight:550;letter-spacing:-.28px}
+  .muted{fill:#b6c9dd}
+  .code,.value{font-family:ui-monospace,Consolas,monospace}
+  .value{font-size:25px;font-weight:600}
+  .accent{fill:currentColor}
+  path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .trace{stroke-dasharray:100;opacity:0}
+  @media (prefers-reduced-motion:no-preference){
+    #motion:target .trace{animation:draw 7.2s ease-in-out var(--at,0s) infinite}
+    #motion:target .result{animation:reveal 7.2s ease-in-out var(--at,0s) infinite backwards}
+  }
+  @keyframes draw{
+    0%{stroke-dashoffset:100;opacity:0}
+    3%{opacity:1}
+    24%,46%{stroke-dashoffset:0;opacity:1}
+    62%,100%{stroke-dashoffset:0;opacity:0}
+  }
+  @keyframes reveal{0%,94%,100%{opacity:.7}7%,74%{opacity:1}}
+</style>
+<rect x="2.5" y="2.5" width="415" height="209" rx="13" fill="#0a1422" stroke="#304358"/>
+<g aria-hidden="true">
+  <text x="22" y="36" class="project">WeKnora</text>
+  <text x="374" y="35" class="pr" text-anchor="end">Merged <tspan class="code" font-size="17">#3228</tspan></text>
+  <path d="M387 34l11-11m-11 0h11v11" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M22 52H398M22 163H398" stroke="#2c4056"/>
+  <path d="M22 69a6 6 0 0 1 6-6H87L104 80V146q0 6-6 6H28q-6 0-6-6Z" stroke="currentColor" class="accent" fill-opacity=".08" stroke-width="1.6"/>
+  <path d="M87 63V80H104M22 92h82" stroke="currentColor" opacity=".7"/>
+  <text x="34" y="85" class="accent">PDF</text>
+  <text x="158" y="82" class="accent" style="font-weight:600">Quantity</text>
+  <path d="M245 77H395" stroke="currentColor" stroke-opacity=".4"/>
+  <path d="M43 102H94" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M43 102H133q6 0 6 6V132q0 5 5 5H181q5 0 5-5V128" stroke="currentColor" stroke-opacity=".47" stroke-width="1.5"/>
+  <path d="M43 102H133q6 0 6 6V132q0 5 5 5H181q5 0 5-5V128" class="trace" pathLength="100" stroke="currentColor" stroke-width="2.5" style="--at:0s"/>
+  <text x="186" y="120" class="value result" text-anchor="middle" style="--at:1.5s">124</text>
+  <path d="M43 115H94" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M43 115H129q6 0 6 6V137q0 5 5 5H244q5 0 5-5V128" stroke="currentColor" stroke-opacity=".47" stroke-width="1.5"/>
+  <path d="M43 115H129q6 0 6 6V137q0 5 5 5H244q5 0 5-5V128" class="trace" pathLength="100" stroke="currentColor" stroke-width="2.5" style="--at:0.75s"/>
+  <text x="249" y="120" class="value result" text-anchor="middle" style="--at:2.25s">237</text>
+  <path d="M60 128H94" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M60 128H125q6 0 6 6V142q0 5 5 5H307q5 0 5-5V128" stroke="currentColor" stroke-opacity=".47" stroke-width="1.5"/>
+  <path d="M60 128H125q6 0 6 6V142q0 5 5 5H307q5 0 5-5V128" class="trace" pathLength="100" stroke="currentColor" stroke-width="2.5" style="--at:1.5s"/>
+  <text x="312" y="120" class="value result" text-anchor="middle" style="--at:3s">68</text>
+  <path d="M60 141H94" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M60 141H121q6 0 6 6V147q0 5 5 5H370q5 0 5-5V128" stroke="currentColor" stroke-opacity=".47" stroke-width="1.5"/>
+  <path d="M60 141H121q6 0 6 6V147q0 5 5 5H370q5 0 5-5V128" class="trace" pathLength="100" stroke="currentColor" stroke-width="2.5" style="--at:2.25s"/>
+  <text x="375" y="120" class="value result" text-anchor="middle" style="--at:3.75s">91</text>
+  <text x="22" y="191" class="caption">PDF parsing keeps all four values.</text>
+</g>
 </svg>

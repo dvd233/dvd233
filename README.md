@@ -1,35 +1,32 @@
 <p align="center">
   <a id="dvd--ai-full-stack-engineer"></a><picture>
-    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/spectral-intro.svg" width="828" height="138">
-    <source media="(min-width: 1280px)" srcset="assets/spectral-intro.svg#motion" width="828" height="138">
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 640px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-intro-compact.svg">
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 1280px)" srcset="assets/spectral-intro.svg" width="846" height="141">
+    <source media="(min-width: 1280px)" srcset="assets/spectral-intro.svg#motion" width="846" height="141">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 1079px)" srcset="assets/spectral-intro-compact.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-intro.svg">
-    <source media="(max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-intro-compact.svg#motion">
-    <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer">
-  </picture>
-</p>
-
-<p align="center">
-  I build Java services, AI workflow editors in React and software for hyperspectral cameras.
-</p>
-
-<p align="center">
-  <a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
-    <source media="(min-width: 1280px)" srcset="assets/spectral-film.webp" width="828" height="328">
-    <source media="(min-width: 480px) and (max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-film-medium.webp">
-    <source media="(max-width: 640px)" srcset="assets/spectral-film-mobile.webp">
-    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The ring marks pixel (301, 324). The outlined band and the marker on the wavelength scale follow the peak in its spectrum as the scene changes.">
+    <source media="(max-width: 1079px)" srcset="assets/spectral-intro-compact.svg#motion">
+    <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer. I build Java services and React workflow editors.">
+  </picture><a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 1280px)" srcset="assets/spectral-film-still.webp" width="846" height="345">
+    <source media="(min-width: 1280px)" srcset="assets/spectral-film.webp" width="846" height="345">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 520px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 816px)" srcset="assets/spectral-film-mobile-still.webp">
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 521px) and (max-width: 767px), (prefers-reduced-motion: reduce) and (min-width: 817px) and (max-width: 1079px)" srcset="assets/spectral-film-medium-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-film-still.webp">
+    <source media="(max-width: 520px), (min-width: 768px) and (max-width: 816px)" srcset="assets/spectral-film-mobile.webp">
+    <source media="(min-width: 521px) and (max-width: 767px), (min-width: 817px) and (max-width: 1079px)" srcset="assets/spectral-film-medium.webp">
+    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. Compare the camera view with the band where pixel (301, 324) has the strongest signal. The outline marks that band among 30 reconstructions.">
   </picture></a>
 </p>
 
-I developed a lightweight model that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built desktop tools to capture frames, plot a pixel’s spectrum and save the results.
+I developed a lightweight model that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built desktop tools to capture images, plot a pixel’s spectrum and save the results.<br>
+<sub>Earlier private prototype · public demo. The source code and data remain private.</sub>
 
-[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Tests](#user-content-selected-engineering-work) · [Stack](#user-content-tech-stack) · [Contact](#user-content-contact)
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Fixes](#user-content-selected-engineering-work) · [Stack](#user-content-tech-stack) · [Contact](#user-content-contact)
 
 <details>
-<summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
+<summary><strong>Compare the same pixel</strong> · 650&nbsp;nm and 540&nbsp;nm</summary>
 
-At 1.46 s, the red figure covers pixel `(301, 324)` and the spectrum peaks at **650&nbsp;nm**. At 4.13 s, the green tile covers that pixel and the peak shifts to **540&nbsp;nm**.
+At pixel `(301, 324)`, the peak shifts from **650&nbsp;nm** on the red figure at 1.46 s to **540&nbsp;nm** on the green tile at 4.13 s.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
@@ -40,15 +37,13 @@ At 1.46 s, the red figure covers pixel `(301, 324)` and the spectrum peaks at **
     <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, compare the camera frame and pixel spectrum with the 540 and 650 nm reconstructions below. The peak is at 540 nm. Play from this point."></picture></a>
 </p>
 
-The outline marks the peak band in each pair of reconstructions. Select an image to play the video from that frame.
+Each outline marks the band with the strongest signal at that pixel. Select either image to play the recording from that point.
 
 [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
 </details>
 
-<sub>Earlier private prototype · public demo. The code and data remain private.</sub>
-
-## Selected engineering work
+## <a id="selected-engineering-work"></a>Merged fixes and tests
 
 <p align="center">
   <a href="https://github.com/agentic-ai-java/argi/pull/114"><picture>
@@ -78,21 +73,21 @@ The outline marks the peak band in each pair of reconstructions. Select an image
     <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-request.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg#motion">
-    <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X, merged PR #2066. Request B starts before A returns success: false. B stays active after A finishes."></picture></a>
+    <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X, merged PR #2066. A JSON error ends the current request. If request B has already started, an error from A leaves B active."></picture></a>
 </p>
 
-- **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when Jackson read two stored numbers back as an `Integer` and a `Long`. With AI assistance, I changed the Java store to compare them as `BigInteger` values. [Sorting&nbsp;tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** now keeps a new branch if a `post-checkout` hook commits before it fails. I added a check for changes to the branch tip. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped numbers from a PDF table. With AI assistance, I changed the layout checks to keep all four `Quantity` rows while filtering out page numbers. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could hide the loading indicator too soon. I checked the request signal so a late `success: false` response cannot clear a newer request’s loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
+- **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when sorting mixed Java integers. With AI assistance, I changed the comparison to use `BigInteger`. [Sorting&nbsp;tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** now keeps commits made by a failing `post-checkout` hook. I made rollback check the branch tip before deleting the branch. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped table values during PDF cleanup. My AI-assisted fix uses the page layout to keep all four quantities and filter out page numbers. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could stay stuck loading after a JSON response with `success: false`. I checked the request signal so only the current request can clear its loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
 
 [Merged PRs in 29 projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
 
 ## Tech stack
 
-For **Java services**, I grouped related writes in MySQL transactions and used Redis to reserve stock. I made a RocketMQ consumer idempotent so a redelivered message wouldn’t issue the same reward twice.
+For **Java services**, I used MySQL transactions to group related writes and Redis to reserve stock. I made a RocketMQ consumer idempotent so a duplicate message couldn’t issue a second reward.
 
-I built a **workflow editor** with React Flow. It checks connections between nodes before a run. A NestJS service executes the graph and streams each step’s progress back to the editor over SSE.
+I built an **AI workflow editor** with React Flow. It validates connections before each run. A NestJS service executes the graph and streams progress back to the editor over SSE.
 
 <p align="center">
   <picture>
@@ -121,7 +116,7 @@ I built a **workflow editor** with React Flow. It checks connections between nod
   <a href="https://github.com/deepseek-ai/deepseek-harness" title="DeepSeek Harness"><picture><source media="(max-width: 388px)" srcset="assets/tool-deepseek-harness.svg" width="114" height="42"><img src="assets/tool-deepseek-harness.svg" alt="DeepSeek Harness"></picture></a>
 </p>
 
-<a id="drop-the-act"></a>I'm testing how Codex responds to corrections in [Drop the Act](https://github.com/dvd233/drop-the-act), a work in progress.
+<a id="drop-the-act"></a>I’m testing how Codex responds to corrections in [Drop the Act](https://github.com/dvd233/drop-the-act), a work in progress.
 
 </details>
 
@@ -129,11 +124,11 @@ I built a **workflow editor** with React Flow. It checks connections between nod
 
 ### <a id="selected-projects"></a>Merged contributions
 
-- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) keeps a working MCP connection when the server lacks an optional method. A transport failure still disconnects it.
-- [ARGI](https://github.com/agentic-ai-java/argi/pull/114) sorts Java integers of different types without losing precision, even beyond the range of `long`.
-- [SuperSonic](https://github.com/tencentmusic/supersonic/pull/2443) stores dictionary backups under the directory that contains `hanlp.properties`. If the file is missing, it uses the working directory.
+- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) keeps tools available when an MCP server lacks an optional method. A transport failure still marks the server as disconnected.
+- [ARGI](https://github.com/agentic-ai-java/argi/pull/114) sorts mixed Java integer types in either direction, even when values exceed `Long.MAX_VALUE`.
+- [SuperSonic](https://github.com/tencentmusic/supersonic/pull/2443) now uses the directory containing `hanlp.properties` as the base for dictionary backups. Without that file, it uses the working directory.
 
-Expand a topic for the patches and notes on AI assistance. Stars belong to the upstream projects.
+Expand a topic for the patches, regression tests and details of AI assistance. Star counts refer to the upstream projects.
 
 <details>
 <summary><strong>AI agents and Java services</strong> · Qwen Code, ARGI, SuperSonic, WeKnora</summary>
@@ -144,11 +139,14 @@ Preserved commits made by a failing <code>post-checkout</code> hook <a href="htt
 <details>
 <summary>Rollback test · 7 more PRs</summary>
 
-<p>Both tests make the checkout hook fail. One hook commits first, so the branch stays. The other leaves the tip unchanged, so rollback deletes the branch.</p>
+<p>The checkout hook fails in both tests. Rollback keeps the new branch if the hook committed to it and deletes the branch if its tip stayed unchanged.</p>
 
 <ul>
-  <li>Preserved registration URLs discovered through MCP <a href="https://github.com/QwenLM/qwen-code/pull/12205" title="QwenLM/qwen-code#12205"><kbd>#12205</kbd></a> and kept the connection active when a server lacked an optional method <a href="https://github.com/QwenLM/qwen-code/pull/12500" title="QwenLM/qwen-code#12500"><kbd>#12500</kbd></a>.</li>
-  <li>Disabled LSP for the ACP configuration used in MCP discovery <a href="https://github.com/QwenLM/qwen-code/pull/12256" title="QwenLM/qwen-code#12256"><kbd>#12256</kbd></a>, isolated npm packaging diagnostics from verifier output <a href="https://github.com/QwenLM/qwen-code/pull/12367" title="QwenLM/qwen-code#12367"><kbd>#12367</kbd></a>, and documented ACP writer recovery after an ungraceful shutdown <a href="https://github.com/QwenLM/qwen-code/pull/12268" title="QwenLM/qwen-code#12268"><kbd>#12268</kbd></a>.</li>
+  <li>Codex implemented and tested the fix that preserves the registration URL during MCP discovery <a href="https://github.com/QwenLM/qwen-code/pull/12205" title="QwenLM/qwen-code#12205"><kbd>#12205</kbd></a>.</li>
+  <li>Kept the MCP connection active when a server lacked an optional method <a href="https://github.com/QwenLM/qwen-code/pull/12500" title="QwenLM/qwen-code#12500"><kbd>#12500</kbd></a>.</li>
+  <li>Disabled LSP for the ACP configuration used in MCP discovery <a href="https://github.com/QwenLM/qwen-code/pull/12256" title="QwenLM/qwen-code#12256"><kbd>#12256</kbd></a>.</li>
+  <li>Separated npm packaging diagnostics from verifier output <a href="https://github.com/QwenLM/qwen-code/pull/12367" title="QwenLM/qwen-code#12367"><kbd>#12367</kbd></a>.</li>
+  <li>Documented how to recover the ACP writer after an unexpected shutdown <a href="https://github.com/QwenLM/qwen-code/pull/12268" title="QwenLM/qwen-code#12268"><kbd>#12268</kbd></a>.</li>
   <li>Recognized read-only <code>sed</code> aliases <a href="https://github.com/QwenLM/qwen-code/pull/12221" title="QwenLM/qwen-code#12221"><kbd>#12221</kbd></a> and tested deferred MCP tool calls in the SDK end to end <a href="https://github.com/QwenLM/qwen-code/pull/12365" title="QwenLM/qwen-code#12365"><kbd>#12365</kbd></a>.</li>
 </ul>
 
@@ -158,7 +156,7 @@ Preserved commits made by a failing <code>post-checkout</code> hook <a href="htt
 Compared mixed integer types in the Java store without converting them to floating point. The <a href="https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95">regression tests</a> cover both sort directions and values beyond <code>Long.MAX_VALUE</code>. I used AI assistance for the fix and tests.</p>
 
 <p><a href="https://github.com/tencentmusic/supersonic/pull/2443" title="tencentmusic/supersonic#2443"><img src="assets/project/tencentmusic--supersonic.svg" width="234" height="26" align="absmiddle" alt="tencentmusic/supersonic#2443"></a> &nbsp;<a href="https://github.com/tencentmusic/supersonic" title="Upstream stars for tencentmusic/supersonic"><kbd>⭐ <!--stars:tencentmusic/supersonic-->5.2k<!--/stars--></kbd></a><br>
-Fixed the default backup path in <code>LocalFileConfig</code>. With the properties file in <code>conf</code>, backups now go to <code>conf/data/dictionary/backup</code>. <a href="https://github.com/tencentmusic/supersonic/blob/e3928d095035ef881c6bb0f0d5e39c5843e16de8/headless/chat/src/test/java/com/tencent/supersonic/headless/chat/knowledge/file/LocalFileConfigTest.java#L17-L43">Path tests</a> cover both defaults with and without the file.</p>
+Fixed the default backup path in <code>LocalFileConfig</code>. With the properties file in <code>conf</code>, backups now go to <code>conf/data/dictionary/backup</code>. <a href="https://github.com/tencentmusic/supersonic/blob/e3928d095035ef881c6bb0f0d5e39c5843e16de8/headless/chat/src/test/java/com/tencent/supersonic/headless/chat/knowledge/file/LocalFileConfigTest.java#L17-L43">Path tests</a> cover both cases.</p>
 
 <p><a href="https://github.com/Tencent/WeKnora" title="Tencent/WeKnora"><img src="assets/project/tencent--weknora.svg" width="150" height="26" align="absmiddle" alt="Tencent/WeKnora"></a> &nbsp;<a href="https://github.com/Tencent/WeKnora" title="Upstream stars for Tencent/WeKnora"><kbd>⭐ <!--stars:Tencent/WeKnora-->39.8k<!--/stars--></kbd></a><br>
 Kept all four values in a PDF quantity column during text extraction <a href="https://github.com/Tencent/WeKnora/pull/3228" title="Tencent/WeKnora#3228"><kbd>#3228</kbd></a>.</p>
@@ -166,7 +164,7 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 <details>
 <summary>PDF cleanup test · 5 more PRs</summary>
 
-<p>The regression test checks that <code>124</code>, <code>237</code>, <code>68</code> and <code>91</code> survive as separate rows under <code>Quantity</code>.</p>
+<p>The test verifies that <code>124</code>, <code>237</code>, <code>68</code> and <code>91</code> remain in separate rows under <code>Quantity</code>.</p>
 
 <ul>
   <li>Exposed structured wiki output in MCP results <a href="https://github.com/Tencent/WeKnora/pull/3590" title="Tencent/WeKnora#3590"><kbd>#3590</kbd></a>.</li>
@@ -183,7 +181,7 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 <summary><strong>Developer tools and agent memory</strong> · open-code-review, AgentScope, TeamAI CLI, OpenViking</summary>
 
 <p><a href="https://github.com/alibaba/open-code-review" title="alibaba/open-code-review"><img src="assets/project/alibaba--open-code-review.svg" width="213" height="26" align="absmiddle" alt="alibaba/open-code-review"></a> &nbsp;<a href="https://github.com/alibaba/open-code-review" title="Upstream stars for alibaba/open-code-review"><kbd>⭐ <!--stars:alibaba/open-code-review-->59.8k<!--/stars--></kbd></a><br>
-Switched to atomic report replacement so a failed write leaves the previous report intact <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
+Made report writes atomic so a failed update leaves the previous report intact <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
 
 <details>
 <summary>4 more PRs · configuration, templates and viewer</summary>
@@ -197,7 +195,7 @@ Switched to atomic report replacement so a failed write leaves the previous repo
 </details>
 
 <p><a href="https://github.com/agentscope-ai/agentscope" title="agentscope-ai/agentscope"><img src="assets/project/agentscope-ai--agentscope.svg" width="207" height="26" align="absmiddle" alt="agentscope-ai/agentscope"></a> &nbsp;<a href="https://github.com/agentscope-ai/agentscope" title="Upstream stars for agentscope-ai/agentscope"><kbd>⭐ <!--stars:agentscope-ai/agentscope-->37.9k<!--/stars--></kbd></a><br>
-Reassembled streamed Base64 chunks with matching block IDs so replay restores one complete resource <a href="https://github.com/agentscope-ai/agentscope/pull/2551" title="agentscope-ai/agentscope#2551"><kbd>#2551</kbd></a>.</p>
+Grouped streamed Base64 chunks by block ID so replay restores each resource in full <a href="https://github.com/agentscope-ai/agentscope/pull/2551" title="agentscope-ai/agentscope#2551"><kbd>#2551</kbd></a>.</p>
 
 <details>
 <summary>1 more PR · Windows example server</summary>
@@ -225,7 +223,7 @@ Added <code>push --branch</code> and stopped the push if refreshing the team rep
 </details>
 
 <p><a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->44.0k<!--/stars--></kbd></a><br>
-AI agents generated the entire patch I submitted. It restored memory injection in DeepSeek Harness and kept older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
+AI agents generated this entire patch. It restored memory injection in DeepSeek Harness while keeping older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
 
 <details>
 <summary>Memory replay diagram and two more AI-generated PRs</summary>
@@ -250,7 +248,7 @@ AI agents generated the entire patch I submitted. It restored memory injection i
 <summary><strong>AI interfaces and editors</strong> · Ant Design X, Taro, FlowGram, OpenAI4S, Grafana, MUI, CopilotKit</summary>
 
 <p><a href="https://github.com/ant-design/x/pull/2066" title="ant-design/x#2066"><img src="assets/project/ant-design--x.svg" width="150" height="26" align="absmiddle" alt="ant-design/x#2066"></a> &nbsp;<a href="https://github.com/ant-design/x" title="Upstream stars for ant-design/x"><kbd>⭐ <!--stars:ant-design/x-->4.9k<!--/stars--></kbd></a><br>
-Cleared <code>XRequest</code>’s loading state on a JSON business error only if the failing request was still current.</p>
+Fixed a stuck loading indicator after a JSON business error. The fix checks which request failed before clearing the loading state.</p>
 
 <p><a href="https://github.com/NervJS/taro" title="NervJS/taro"><img src="assets/project/nervjs--taro.svg" width="107" height="26" align="absmiddle" alt="NervJS/taro"></a> &nbsp;<a href="https://github.com/NervJS/taro" title="Upstream stars for NervJS/taro"><kbd>⭐ <!--stars:NervJS/taro-->37.8k<!--/stars--></kbd></a><br>
 Emitted a stylesheet for each mini-program page when Vite deduplicated identical CSS <a href="https://github.com/NervJS/taro/pull/19492" title="NervJS/taro#19492"><kbd>#19492</kbd></a>.</p>
@@ -268,7 +266,7 @@ Emitted a stylesheet for each mini-program page when Vite deduplicated identical
 </details>
 
 <p><a href="https://github.com/bytedance/flowgram.ai/pull/1223" title="bytedance/flowgram.ai#1223"><img src="assets/project/bytedance--flowgram-ai.svg" width="219" height="26" align="absmiddle" alt="bytedance/flowgram.ai#1223"></a> &nbsp;<a href="https://github.com/bytedance/flowgram.ai" title="Upstream stars for bytedance/flowgram.ai"><kbd>⭐ <!--stars:bytedance/flowgram.ai-->8.7k<!--/stars--></kbd></a><br>
-I reserved clipboard IDs and newly generated IDs for each paste in both editor demos. This keeps an edge between two nodes from turning into a self-loop. <a href="https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46">Paste test</a></p>
+In both editor demos, I reserved clipboard IDs and new IDs during paste so a connection between two nodes couldn’t become a self-loop. <a href="https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46">Paste test</a></p>
 
 <p align="center">
   <a href="https://github.com/bytedance/flowgram.ai/pull/1223"><picture>
@@ -286,7 +284,7 @@ Made bulk deletion a single undoable edit, even when the selection spans root bl
 <summary>Bulk deletion and undo · 31 merged PRs in this project</summary>
 
 <ul>
-  <li>A single selection can include root blocks, section children and conditional-branch blocks. The editor asks for confirmation before applying that selection as one edit.</li>
+  <li>Users can select blocks at the root, in nested sections and in conditional branches. The editor asks for confirmation and deletes the selected blocks in one undoable edit.</li>
   <li>The other changes cover the coda VM lifecycle, documentation retrieval, linting and end-to-end tests.</li>
 </ul>
 
@@ -330,7 +328,7 @@ Reset <code>loadingMore</code> on cancellation so infinite scrolling could resum
 </details>
 
 <p><a href="https://github.com/ant-design/ant-design-cli/pull/241" title="ant-design/ant-design-cli#241"><img src="assets/project/ant-design--ant-design-cli.svg" width="233" height="26" align="absmiddle" alt="ant-design/ant-design-cli#241"></a> &nbsp;<a href="https://github.com/ant-design/ant-design-cli" title="Upstream stars for ant-design/ant-design-cli"><kbd>⭐ <!--stars:ant-design/ant-design-cli-->278<!--/stars--></kbd></a><br>
-Taught <code>antd usage</code> and <code>antd lint</code> to read JSX in <code>.js</code> files while still reporting syntax errors.</p>
+Updated <code>antd usage</code> and <code>antd lint</code> to parse JSX in <code>.js</code> files while still reporting syntax errors.</p>
 
 <p><a href="https://github.com/Tencent/tdesign-vue-next" title="Tencent/tdesign-vue-next"><img src="assets/project/tencent--tdesign-vue-next.svg" width="208" height="26" align="absmiddle" alt="Tencent/tdesign-vue-next"></a> &nbsp;<a href="https://github.com/Tencent/tdesign-vue-next" title="Upstream stars for Tencent/tdesign-vue-next"><kbd>⭐ <!--stars:Tencent/tdesign-vue-next-->2.2k<!--/stars--></kbd></a><br>
 Kept TreeSelect values in sync when users removed tags in all-value mode <a href="https://github.com/Tencent/tdesign-vue-next/pull/6998" title="Tencent/tdesign-vue-next#6998"><kbd>#6998</kbd></a>.</p>
@@ -362,7 +360,7 @@ Exposed <code>clearAssetsCache</code> in the React, Vue 2 and Vue 3 wrappers <a 
 </details>
 
 <p><a href="https://github.com/DouyinFE/semi-design/pull/3352" title="DouyinFE/semi-design#3352"><img src="assets/project/douyinfe--semi-design.svg" width="222" height="26" align="absmiddle" alt="DouyinFE/semi-design#3352"></a> &nbsp;<a href="https://github.com/DouyinFE/semi-design" title="Upstream stars for DouyinFE/semi-design"><kbd>⭐ <!--stars:DouyinFE/semi-design-->10.9k<!--/stars--></kbd></a><br>
-Made Escape close only the topmost modal in a stack.</p>
+Made Escape close only the topmost modal. In <a href="https://github.com/DouyinFE/semi-design/pull/3370" title="DouyinFE/semi-design#3370"><kbd>#3370</kbd></a>, I fixed <code>AIChatInput</code> so a message can start with a blank line. The <a href="https://github.com/DouyinFE/semi-design/blob/9f36d70eb0ab8788767b687a8cae1aed58a5026c/packages/semi-ui/aiChatInput/__test__/aiChatInputFoundation.test.js#L20-L45">regression tests</a> cover both leading blank lines and an entirely empty message.</p>
 
 </details>
 
@@ -388,7 +386,7 @@ Prevented late image callbacks from updating a destroyed previewer <a href="http
 </details>
 
 <p><a href="https://github.com/pnpm/pnpm/pull/14708" title="pnpm/pnpm#14708"><img src="assets/project/pnpm--pnpm.svg" width="161" height="26" align="absmiddle" alt="pnpm/pnpm#14708"></a> &nbsp;<a href="https://github.com/pnpm/pnpm" title="Upstream stars for pnpm/pnpm"><kbd>⭐ <!--stars:pnpm/pnpm-->37.3k<!--/stars--></kbd></a><br>
-Omitted empty package authors from software bills of materials.</p>
+Omitted empty package authors from software bills of materials. Codex wrote the patch and Claude Code reviewed and revised it.</p>
 
 <p><a href="https://github.com/chakra-ui/chakra-ui/pull/10979" title="chakra-ui/chakra-ui#10979"><img src="assets/project/chakra-ui--chakra-ui.svg" width="207" height="26" align="absmiddle" alt="chakra-ui/chakra-ui#10979"></a> &nbsp;<a href="https://github.com/chakra-ui/chakra-ui" title="Upstream stars for chakra-ui/chakra-ui"><kbd>⭐ <!--stars:chakra-ui/chakra-ui-->40.8k<!--/stars--></kbd></a><br>
 Styled the disabled delete button in the file uploader.</p>
@@ -425,13 +423,13 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 | 🎓 **Interactive learning tooling** | [grafana/grafana-pathfinder-app](https://github.com/grafana/grafana-pathfinder-app) | `31 PRs · 31 merged` | Block editor bulk actions, coda VM lifecycle, docs retrieval, Windows check-runner fixes, linting and end-to-end tests |
 | 🏙️ **Civic data delivery** | [open-city-ai/haidian](https://github.com/open-city-ai/haidian) | `28 PRs · 27 merged` | Structured submissions, geometry sources, deterministic artifacts, review semantics, and a CJK font screenshot regression |
 | 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 1 open` | Merged fixes cover Windows compatibility, streamed tool results, rollback and MCP discovery. The open proposal explains why a saved model is unavailable |
-| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `16 merged · 6 open` | Request state, stacked modals, [React ref types](https://github.com/alibaba/hooks/pull/2956), infinite scrolling and [Nuxt UI examples for coding agents](https://github.com/nuxt/ui/pull/6937) |
-| 🔍 **Code review tooling** | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | `6 PRs · 5 merged` | Pug and Jinja support, atomic report writes, unknown config-field preservation, and mobile viewer wrapping merged |
+| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `17 merged · 5 open` | Chat input, request state, stacked modals, [React ref types](https://github.com/alibaba/hooks/pull/2956), infinite scrolling and [Nuxt UI examples for coding agents](https://github.com/nuxt/ui/pull/6937) |
+| 🔍 **Code review tooling** | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | `6 PRs · 5 merged` | Added Pug and Jinja support, made report writes atomic, preserved unknown configuration fields and wrapped long text on mobile |
 | 🔐 **AI safety & evaluation** | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) · [wandb/rai-toolkit](https://github.com/wandb/rai-toolkit) | `2 merged` | Restoring the feedback dialog after confirmation and passing explicit options to adapters |
 | 🛠️ **Web & build tooling** | [pnpm/pnpm](https://github.com/pnpm/pnpm) · [crxjs/chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) · [storybookjs/storybook](https://github.com/storybookjs/storybook) · [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) · [web-infra-dev/rsdoctor](https://github.com/web-infra-dev/rsdoctor) · [ant-design/ant-design-cli](https://github.com/ant-design/ant-design-cli) | `7 merged · 1 open` | Merged fixes cover JSX, software bills of materials, source maps, bundle sizes and module resolution. A byte order mark parsing fix remains open |
 | 💻 **Desktop UX** | [desktop/desktop](https://github.com/desktop/desktop) · [kando-menu/kando](https://github.com/kando-menu/kando) | `1 merged · 1 open` | The WebSocket message action merged. The pull request suggestion fix remains open |
 | 🧠 **Agent memory & Node.js** | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `2 merged · 3 open` | Auto-Sync documentation and [local timestamps in Knowledge logs](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1272) merged. Open PRs cover proxy settings, SQLite filtering and store initialization |
-| 📱 **Cross-end frontend** | [NervJS/taro](https://github.com/NervJS/taro) · [NervJS/taro-docs](https://github.com/NervJS/taro-docs) | `8 merged · 1 open` | Merged fixes cover shared CSS, images, types, Swan input, React Native uploads and Babel. A documentation change remains open |
+| 📱 **Cross-platform UI** | [NervJS/taro](https://github.com/NervJS/taro) · [NervJS/taro-docs](https://github.com/NervJS/taro-docs) | `8 merged · 1 open` | Merged fixes cover shared CSS, images, types, Swan input, React Native uploads and Babel. A documentation change remains open |
 | 🖥️ **Agent desktop UI** | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | `8 open` | Agent server streaming, MCP initialization, device actions, and workspace search ordering |
 | 📖 **Knowledge & RAG** | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | `6 merged · 2 open` | Merged fixes cover MCP results, lookup errors, pagination, caret position and PDF extraction. Open proposals cover spreadsheet previews and SQL uploads |
 | 🧭 **Search & coordinates** | [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) | `1 open` | C++ search behavior for space-separated DMS coordinates |
@@ -440,7 +438,7 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 
 ### Open pull requests
 
-Selected proposals, last checked on 22 December 2026. [See all open upstream PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Advd233+is%3Apublic+-user%3Advd233&type=pullrequests)
+These proposals were open on 22 December 2026. [See all open upstream PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Advd233+is%3Apublic+-user%3Advd233&type=pullrequests)
 
 <details>
   <summary><strong>Kimi Agent SDK, DeepSeek Recipe and GLM-OCR · 3 open PRs</strong></summary>
@@ -482,7 +480,7 @@ Selected proposals, last checked on 22 December 2026. [See all open upstream PRs
 <details>
   <summary><strong>Frontend platforms and tooling · 6 open PRs</strong></summary>
 
-  - [TanStack/router#8283](https://github.com/TanStack/router/pull/8283) · Reject unsuccessful JSON responses from server functions.
+  - [TanStack/router#8283](https://github.com/TanStack/router/pull/8283) · Reject unsuccessful JSON responses from server functions. An AI agent wrote this proposal and I reviewed it.
   - [radix-ui/primitives#4142](https://github.com/radix-ui/primitives/pull/4142) · Finish toast swipes when pointer capture is lost.
   - [adobe/react-spectrum#10629](https://github.com/adobe/react-spectrum/pull/10629) · Use the document viewport for page-scrolling LoadMoreItems.
   - [adobe/react-spectrum#10619](https://github.com/adobe/react-spectrum/pull/10619) · Support disabling entire listboxes.
@@ -492,12 +490,12 @@ Selected proposals, last checked on 22 December 2026. [See all open upstream PRs
 
 ### Full footprint
 
-The total includes PRs closed without a merge.
+The PR total includes closed, unmerged requests. Star counts belong to the upstream projects.
 
 <!--START_SECTION:oss-footprint-->
 | Project | ⭐ | PRs | ✅ Merged | 🚀 Open |
 |:---|:---:|:---:|:---:|:---:|
-| **Total across 162 upstream projects** |  | **403** | **196** | **139** |
+| **Total across 162 upstream projects** |  | **403** | **197** | **138** |
 
 <details>
 <summary><strong>✅ 75 projects with merged PRs</strong></summary>
@@ -523,6 +521,7 @@ The total includes PRs closed without a merge.
 | [`antvis/G2`](https://github.com/antvis/G2) | 12696 | 2 | 2 | 0 |
 | [`antvis/G6`](https://github.com/antvis/G6) | 12436 | 3 | 2 | 1 |
 | [`wxt-dev/wxt`](https://github.com/wxt-dev/wxt) | 10875 | 3 | 2 | 1 |
+| [`DouyinFE/semi-design`](https://github.com/DouyinFE/semi-design) | 10864 | 2 | 2 | 0 |
 | [`bytedance/xgplayer`](https://github.com/bytedance/xgplayer) | 9324 | 4 | 2 | 0 |
 | [`bytedance/flowgram.ai`](https://github.com/bytedance/flowgram.ai) | 8657 | 4 | 2 | 2 |
 | [`nuxt/ui`](https://github.com/nuxt/ui) | 7152 | 2 | 2 | 0 |
@@ -547,7 +546,6 @@ The total includes PRs closed without a merge.
 | [`baidu/amis`](https://github.com/baidu/amis) | 18894 | 3 | 1 | 2 |
 | [`langchain-ai/langchainjs`](https://github.com/langchain-ai/langchainjs) | 18404 | 2 | 1 | 1 |
 | [`Tencent/BrowserSkill`](https://github.com/Tencent/BrowserSkill) | 11185 | 1 | 1 | 0 |
-| [`DouyinFE/semi-design`](https://github.com/DouyinFE/semi-design) | 10864 | 2 | 1 | 1 |
 | [`gridstack/gridstack.js`](https://github.com/gridstack/gridstack.js) | 9274 | 1 | 1 | 0 |
 | [`dequelabs/axe-core`](https://github.com/dequelabs/axe-core) | 8056 | 1 | 1 | 0 |
 | [`Tencent/AI-Infra-Guard`](https://github.com/Tencent/AI-Infra-Guard) | 8019 | 1 | 1 | 0 |
@@ -713,9 +711,10 @@ The total includes PRs closed without a merge.
 
 <p align="center">
   <picture class="contribution-snake">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-snake-fallback.svg">
     <source class="contribution-snake-source" media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dvd233/dvd233/output/github-contribution-grid-snake-dark.svg">
     <source class="contribution-snake-source" media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dvd233/dvd233/output/github-contribution-grid-snake.svg">
-    <img class="contribution-snake" src="assets/spectral-snake-fallback.svg" width="100%" alt="Animated GitHub contribution snake generated from dvd233's public contribution calendar, with theme-aware spectral colors.">
+    <img class="contribution-snake" src="assets/spectral-snake-fallback.svg" width="100%" alt="GitHub contribution snake. The animation follows dvd233’s public activity. The static illustration uses the spectrum colors.">
   </picture>
 </p>
 

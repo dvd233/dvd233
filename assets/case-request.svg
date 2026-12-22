@@ -1,63 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" role="img" aria-labelledby="title desc">
-  <title id="title">Ant Design X · Merged PR #2066</title>
-  <desc id="desc">B starts while A is still running. When A returns a JSON business error, only A finishes. B stays active.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" color="#79d7ff" role="img" aria-labelledby="title desc">
+<title id="title">Ant Design X · Merged PR #2066</title>
+<desc id="desc">Request B starts before A returns a JSON business error. A finishes with success: false. B keeps its loading state until its own response arrives.</desc>
+<style>
+  text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f1f6fc}
+  .project{font-size:23px;font-weight:650;letter-spacing:-.5px}
+  .pr{font-size:16px;fill:currentColor}
+  .caption{font-size:19px;font-weight:550;letter-spacing:-.28px}
+  .muted{fill:#b6c9dd}
+  .code,.value{font-family:ui-monospace,Consolas,monospace}
+  .value{font-size:25px;font-weight:600}
+  .accent{fill:currentColor}
+  path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .trace{stroke-dasharray:100;opacity:0}
+  @media (prefers-reduced-motion:no-preference){
+    #motion:target .trace{animation:draw 7.2s ease-in-out var(--at,0s) infinite}
+    #motion:target .result{animation:reveal 7.2s ease-in-out var(--at,0s) infinite backwards}
+    #motion:target .spinner{transform-origin:287px 131px;animation:spin 1.6s linear .83s infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+  }
+  @keyframes draw{
+    0%{stroke-dashoffset:100;opacity:0}
+    3%{opacity:1}
+    24%,46%{stroke-dashoffset:0;opacity:1}
+    62%,100%{stroke-dashoffset:0;opacity:0}
+  }
+  @keyframes reveal{0%,94%,100%{opacity:.7}7%,74%{opacity:1}}
+</style>
+<rect x="2.5" y="2.5" width="415" height="209" rx="13" fill="#0a1422" stroke="#304358"/>
+<g aria-hidden="true">
+  <text x="22" y="36" class="project">Ant Design X</text>
+  <text x="374" y="35" class="pr" text-anchor="end">Merged <tspan class="code" font-size="17">#2066</tspan></text>
+  <path d="M387 34l11-11m-11 0h11v11" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M22 52H398M22 163H398" stroke="#2c4056"/>
   <defs>
-    <linearGradient id="ink" x1="0" y1="1" x2=".88" y2=".16"><stop stop-color="#0b1320"/><stop offset="1" stop-color="#0f243c"/></linearGradient>
-    <radialGradient id="light" cx=".89" cy="0" r=".83"><stop stop-color="#163e66"/><stop offset="1" stop-color="#163e66" stop-opacity="0"/></radialGradient>
-    <linearGradient id="edge" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#39475c"/><stop offset=".6" stop-color="#364354"/><stop offset="1" stop-color="#7eceff" stop-opacity=".55"/></linearGradient>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".78" opacity=".13" fill="#b1c5de"/></pattern>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(32)">
+      <path d="M2 0V7" stroke="currentColor" stroke-width="2.5"/>
+    </pattern>
   </defs>
-  <style>
-    text {fill:#f4f7ff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
-    .heading {font-size:22.5px;font-weight:650;letter-spacing:-.45px}
-    .pr,.mono {font:18px ui-monospace,Consolas,monospace}
-    .pr,.merged {fill:#7eceff}
-    .merged {font-size:16px}
-    .note {fill:#bfccdc;font-size:17px}
-    .caption {font-size:20px;font-weight:610;letter-spacing:-.3px}
-    .base,.track,.pulse,.rim {fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .base {stroke:#869ab7;stroke-width:1.6}
-    .track,.rim {stroke:#7eceff;stroke-width:2.1}
-    .track {opacity:.82}
-    .pulse {stroke:#fff;stroke-width:3.4;stroke-dasharray:12 104;opacity:0}
-    .node {fill:#0f243c;stroke:#7eceff;stroke-width:2}
-    .rim {opacity:.18;animation:breathe 8s ease-in-out infinite}
-    @keyframes breathe {0%,100%{opacity:.1} 50%{opacity:.44}}
-    #motion:target .pulse {animation-name:flow;animation-duration:7.2s;animation-timing-function:linear;animation-iteration-count:infinite}
-    #motion:target .rim {animation-name:hold;animation-duration:7.2s}
-    @keyframes flow {0%{opacity:0;stroke-dashoffset:13} 4%,32%{opacity:.98} 37%,100%{opacity:0;stroke-dashoffset:-100}}
-    @keyframes hold {0%,26%,64%,100%{opacity:0} 36%,47%{opacity:1}}
-    #motion:target .newer {animation-name:continueRun}
-    #motion:target .spinner {transform-origin:277px 130px;animation:wait 2.4s linear infinite}
-    @keyframes wait {to{transform:rotate(360deg)}}
-    @keyframes continueRun {0%{opacity:0;stroke-dashoffset:13} 3%,22%{opacity:1} 26%,100%{opacity:0;stroke-dashoffset:-100}}
-  </style>
-  <rect x="3" y="3" width="414" height="208" rx="16" fill="url(#ink)"/>
-  <rect x="3" y="3" width="414" height="208" rx="16" fill="url(#light)" stroke="url(#edge)" stroke-width="1.3"/>
-  <rect x="13" y="52" width="394" height="108" fill="url(#dots)"/>
-  <path d="M26 50H394M26 163H394" stroke="#abc1db" opacity=".21"/>
-  <g aria-hidden="true">
-    <text x="25" y="35" class="heading">Ant Design X</text>
-    <text x="307" y="34.5" text-anchor="end" class="merged">Merged</text>
-    <text x="370" y="35" text-anchor="end" class="pr">#2066</text>
-    <path d="M382 34l11-11m-10 0h10v10" class="track"/>
-    <path d="M240 57V155" class="base" stroke-dasharray="3 5" opacity=".52"/>
-    <text x="26" y="89" class="mono">A</text>
-    <text x="26" y="137" class="mono">B</text>
-    <path class="track" d="M60 82H236"/>
-    <path d="M60 82H236" pathLength="100" class="pulse" style="animation-delay:1.55s"/>
-    <circle cx="60" cy="82" r="6" class="node"/>
-    <circle cx="240" cy="82" r="12" class="rim" style="stroke:#ffa892;animation-delay:1.55s"/>
-    <path d="M234 76l12 12m-12 0 12-12" stroke="#ffaa97" stroke-width="3.2" stroke-linecap="round"/>
-    <text x="256" y="88" class="mono" style="fill:#ffc3ae;font-size:16.5px">success: false</text>
-    <path class="track" d="M135 130H255"/>
-    <path d="M135 130H255" pathLength="100" class="pulse newer" style="animation-delay:2.55s"/>
-    <circle cx="135" cy="130" r="6" class="node"/>
-    <rect x="255" y="112" width="138" height="36" rx="8" class="node" style="stroke-opacity:.72"/>
-    <rect x="253" y="110" width="142" height="40" rx="10" class="rim" style="animation-delay:2.32s"/>
-    <circle cx="277" cy="130" r="8.4" fill="none" stroke="#386189" stroke-width="2.5"/>
-    <circle cx="277" cy="130" r="8.4" class="spinner" fill="none" stroke="#9edfff" stroke-width="2.7" stroke-linecap="round" stroke-dasharray="33 20"/>
-    <text x="298" y="136" class="mono">loading</text>
-    <text x="25" y="194" class="caption">Keep the newer request active</text>
-  </g>
+  <rect x="129" y="61" width="88" height="91" fill="currentColor" opacity=".05"/>
+  <path d="M129 61V152M217 61V152" stroke="currentColor" stroke-dasharray="3 4" opacity=".5"/>
+  <text x="22" y="91" class="value muted">A</text>
+  <text x="22" y="139" class="value accent">B</text>
+  <rect x="54" y="74" width="163" height="17" rx="3" stroke="#b1c1d6" fill="#b1c1d6" fill-opacity=".17"/>
+  <rect x="129" y="123" width="135" height="17" rx="3" stroke="currentColor" fill="url(#hatch)" fill-opacity=".5"/>
+  <path d="M56 82.5H215" pathLength="100" class="trace" stroke="#b1c1d6" stroke-width="15" stroke-opacity=".48" style="stroke-linecap:butt"/>
+  <path d="M131 131.5H262" pathLength="100" class="trace" stroke="url(#hatch)" stroke-width="15" style="stroke-linecap:butt;--at:.83s"/>
+  <path d="M230 77l11 11m0-11-11 11" stroke="#c1d3e3" stroke-width="2.4" class="result" style="--at:1.45s"/>
+  <text x="397" y="88" class="code" text-anchor="end">success: false</text>
+  <circle cx="287" cy="131" r="9" class="spinner" stroke="currentColor" stroke-width="3" stroke-dasharray="35 32" fill="none" stroke-linecap="round"/>
+  <text x="307" y="137" class="code accent">loading</text>
+  <text x="22" y="191" class="caption">Request B stays active when A fails.</text>
+</g>
 </svg>
