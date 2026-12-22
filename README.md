@@ -18,10 +18,10 @@
   </picture></a>
 </p>
 
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Agents](#user-content-selected-engineering-work) · [Stack](#user-content-tech-stack) · [中文作品集](https://dvd233.github.io/read/) · [Mail](#user-content-contact)
+
 I developed a lightweight model that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built desktop tools to capture images, plot a pixel’s spectrum and save the results.<br>
 <sub>Earlier private prototype · public demo. The source code and data remain private.</sub>
-
-[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Fixes](#user-content-selected-engineering-work) · [Stack](#user-content-tech-stack) · [Contact](#user-content-contact)
 
 <details>
 <summary><strong>Compare the same pixel</strong> · 650&nbsp;nm and 540&nbsp;nm</summary>
@@ -39,11 +39,19 @@ At pixel `(301, 324)`, the peak shifts from **650&nbsp;nm** on the red figure at
 
 Each outline marks the band with the strongest signal at that pixel. Select either image to play the recording from that point.
 
-[GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
+[Full-size still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
 </details>
 
-## <a id="selected-engineering-work"></a>Merged fixes and tests
+## <a id="selected-engineering-work"></a>Agent reliability
+
+A `post-checkout` hook can commit, then fail. I fixed **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** to keep the branch if its tip moved. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
+
+An [upstream report generated with Claude Code](https://github.com/QwenLM/qwen-code/pull/11300#issuecomment-5589705907) compares 21 cases in real Git repositories. In 9 cases, the old rollback left a commit without a branch. The fix kept it reachable.
+
+I also fixed **[MCP discovery](https://github.com/QwenLM/qwen-code/pull/12500)** in Qwen Code. Tools stay available when a legacy server lacks an optional method. Authentication failures and connection resets still trigger a disconnect. [Connection tests](https://github.com/QwenLM/qwen-code/blob/5f412d2e1db7b47c2f5bb5c796366aadac4bea30/packages/core/src/tools/mcp-client.test.ts#L909-L1072) · [Interactive example in Chinese](https://dvd233.github.io/read/#agent)
+
+### Merged fixes and tests
 
 <p align="center">
   <a href="https://github.com/agentic-ai-java/argi/pull/114"><picture>
@@ -76,18 +84,17 @@ Each outline marks the band with the strongest signal at that pixel. Select eith
     <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X, merged PR #2066. A JSON error ends the current request. If request B has already started, an error from A leaves B active."></picture></a>
 </p>
 
-- **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when sorting mixed Java integers. With AI assistance, I changed the comparison to use `BigInteger`. [Sorting&nbsp;tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** now keeps commits made by a failing `post-checkout` hook. I made rollback check the branch tip before deleting the branch. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped table values during PDF cleanup. My AI-assisted fix uses the page layout to keep all four quantities and filter out page numbers. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could stay stuck loading after a JSON response with `success: false`. I checked the request signal so only the current request can clear its loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
+- After a JSON round trip, **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when sorting Java `Integer` and `Long` values together. With AI assistance, I switched to exact `BigInteger` comparisons. [Sorting tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped four quantities during PDF cleanup. My AI-assisted fix uses the table layout to keep those values while filtering out page numbers. [PDF tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
+- In **[Ant Design X](https://github.com/ant-design/x/pull/2066)**, I checked the request signal so a late error from A can’t clear B’s loading state. [Overlap test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151) · [Follow-up](https://github.com/ant-design/x/pull/2066#issuecomment-6191215436)
 
-[Merged PRs in 29 projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
+[29 selected projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
 
 ## Tech stack
 
-For **Java services**, I used MySQL transactions to group related writes and Redis to reserve stock. I made a RocketMQ consumer idempotent so a duplicate message couldn’t issue a second reward.
+In a **Java service**, I grouped related writes in MySQL transactions and reserved stock in Redis. I made the RocketMQ consumer idempotent so a repeated message couldn’t issue a second reward.
 
-I built an **AI workflow editor** with React Flow. It validates connections before each run. A NestJS service executes the graph and streams progress back to the editor over SSE.
+I built a **React Flow editor** that checks connections before a workflow runs. A NestJS service executes the graph and streams progress to the editor over SSE.
 
 <p align="center">
   <picture>
@@ -101,6 +108,8 @@ I built an **AI workflow editor** with React Flow. It validates connections befo
     <img src="assets/tech-stack.svg#motion" width="100%" alt="Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.">
   </picture>
 </p>
+
+In two [FlowGram editor demos](https://github.com/bytedance/flowgram.ai/pull/1223), I fixed an ID collision that could turn a pasted edge into a self-loop. The [upstream review](https://github.com/bytedance/flowgram.ai/pull/1223#pullrequestreview-5486303999) reports six passing tests per demo.
 
 <details>
 <summary>Coding agents and integrations</summary>
@@ -124,11 +133,11 @@ I built an **AI workflow editor** with React Flow. It validates connections befo
 
 ### <a id="selected-projects"></a>Merged contributions
 
-- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) keeps tools available when an MCP server lacks an optional method. A transport failure still marks the server as disconnected.
+- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) checks both the HTTP status and the JSON-RPC error code. With `-32601`, HTTP 400 can mean an optional method is missing. HTTP 401 still triggers a disconnect.
 - [ARGI](https://github.com/agentic-ai-java/argi/pull/114) sorts mixed Java integer types in either direction, even when values exceed `Long.MAX_VALUE`.
 - [SuperSonic](https://github.com/tencentmusic/supersonic/pull/2443) now uses the directory containing `hanlp.properties` as the base for dictionary backups. Without that file, it uses the working directory.
 
-Expand a topic for the patches, regression tests and details of AI assistance. Star counts refer to the upstream projects.
+Expand a topic for the patches, tests and details of AI assistance. Stars belong to the upstream projects.
 
 <details>
 <summary><strong>AI agents and Java services</strong> · Qwen Code, ARGI, SuperSonic, WeKnora</summary>
@@ -677,6 +686,8 @@ The PR total includes closed, unmerged requests. Star counts belong to the upstr
 <!--END_SECTION:oss-footprint-->
 
 ## Contact
+
+[Interactive portfolio](https://dvd233.github.io/) · [Open-source cases in Chinese](https://dvd233.github.io/read/#work)
 
 [z1403594118@gmail.com](mailto:z1403594118@gmail.com) · [dvd@linux.do](mailto:dvd@linux.do)
 
