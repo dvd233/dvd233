@@ -51,6 +51,13 @@ The outline marks the peak band in each pair of reconstructions. Select an image
 ## Selected engineering work
 
 <p align="center">
+  <a href="https://github.com/agentic-ai-java/argi/pull/114"><picture>
+    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-argi.svg" width="408" height="208">
+    <source media="(min-width: 1280px)" srcset="assets/case-argi.svg#motion" width="408" height="208">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-argi.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-argi.svg">
+    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-argi.svg#motion">
+    <img src="assets/case-argi.svg#motion" width="49%" alt="ARGI, merged PR #114. After a JSON round trip, the Java store sorts the Integer 1 before the Long 2147483648 in ascending order."></picture></a>
   <a href="https://github.com/QwenLM/qwen-code/pull/11300"><picture>
     <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-qwen.svg" width="408" height="208">
     <source media="(min-width: 1280px)" srcset="assets/case-qwen.svg#motion" width="408" height="208">
@@ -72,21 +79,14 @@ The outline marks the peak band in each pair of reconstructions. Select an image
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-request.svg">
     <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-request.svg#motion">
     <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X, merged PR #2066. Request B starts before A returns success: false. B stays active after A finishes."></picture></a>
-  <a href="https://github.com/bytedance/flowgram.ai/pull/1223"><picture>
-    <source media="(min-width: 1280px) and (prefers-reduced-motion: reduce)" srcset="assets/case-flowgram.svg" width="408" height="208">
-    <source media="(min-width: 1280px)" srcset="assets/case-flowgram.svg#motion" width="408" height="208">
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 670px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-flowgram.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-flowgram.svg">
-    <source media="(max-width: 670px), (min-width: 768px) and (max-width: 1079px)" width="420" srcset="assets/case-flowgram.svg#motion">
-    <img src="assets/case-flowgram.svg#motion" width="49%" alt="ByteDance FlowGram, merged PR #1223. Reserving IDs during paste keeps two nodes distinct, so their edge no longer loops back to the same node."></picture></a>
 </p>
 
+- **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when Jackson read two stored numbers back as an `Integer` and a `Long`. With AI assistance, I changed the Java store to compare them as `BigInteger` values. [Sorting&nbsp;tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
 - **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** now keeps a new branch if a `post-checkout` hook commits before it fails. I added a check for changes to the branch tip. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
 - **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped numbers from a PDF table. With AI assistance, I changed the layout checks to keep all four `Quantity` rows while filtering out page numbers. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
 - **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could hide the loading indicator too soon. I checked the request signal so a late `success: false` response cannot clear a newer request’s loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
-- **[ByteDance FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** could turn an edge into a loop when two pasted nodes got the same ID. I reserved IDs for the whole batch in both editor demos. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
 
-[Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
+[Merged PRs in 29 projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
 
 ## Tech stack
 
@@ -130,13 +130,13 @@ I built a **workflow editor** with React Flow. It checks connections between nod
 ### <a id="selected-projects"></a>Merged contributions
 
 - [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) keeps a working MCP connection when the server lacks an optional method. A transport failure still disconnects it.
-- [TeamAI CLI](https://github.com/Tencent/teamai-cli/pull/689) lets users opt in to DeepSeek Harness hooks and removes generated settings on uninstall.
-- [Taro](https://github.com/NervJS/taro/pull/19492) writes a stylesheet for each mini-program page even when Vite combines identical CSS.
+- [ARGI](https://github.com/agentic-ai-java/argi/pull/114) sorts Java integers of different types without losing precision, even beyond the range of `long`.
+- [SuperSonic](https://github.com/tencentmusic/supersonic/pull/2443) stores dictionary backups under the directory that contains `hanlp.properties`. If the file is missing, it uses the working directory.
 
 Expand a topic for the patches and notes on AI assistance. Stars belong to the upstream projects.
 
 <details>
-<summary><strong>Agent tools</strong> · Qwen Code, WeKnora, OpenViking, open-code-review, TeamAI CLI, AgentScope</summary>
+<summary><strong>AI agents and Java services</strong> · Qwen Code, ARGI, SuperSonic, WeKnora</summary>
 
 <p><a href="https://github.com/QwenLM/qwen-code" title="QwenLM/qwen-code"><img src="assets/project/qwenlm--qwen-code.svg" width="173" height="26" align="absmiddle" alt="QwenLM/qwen-code"></a> &nbsp;<a href="https://github.com/QwenLM/qwen-code" title="Upstream stars for QwenLM/qwen-code"><kbd>⭐ <!--stars:QwenLM/qwen-code-->31.5k<!--/stars--></kbd></a><br>
 Preserved commits made by a failing <code>post-checkout</code> hook <a href="https://github.com/QwenLM/qwen-code/pull/11300" title="QwenLM/qwen-code#11300"><kbd>#11300</kbd></a>.</p>
@@ -153,6 +153,12 @@ Preserved commits made by a failing <code>post-checkout</code> hook <a href="htt
 </ul>
 
 </details>
+
+<p><a href="https://github.com/agentic-ai-java/argi/pull/114" title="agentic-ai-java/argi#114"><img src="assets/project/agentic-ai-java--argi.svg" width="188" height="26" align="absmiddle" alt="agentic-ai-java/argi#114"></a> &nbsp;<a href="https://github.com/agentic-ai-java/argi" title="Upstream stars for agentic-ai-java/argi"><kbd>⭐ <!--stars:agentic-ai-java/argi-->161<!--/stars--></kbd></a><br>
+Compared mixed integer types in the Java store without converting them to floating point. The <a href="https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95">regression tests</a> cover both sort directions and values beyond <code>Long.MAX_VALUE</code>. I used AI assistance for the fix and tests.</p>
+
+<p><a href="https://github.com/tencentmusic/supersonic/pull/2443" title="tencentmusic/supersonic#2443"><img src="assets/project/tencentmusic--supersonic.svg" width="234" height="26" align="absmiddle" alt="tencentmusic/supersonic#2443"></a> &nbsp;<a href="https://github.com/tencentmusic/supersonic" title="Upstream stars for tencentmusic/supersonic"><kbd>⭐ <!--stars:tencentmusic/supersonic-->5.2k<!--/stars--></kbd></a><br>
+Fixed the default backup path in <code>LocalFileConfig</code>. With the properties file in <code>conf</code>, backups now go to <code>conf/data/dictionary/backup</code>. <a href="https://github.com/tencentmusic/supersonic/blob/e3928d095035ef881c6bb0f0d5e39c5843e16de8/headless/chat/src/test/java/com/tencent/supersonic/headless/chat/knowledge/file/LocalFileConfigTest.java#L17-L43">Path tests</a> cover both defaults with and without the file.</p>
 
 <p><a href="https://github.com/Tencent/WeKnora" title="Tencent/WeKnora"><img src="assets/project/tencent--weknora.svg" width="150" height="26" align="absmiddle" alt="Tencent/WeKnora"></a> &nbsp;<a href="https://github.com/Tencent/WeKnora" title="Upstream stars for Tencent/WeKnora"><kbd>⭐ <!--stars:Tencent/WeKnora-->39.8k<!--/stars--></kbd></a><br>
 Kept all four values in a PDF quantity column during text extraction <a href="https://github.com/Tencent/WeKnora/pull/3228" title="Tencent/WeKnora#3228"><kbd>#3228</kbd></a>.</p>
@@ -171,25 +177,10 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 
 </details>
 
-<p><a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->44.0k<!--/stars--></kbd></a><br>
-AI agents generated the entire patch I submitted. It restored memory injection in DeepSeek Harness and kept older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
+</details>
 
 <details>
-<summary>Memory replay diagram and two more AI-generated PRs</summary>
-
-<p align="center">
-  <a href="https://github.com/volcengine/OpenViking/pull/5318"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-openviking.svg">
-    <img src="assets/case-openviking.svg#motion" width="420" alt="OpenViking #5318. New writes use plugin:openviking-memory and old sessions still replay. Fully AI-generated PR.">
-  </picture></a>
-</p>
-
-<ul>
-  <li>Kept broad MCP recall queries from being narrowed to the process workspace <a href="https://github.com/volcengine/OpenViking/pull/5346" title="volcengine/OpenViking#5346"><kbd>#5346</kbd></a>.</li>
-  <li>Excluded captured message parts from OpenCode plugin state snapshots <a href="https://github.com/volcengine/OpenViking/pull/5179" title="volcengine/OpenViking#5179"><kbd>#5179</kbd></a>.</li>
-</ul>
-
-</details>
+<summary><strong>Developer tools and agent memory</strong> · open-code-review, AgentScope, TeamAI CLI, OpenViking</summary>
 
 <p><a href="https://github.com/alibaba/open-code-review" title="alibaba/open-code-review"><img src="assets/project/alibaba--open-code-review.svg" width="213" height="26" align="absmiddle" alt="alibaba/open-code-review"></a> &nbsp;<a href="https://github.com/alibaba/open-code-review" title="Upstream stars for alibaba/open-code-review"><kbd>⭐ <!--stars:alibaba/open-code-review-->59.8k<!--/stars--></kbd></a><br>
 Switched to atomic report replacement so a failed write leaves the previous report intact <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
@@ -201,6 +192,18 @@ Switched to atomic report replacement so a failed write leaves the previous repo
   <li>Preserved unknown provider and MCP fields during configuration updates <a href="https://github.com/alibaba/open-code-review/pull/1508" title="alibaba/open-code-review#1508"><kbd>#1508</kbd></a>.</li>
   <li>Added Pug <a href="https://github.com/alibaba/open-code-review/pull/1114" title="alibaba/open-code-review#1114"><kbd>#1114</kbd></a> and Jinja <a href="https://github.com/alibaba/open-code-review/pull/1056" title="alibaba/open-code-review#1056"><kbd>#1056</kbd></a> template support.</li>
   <li>Wrapped long session metadata on mobile <a href="https://github.com/alibaba/open-code-review/pull/1458" title="alibaba/open-code-review#1458"><kbd>#1458</kbd></a>.</li>
+</ul>
+
+</details>
+
+<p><a href="https://github.com/agentscope-ai/agentscope" title="agentscope-ai/agentscope"><img src="assets/project/agentscope-ai--agentscope.svg" width="207" height="26" align="absmiddle" alt="agentscope-ai/agentscope"></a> &nbsp;<a href="https://github.com/agentscope-ai/agentscope" title="Upstream stars for agentscope-ai/agentscope"><kbd>⭐ <!--stars:agentscope-ai/agentscope-->37.9k<!--/stars--></kbd></a><br>
+Reassembled streamed Base64 chunks with matching block IDs so replay restores one complete resource <a href="https://github.com/agentscope-ai/agentscope/pull/2551" title="agentscope-ai/agentscope#2551"><kbd>#2551</kbd></a>.</p>
+
+<details>
+<summary>1 more PR · Windows example server</summary>
+
+<ul>
+  <li>Restored subprocess execution in the Windows example server by disabling hot reload <a href="https://github.com/agentscope-ai/agentscope/pull/2434" title="agentscope-ai/agentscope#2434"><kbd>#2434</kbd></a>.</li>
 </ul>
 
 </details>
@@ -221,14 +224,22 @@ Added <code>push --branch</code> and stopped the push if refreshing the team rep
 
 </details>
 
-<p><a href="https://github.com/agentscope-ai/agentscope" title="agentscope-ai/agentscope"><img src="assets/project/agentscope-ai--agentscope.svg" width="207" height="26" align="absmiddle" alt="agentscope-ai/agentscope"></a> &nbsp;<a href="https://github.com/agentscope-ai/agentscope" title="Upstream stars for agentscope-ai/agentscope"><kbd>⭐ <!--stars:agentscope-ai/agentscope-->37.9k<!--/stars--></kbd></a><br>
-Reassembled streamed Base64 chunks with matching block IDs so replay restores one complete resource <a href="https://github.com/agentscope-ai/agentscope/pull/2551" title="agentscope-ai/agentscope#2551"><kbd>#2551</kbd></a>.</p>
+<p><a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->44.0k<!--/stars--></kbd></a><br>
+AI agents generated the entire patch I submitted. It restored memory injection in DeepSeek Harness and kept older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
 
 <details>
-<summary>1 more PR · Windows example server</summary>
+<summary>Memory replay diagram and two more AI-generated PRs</summary>
+
+<p align="center">
+  <a href="https://github.com/volcengine/OpenViking/pull/5318"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-openviking.svg">
+    <img src="assets/case-openviking.svg#motion" width="420" alt="OpenViking #5318. New writes use plugin:openviking-memory and old sessions still replay. Fully AI-generated PR.">
+  </picture></a>
+</p>
 
 <ul>
-  <li>Restored subprocess execution in the Windows example server by disabling hot reload <a href="https://github.com/agentscope-ai/agentscope/pull/2434" title="agentscope-ai/agentscope#2434"><kbd>#2434</kbd></a>.</li>
+  <li>Kept broad MCP recall queries from being narrowed to the process workspace <a href="https://github.com/volcengine/OpenViking/pull/5346" title="volcengine/OpenViking#5346"><kbd>#5346</kbd></a>.</li>
+  <li>Excluded captured message parts from OpenCode plugin state snapshots <a href="https://github.com/volcengine/OpenViking/pull/5179" title="volcengine/OpenViking#5179"><kbd>#5179</kbd></a>.</li>
 </ul>
 
 </details>
@@ -257,7 +268,13 @@ Emitted a stylesheet for each mini-program page when Vite deduplicated identical
 </details>
 
 <p><a href="https://github.com/bytedance/flowgram.ai/pull/1223" title="bytedance/flowgram.ai#1223"><img src="assets/project/bytedance--flowgram-ai.svg" width="219" height="26" align="absmiddle" alt="bytedance/flowgram.ai#1223"></a> &nbsp;<a href="https://github.com/bytedance/flowgram.ai" title="Upstream stars for bytedance/flowgram.ai"><kbd>⭐ <!--stars:bytedance/flowgram.ai-->8.7k<!--/stars--></kbd></a><br>
-The paste handler reserves both clipboard IDs and newly generated IDs. If a proposed ID is already taken, it retries before adding the node to the canvas.</p>
+I reserved clipboard IDs and newly generated IDs for each paste in both editor demos. This keeps an edge between two nodes from turning into a self-loop. <a href="https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46">Paste test</a></p>
+
+<p align="center">
+  <a href="https://github.com/bytedance/flowgram.ai/pull/1223"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/case-flowgram.svg">
+    <img src="assets/case-flowgram.svg#motion" width="420" alt="ByteDance FlowGram, merged PR #1223. Reserving IDs during paste keeps two nodes distinct, so their edge no longer loops back to the same node."></picture></a>
+</p>
 
 <p><a href="https://github.com/PKU-YuanGroup/OpenAI4S/pull/216" title="PKU-YuanGroup/OpenAI4S#216"><img src="assets/project/pku-yuangroup--openai4s.svg" width="240" height="26" align="absmiddle" alt="PKU-YuanGroup/OpenAI4S#216"></a> &nbsp;<a href="https://github.com/PKU-YuanGroup/OpenAI4S" title="Upstream stars for PKU-YuanGroup/OpenAI4S"><kbd>⭐ <!--stars:PKU-YuanGroup/OpenAI4S-->686<!--/stars--></kbd></a><br>
 An AI-assisted fix tracks requests per frame so late execution history cannot overwrite newer cells. The PR includes 17 unit tests and a browser test that reverses the response order.</p>
@@ -404,6 +421,7 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 
 | Area | Project | Status | Selected work |
 |---|---|---|---|
+| ☕ **Java backend** | [agentic-ai-java/argi](https://github.com/agentic-ai-java/argi) · [tencentmusic/supersonic](https://github.com/tencentmusic/supersonic) | `2 merged` | Exact integer sorting after JSON deserialization and dictionary backup paths |
 | 🎓 **Interactive learning tooling** | [grafana/grafana-pathfinder-app](https://github.com/grafana/grafana-pathfinder-app) | `31 PRs · 31 merged` | Block editor bulk actions, coda VM lifecycle, docs retrieval, Windows check-runner fixes, linting and end-to-end tests |
 | 🏙️ **Civic data delivery** | [open-city-ai/haidian](https://github.com/open-city-ai/haidian) | `28 PRs · 27 merged` | Structured submissions, geometry sources, deterministic artifacts, review semantics, and a CJK font screenshot regression |
 | 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 1 open` | Merged fixes cover Windows compatibility, streamed tool results, rollback and MCP discovery. The open proposal explains why a saved model is unavailable |
