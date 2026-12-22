@@ -24,7 +24,7 @@
 
 I developed a lightweight model that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built desktop tools to capture frames, plot a pixel’s spectrum and save the results.
 
-[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Tests](#selected-engineering-work) · [Stack](#tech-stack) · [Contact](#contact)
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Tests](#user-content-selected-engineering-work) · [Stack](#user-content-tech-stack) · [Contact](#user-content-contact)
 
 <details>
 <summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
@@ -86,7 +86,7 @@ The outline marks the peak band in each pair of reconstructions. Select an image
 - **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could hide the loading indicator too soon. I checked the request signal so a late `success: false` response cannot clear a newer request’s loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
 - **[ByteDance FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** could turn an edge into a loop when two pasted nodes got the same ID. I reserved IDs for the whole batch in both editor demos. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
 
-[Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
+[Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
 
 ## Tech stack
 
