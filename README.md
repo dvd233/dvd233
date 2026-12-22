@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  I build AI workflow editors, Java services and software for hyperspectral cameras.
+  I build Java services, AI workflow editors in React and software for hyperspectral cameras.
 </p>
 
 <p align="center">
@@ -90,9 +90,9 @@ The outline marks the peak band in each pair of reconstructions. Select an image
 
 ## Tech stack
 
-I built a **workflow editor** with React Flow. It checks connections between nodes before a run. A NestJS service executes the graph and streams each step’s progress back to the editor over SSE.
-
 For **Java services**, I grouped related writes in MySQL transactions and used Redis to reserve stock. I made a RocketMQ consumer idempotent so a redelivered message wouldn’t issue the same reward twice.
+
+I built a **workflow editor** with React Flow. It checks connections between nodes before a run. A NestJS service executes the graph and streams each step’s progress back to the editor over SSE.
 
 <p align="center">
   <picture>
@@ -103,7 +103,7 @@ For **Java services**, I grouped related writes in MySQL transactions and used R
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack.svg">
     <source media="(max-width: 532px), (min-width: 768px) and (max-width: 820px)" srcset="assets/tech-stack-compact.svg#motion">
     <source media="(min-width: 533px) and (max-width: 752px), (min-width: 821px) and (max-width: 1104px)" srcset="assets/tech-stack-medium.svg#motion">
-    <img src="assets/tech-stack.svg#motion" width="100%" alt="Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.">
+    <img src="assets/tech-stack.svg#motion" width="100%" alt="Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.">
   </picture>
 </p>
 

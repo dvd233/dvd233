@@ -1,11 +1,11 @@
 <svg id="motion" xmlns="http://www.w3.org/2000/svg" width="480" height="614" viewBox="0 0 480 614" role="img" aria-labelledby="title desc">
 <title id="title">Tech stack</title>
-<desc id="desc">Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.</desc>
+<desc id="desc">Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.</desc>
 <defs>
  <linearGradient id="base" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#111c2d"/><stop offset="1" stop-color="#0b1725"/></linearGradient>
- <radialGradient id="g0"><stop stop-color="#b8aeff" stop-opacity=".13"/><stop offset="1" stop-color="#b8aeff" stop-opacity="0"/></radialGradient>
- <radialGradient id="g1"><stop stop-color="#79d7ff" stop-opacity=".13"/><stop offset="1" stop-color="#79d7ff" stop-opacity="0"/></radialGradient>
- <radialGradient id="g2"><stop stop-color="#77e6c4" stop-opacity=".13"/><stop offset="1" stop-color="#77e6c4" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g0"><stop stop-color="#77e6c4" stop-opacity=".13"/><stop offset="1" stop-color="#77e6c4" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g1"><stop stop-color="#b8aeff" stop-opacity=".13"/><stop offset="1" stop-color="#b8aeff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g2"><stop stop-color="#79d7ff" stop-opacity=".13"/><stop offset="1" stop-color="#79d7ff" stop-opacity="0"/></radialGradient>
  <radialGradient id="g3"><stop stop-color="#ffc58f" stop-opacity=".13"/><stop offset="1" stop-color="#ffc58f" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
@@ -19,49 +19,8 @@
 <rect x="1" y="1" width="478" height="612" rx="17" stroke="#34485e" stroke-width="1.5" fill="url(#base)"/>
 <g transform="translate(0 11)">
 
- <g transform="translate(14 8) scale(.89)" color="#b8aeff" style="--phase:-7s">
+ <g transform="translate(14 8) scale(.89)" color="#77e6c4" style="--phase:-7s">
   <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g0)"/>
-  <rect x="10" y="6" width="65" height="44" rx="6" stroke="currentColor" stroke-opacity=".86" fill="#181d36" stroke-width="1.7"/>
-  <path d="M10 17H75M26 17V50" stroke="currentColor" opacity=".58"/>
-  <path d="M16 12H18M22 12H24M28 12H30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-  <rect x="12" y="20" width="11" height="24" rx="3" fill="currentColor" opacity=".13"/>
-  <path d="M34 36H43C53 36 45 26 57 26H66 M43 36C53 36 45 44 57 44H66" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
-<path class="travel" d="M34 36H43C53 36 45 26 57 26H66 M43 36C53 36 45 44 57 44H66" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="35" cy="36" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="35" cy="36" r="2.7199999999999998" fill="currentColor" style="animation-delay:-7s"/><circle cx="65" cy="26" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="65" cy="26" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.54s"/><circle cx="65" cy="44" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="65" cy="44" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.08s"/>
- </g>
- <text x="100" y="43" font-size="27" font-weight="630" fill="#b8aeff">Workflow editors</text>
- <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">React · TypeScript · React Flow</text>
- <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">Zustand · SSE · Virtualized lists</text>
-</g>
-<g transform="translate(0 159)">
- <path d="M22 0H458" stroke="#2c3d50"/>
- <g transform="translate(14 8) scale(.89)" color="#79d7ff" style="--phase:-5.58s">
-  <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g1)"/>
-  <g fill="none" stroke="currentColor" stroke-opacity=".44">
-  <path d="M12 19L41 9L72 19"/><path d="M12 19L41 28L72 19"/><path d="M12 19L41 47L72 19"/><path d="M12 37L41 9L72 37"/><path d="M12 37L41 28L72 37"/><path d="M12 37L41 47L72 37"/></g>
-  <path d="M12 37L41 9 72 19 M12 19L41 47 72 37" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
-<path class="travel" d="M12 37L41 9 72 19 M12 19L41 47 72 37" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="12" cy="19" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="12" cy="19" r="3.7199999999999998" fill="currentColor" style="animation-delay:-6.08s"/><circle cx="72" cy="19" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="72" cy="19" r="3.7199999999999998" fill="currentColor" style="animation-delay:-4.24s"/><circle cx="12" cy="37" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="12" cy="37" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.62s"/><circle cx="72" cy="37" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="72" cy="37" r="3.7199999999999998" fill="currentColor" style="animation-delay:-3.78s"/>
-  <circle cx="41" cy="9" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="41" cy="9" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.62s"/><circle cx="41" cy="28" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="41" cy="28" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.16s"/><circle cx="41" cy="47" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="41" cy="47" r="3.7199999999999998" fill="currentColor" style="animation-delay:-4.7s"/>
- </g>
- <text x="100" y="43" font-size="27" font-weight="630" fill="#79d7ff">Agent runtime</text>
- <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">Node.js · NestJS · MCP</text>
- <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">PostgreSQL · pgvector · Hybrid RAG</text>
-</g>
-<g transform="translate(0 307)">
- <path d="M22 0H458" stroke="#2c3d50"/>
- <g transform="translate(14 8) scale(.89)" color="#77e6c4" style="--phase:-4.16s">
-  <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g2)"/>
   <g stroke="currentColor" stroke-width="1.6" fill="#0f2a2c">
  <path d="M23 34v10a19 6 0 0 0 38 0v-10" stroke-opacity="0.64"/>
   <ellipse cx="42" cy="34" rx="19" ry="6"/><circle fill="currentColor" stroke="none" cx="33" cy="43" r="1.35" opacity=".4"/>
@@ -79,6 +38,47 @@
  <text x="100" y="43" font-size="27" font-weight="630" fill="#77e6c4">Java services</text>
  <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">Java · MySQL · Redis · RocketMQ</text>
  <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">Caffeine · Prometheus · Grafana</text>
+</g>
+<g transform="translate(0 159)">
+ <path d="M22 0H458" stroke="#2c3d50"/>
+ <g transform="translate(14 8) scale(.89)" color="#b8aeff" style="--phase:-5.58s">
+  <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g1)"/>
+  <rect x="10" y="6" width="65" height="44" rx="6" stroke="currentColor" stroke-opacity=".86" fill="#181d36" stroke-width="1.7"/>
+  <path d="M10 17H75M26 17V50" stroke="currentColor" opacity=".58"/>
+  <path d="M16 12H18M22 12H24M28 12H30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="12" y="20" width="11" height="24" rx="3" fill="currentColor" opacity=".13"/>
+  <path d="M34 36H43C53 36 45 26 57 26H66 M43 36C53 36 45 44 57 44H66" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
+<path class="travel" d="M34 36H43C53 36 45 26 57 26H66 M43 36C53 36 45 44 57 44H66" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="35" cy="36" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="35" cy="36" r="2.7199999999999998" fill="currentColor" style="animation-delay:-7s"/><circle cx="65" cy="26" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="65" cy="26" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.54s"/><circle cx="65" cy="44" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="65" cy="44" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.08s"/>
+ </g>
+ <text x="100" y="43" font-size="27" font-weight="630" fill="#b8aeff">Workflow editors</text>
+ <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">React · TypeScript · React Flow</text>
+ <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">Zustand · SSE · Virtualized lists</text>
+</g>
+<g transform="translate(0 307)">
+ <path d="M22 0H458" stroke="#2c3d50"/>
+ <g transform="translate(14 8) scale(.89)" color="#79d7ff" style="--phase:-4.16s">
+  <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g2)"/>
+  <g fill="none" stroke="currentColor" stroke-opacity=".44">
+  <path d="M12 19L41 9L72 19"/><path d="M12 19L41 28L72 19"/><path d="M12 19L41 47L72 19"/><path d="M12 37L41 9L72 37"/><path d="M12 37L41 28L72 37"/><path d="M12 37L41 47L72 37"/></g>
+  <path d="M12 37L41 9 72 19 M12 19L41 47 72 37" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
+<path class="travel" d="M12 37L41 9 72 19 M12 19L41 47 72 37" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="12" cy="19" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="12" cy="19" r="3.7199999999999998" fill="currentColor" style="animation-delay:-6.08s"/><circle cx="72" cy="19" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="72" cy="19" r="3.7199999999999998" fill="currentColor" style="animation-delay:-4.24s"/><circle cx="12" cy="37" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="12" cy="37" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.62s"/><circle cx="72" cy="37" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="72" cy="37" r="3.7199999999999998" fill="currentColor" style="animation-delay:-3.78s"/>
+  <circle cx="41" cy="9" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="41" cy="9" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.62s"/><circle cx="41" cy="28" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="41" cy="28" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.16s"/><circle cx="41" cy="47" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="41" cy="47" r="3.7199999999999998" fill="currentColor" style="animation-delay:-4.7s"/>
+ </g>
+ <text x="100" y="43" font-size="27" font-weight="630" fill="#79d7ff">Agent runtime</text>
+ <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">Node.js · NestJS · MCP</text>
+ <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">PostgreSQL · pgvector · Hybrid RAG</text>
 </g>
 <g transform="translate(0 455)">
  <path d="M22 0H458" stroke="#2c3d50"/>
