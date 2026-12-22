@@ -6,7 +6,15 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-intro.svg">
     <source media="(max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-intro-compact.svg#motion">
     <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer">
-  </picture><a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
+  </picture>
+</p>
+
+<p align="center">
+  I build AI workflow editors, Java services and software for hyperspectral cameras.
+</p>
+
+<p align="center">
+  <a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
     <source media="(min-width: 1280px)" srcset="assets/spectral-film.webp" width="828" height="328">
     <source media="(min-width: 480px) and (max-width: 640px), (min-width: 768px) and (max-width: 934px)" srcset="assets/spectral-film-medium.webp">
     <source media="(max-width: 640px)" srcset="assets/spectral-film-mobile.webp">
@@ -14,14 +22,14 @@
   </picture></a>
 </p>
 
-I developed a **lightweight deep learning model** that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built desktop tools to capture frames, plot a selected pixel’s spectrum and save the results.
+I developed a lightweight model that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built desktop tools to capture frames, plot a pixel’s spectrum and save the results.
 
-[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Code&nbsp;&amp;&nbsp;tests](#selected-engineering-work) · [Contact](#contact)
+[**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [Tests](#selected-engineering-work) · [Stack](#tech-stack) · [Contact](#contact)
 
 <details>
 <summary><strong>Same pixel</strong> · 650&nbsp;nm vs. 540&nbsp;nm</summary>
 
-At 1.46 s, pixel `(301, 324)` falls on the red figure and its spectrum peaks at **650&nbsp;nm**. At 4.13 s, a green tile covers the same pixel and the peak shifts to **540&nbsp;nm**.
+At 1.46 s, the red figure covers pixel `(301, 324)` and the spectrum peaks at **650&nbsp;nm**. At 4.13 s, the green tile covers that pixel and the peak shifts to **540&nbsp;nm**.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
@@ -32,13 +40,13 @@ At 1.46 s, pixel `(301, 324)` falls on the red figure and its spectrum peaks at 
     <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, compare the camera frame and pixel spectrum with the 540 and 650 nm reconstructions below. The peak is at 540 nm. Play from this point."></picture></a>
 </p>
 
-The bottom row of each image shows two of the 30 reconstructed bands. The outline marks the peak band. Select either image to play the video from that moment.
+The outline marks the peak band in each pair of reconstructions. Select an image to play the video from that frame.
 
 [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
 </details>
 
-<sub>Earlier private prototype · public demo. Code&nbsp;and&nbsp;data&nbsp;remain&nbsp;private.</sub>
+<sub>Earlier private prototype · public demo. The code and data remain private.</sub>
 
 ## Selected engineering work
 
@@ -73,14 +81,18 @@ The bottom row of each image shows two of the 30 reconstructed bands. The outlin
     <img src="assets/case-flowgram.svg#motion" width="49%" alt="ByteDance FlowGram, merged PR #1223. Reserving IDs during paste keeps two nodes distinct, so their edge no longer loops back to the same node."></picture></a>
 </p>
 
-- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** — I added a branch tip check so rollback keeps commits from a failing `post-checkout` hook. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** — With AI assistance, I used page layout to filter out page numbers and chart labels while keeping all four `Quantity` rows in the test PDF. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
-- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** — I used request signals to stop a late `success: false` response from clearing a newer request’s loading state. I added five regression tests. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
-- **[ByteDance FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** — I reserved node IDs across each paste batch in two workflow editor demos. Eight of 12 tests failed with the old allocator. All 12 passed with the fix. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
+- **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** now keeps a new branch if a `post-checkout` hook commits before it fails. I added a check for changes to the branch tip. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped numbers from a PDF table. With AI assistance, I changed the layout checks to keep all four `Quantity` rows while filtering out page numbers. [PDF&nbsp;tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could hide the loading indicator too soon. I checked the request signal so a late `success: false` response cannot clear a newer request’s loading state. [Overlap&nbsp;test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151)
+- **[ByteDance FlowGram](https://github.com/bytedance/flowgram.ai/pull/1223)** could turn an edge into a loop when two pasted nodes got the same ID. I reserved IDs for the whole batch in both editor demos. [Paste&nbsp;test](https://github.com/bytedance/flowgram.ai/blob/2ee4a9d2aaf11850276b7d72eeb0ad5bed0e2948/apps/demo-free-layout/src/shortcuts/paste/unique-workflow.test.ts#L30-L46)
 
 [Merged PRs in 27 projects](#user-content-selected-projects) · [Open proposals](#open-pull-requests)
 
 ## Tech stack
+
+I built a **workflow editor** with React Flow. It checks connections between nodes before a run. A NestJS service executes the graph and streams each step’s progress back to the editor over SSE.
+
+For **Java services**, I grouped related writes in MySQL transactions and used Redis to reserve stock. I made a RocketMQ consumer idempotent so a redelivered message wouldn’t issue the same reward twice.
 
 <p align="center">
   <picture>
@@ -91,12 +103,12 @@ The bottom row of each image shows two of the 30 reconstructed bands. The outlin
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-stack.svg">
     <source media="(max-width: 532px), (min-width: 768px) and (max-width: 820px)" srcset="assets/tech-stack-compact.svg#motion">
     <source media="(min-width: 533px) and (max-width: 752px), (min-width: 821px) and (max-width: 1104px)" srcset="assets/tech-stack-medium.svg#motion">
-    <img src="assets/tech-stack.svg#motion" width="100%" alt="Interfaces with React, TypeScript, React Flow, Vite, Zustand, JavaScript, HTML, CSS, Webpack and Rspack. AI and computational imaging with Python, PyTorch, LangGraph, MCP and LangChain. APIs and data with Node.js, NestJS, PostgreSQL, Redis, pgvector and role-based access control. SSE, WebSocket, Git, diffs and rollback. Exploring Rust and Tauri for desktop apps.">
+    <img src="assets/tech-stack.svg#motion" width="100%" alt="Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.">
   </picture>
 </p>
 
 <details>
-<summary>AI development tools and integrations</summary>
+<summary>Coding agents and integrations</summary>
 
 <p align="center">
   <a href="https://github.com/MoonshotAI/kimi-cli" title="Kimi Code"><picture><source media="(max-width: 388px)" srcset="assets/tool-kimi.svg" width="114" height="42"><img src="assets/tool-kimi.svg" alt="Kimi Code"></picture></a>
@@ -109,7 +121,7 @@ The bottom row of each image shows two of the 30 reconstructed bands. The outlin
   <a href="https://github.com/deepseek-ai/deepseek-harness" title="DeepSeek Harness"><picture><source media="(max-width: 388px)" srcset="assets/tool-deepseek-harness.svg" width="114" height="42"><img src="assets/tool-deepseek-harness.svg" alt="DeepSeek Harness"></picture></a>
 </p>
 
-<a id="drop-the-act"></a>[Drop the Act](https://github.com/dvd233/drop-the-act) (in progress) explores how Codex responds to user corrections.
+<a id="drop-the-act"></a>I'm testing how Codex responds to corrections in [Drop the Act](https://github.com/dvd233/drop-the-act), a work in progress.
 
 </details>
 
@@ -117,7 +129,11 @@ The bottom row of each image shows two of the 30 reconstructed bands. The outlin
 
 ### <a id="selected-projects"></a>Merged contributions
 
-Expand a topic for PRs, tests and notes on AI assistance. Stars belong to the upstream projects.
+- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) keeps a working MCP connection when the server lacks an optional method. A transport failure still disconnects it.
+- [TeamAI CLI](https://github.com/Tencent/teamai-cli/pull/689) lets users opt in to DeepSeek Harness hooks and removes generated settings on uninstall.
+- [Taro](https://github.com/NervJS/taro/pull/19492) writes a stylesheet for each mini-program page even when Vite combines identical CSS.
+
+Expand a topic for the patches and notes on AI assistance. Stars belong to the upstream projects.
 
 <details>
 <summary><strong>Agent tools</strong> · Qwen Code, WeKnora, OpenViking, open-code-review, TeamAI CLI, AgentScope</summary>
@@ -156,7 +172,7 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 </details>
 
 <p><a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->43.9k<!--/stars--></kbd></a><br>
-An AI-generated fix restored memory injection into DeepSeek Harness and kept older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
+AI agents generated the entire patch I submitted. It restored memory injection in DeepSeek Harness and kept older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
 
 <details>
 <summary>Memory replay diagram and two more AI-generated PRs</summary>
@@ -290,7 +306,7 @@ Reset <code>loadingMore</code> on cancellation so infinite scrolling could resum
 <summary>2 more PRs · types and storage</summary>
 
 <ul>
-  <li>Preserved non-nullable ref return types and covered them with declaration-emission regression tests <a href="https://github.com/alibaba/hooks/pull/2956" title="alibaba/hooks#2956"><kbd>#2956</kbd></a>.</li>
+  <li>Kept <code>useLatest</code> and <code>useUnmountedRef</code> mutable and non-nullable after the React 19 type upgrade. Added a test for the generated declarations <a href="https://github.com/alibaba/hooks/pull/2956" title="alibaba/hooks#2956"><kbd>#2956</kbd></a>.</li>
   <li>Clarified the synchronization scope of session storage <a href="https://github.com/alibaba/hooks/pull/2972" title="alibaba/hooks#2972"><kbd>#2972</kbd></a>.</li>
 </ul>
 
@@ -376,8 +392,8 @@ Submitted a 41-file bilingual civic data package with source records and reprodu
 
 The repository accepted the package for intake. It contains offline HTML and PDF, GeoJSON, source records and checks. The geometry was provisional. Gallery publication and government endorsement require separate decisions.
 
-- **Windows file locks** <a href="https://github.com/open-city-ai/haidian/pull/3859" title="open-city-ai/haidian#3859"><kbd>open-city-ai/haidian#3859</kbd></a> — An unconditional `fcntl` import blocked test collection on Windows. I added platform-specific locking and the first regression test. A maintainer corrected the production file-open path and strengthened the test. All 21 targeted tests then passed.
-- **Review follow-ups** <a href="https://github.com/open-city-ai/haidian/pull/3982" title="open-city-ai/haidian#3982"><kbd>open-city-ai/haidian#3982</kbd></a> — I separated future follow-ups from immediate blockers by recording a trigger and owner. The reviewer still blocks on missing or malformed repairs.
+- **Windows file locks** <a href="https://github.com/open-city-ai/haidian/pull/3859" title="open-city-ai/haidian#3859"><kbd>open-city-ai/haidian#3859</kbd></a> · An unconditional `fcntl` import blocked test collection on Windows. I added platform-specific locking and the first regression test. A maintainer corrected the production file-open path and strengthened the test. All 21 targeted tests then passed.
+- **Review follow-ups** <a href="https://github.com/open-city-ai/haidian/pull/3982" title="open-city-ai/haidian#3982"><kbd>open-city-ai/haidian#3982</kbd></a> · I separated future follow-ups from immediate blockers by recording a trigger and owner. The reviewer still blocks on missing or malformed repairs.
 
 </details>
 
@@ -390,13 +406,13 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 |---|---|---|---|
 | 🎓 **Interactive learning tooling** | [grafana/grafana-pathfinder-app](https://github.com/grafana/grafana-pathfinder-app) | `31 PRs · 31 merged` | Block editor bulk actions, coda VM lifecycle, docs retrieval, Windows check-runner fixes, linting and end-to-end tests |
 | 🏙️ **Civic data delivery** | [open-city-ai/haidian](https://github.com/open-city-ai/haidian) | `28 PRs · 27 merged` | Structured submissions, geometry sources, deterministic artifacts, review semantics, and a CJK font screenshot regression |
-| 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 2 open` | Merged fixes cover Windows compatibility, streamed tool results, rollback and MCP discovery. Open proposals cover model selection and session titles |
-| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `16 merged · 6 open` | AI request loading state, i18n guide links, modal stacking, ref types, infinite-scroll cancellation, storage documentation, input and selection behavior, toolbar alignment, and upload triggers |
+| 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 1 open` | Merged fixes cover Windows compatibility, streamed tool results, rollback and MCP discovery. The open proposal explains why a saved model is unavailable |
+| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `16 merged · 6 open` | Request state, stacked modals, [React ref types](https://github.com/alibaba/hooks/pull/2956), infinite scrolling and [Nuxt UI examples for coding agents](https://github.com/nuxt/ui/pull/6937) |
 | 🔍 **Code review tooling** | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | `6 PRs · 5 merged` | Pug and Jinja support, atomic report writes, unknown config-field preservation, and mobile viewer wrapping merged |
 | 🔐 **AI safety & evaluation** | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) · [wandb/rai-toolkit](https://github.com/wandb/rai-toolkit) | `2 merged` | Restoring the feedback dialog after confirmation and passing explicit options to adapters |
 | 🛠️ **Web & build tooling** | [pnpm/pnpm](https://github.com/pnpm/pnpm) · [crxjs/chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) · [storybookjs/storybook](https://github.com/storybookjs/storybook) · [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) · [web-infra-dev/rsdoctor](https://github.com/web-infra-dev/rsdoctor) · [ant-design/ant-design-cli](https://github.com/ant-design/ant-design-cli) | `7 merged · 1 open` | Merged fixes cover JSX, software bills of materials, source maps, bundle sizes and module resolution. A byte order mark parsing fix remains open |
 | 💻 **Desktop UX** | [desktop/desktop](https://github.com/desktop/desktop) · [kando-menu/kando](https://github.com/kando-menu/kando) | `1 merged · 1 open` | The WebSocket message action merged. The pull request suggestion fix remains open |
-| 🧠 **Agent memory & Node.js** | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `2 merged · 4 open` | Auto-Sync documentation and [local timestamps in Knowledge logs](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1272) merged. Open PRs cover Gateway lifecycle, proxy preservation, SQLite filtering, and store initialization |
+| 🧠 **Agent memory & Node.js** | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `2 merged · 3 open` | Auto-Sync documentation and [local timestamps in Knowledge logs](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1272) merged. Open PRs cover proxy settings, SQLite filtering and store initialization |
 | 📱 **Cross-end frontend** | [NervJS/taro](https://github.com/NervJS/taro) · [NervJS/taro-docs](https://github.com/NervJS/taro-docs) | `8 merged · 1 open` | Merged fixes cover shared CSS, images, types, Swan input, React Native uploads and Babel. A documentation change remains open |
 | 🖥️ **Agent desktop UI** | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | `8 open` | Agent server streaming, MCP initialization, device actions, and workspace search ordering |
 | 📖 **Knowledge & RAG** | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | `6 merged · 2 open` | Merged fixes cover MCP results, lookup errors, pagination, caret position and PDF extraction. Open proposals cover spreadsheet previews and SQL uploads |
@@ -406,59 +422,59 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 
 ### Open pull requests
 
+Selected proposals, last checked on 22 December 2026. [See all open upstream PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Advd233+is%3Apublic+-user%3Advd233&type=pullrequests)
+
 <details>
   <summary><strong>Kimi Agent SDK, DeepSeek Recipe and GLM-OCR · 3 open PRs</strong></summary>
 
-- **Kimi Agent SDK** — Reject pending Node.js requests when the CLI exits before replying, even on exit code <code>0</code>. [MoonshotAI/kimi-agent-sdk#227](https://github.com/MoonshotAI/kimi-agent-sdk/pull/227)
-- **DeepSeek Recipe** — Preserve custom tool names so the Responses demo can distinguish custom tools from function calls. [deepseek-ai/deepseek-recipe#22](https://github.com/deepseek-ai/deepseek-recipe/pull/22)
-- **GLM-OCR** — Report OCR failures without overwriting existing files, while accepting valid empty results. [zai-org/GLM-OCR#248](https://github.com/zai-org/GLM-OCR/pull/248)
+- [Kimi Agent SDK #227](https://github.com/MoonshotAI/kimi-agent-sdk/pull/227) · Reject pending Node.js requests when the CLI exits before replying, even on exit code <code>0</code>.
+- [DeepSeek Recipe #22](https://github.com/deepseek-ai/deepseek-recipe/pull/22) · Preserve custom tool names so the Responses demo can distinguish custom tools from function calls.
+- [GLM-OCR #248](https://github.com/zai-org/GLM-OCR/pull/248) · Report OCR failures without overwriting existing files, while accepting valid empty results.
 
 </details>
 
 <details>
-  <summary><strong>AI agents and retrieval · 16 open PRs</strong></summary>
+  <summary><strong>AI agents and retrieval · 14 open PRs</strong></summary>
 
-  - [TencentCloud/TencentDB-Agent-Memory#1383](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1383) — Terminate the Gateway process tree on Windows.
-  - [TencentCloud/TencentDB-Agent-Memory#1173](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1173) — Honor <code>recordIds</code> filtering in the SQLite L1 query path.
-  - [TencentCloud/TencentDB-Agent-Memory#1172](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1172) — Allow a fresh initialization after a failed attempt or a store closure.
-  - [TencentCloud/TencentDB-Agent-Memory#1171](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1171) — Keep Node's global proxy dispatcher intact while loading <code>undici@8</code>.
-  - [bytedance/UI-TARS-desktop#1982](https://github.com/bytedance/UI-TARS-desktop/pull/1982) — Reject existing move destinations in the MCP filesystem server.
-  - [bytedance/UI-TARS-desktop#1981](https://github.com/bytedance/UI-TARS-desktop/pull/1981) — Allow recursive directory creation in the MCP filesystem server.
-  - [bytedance/UI-TARS-desktop#1979](https://github.com/bytedance/UI-TARS-desktop/pull/1979) — Preserve literal edit replacement text in the MCP filesystem server.
-  - [bytedance/UI-TARS-desktop#1961](https://github.com/bytedance/UI-TARS-desktop/pull/1961) — Prioritize source workspace results in the contextual selector.
-  - [bytedance/UI-TARS-desktop#1960](https://github.com/bytedance/UI-TARS-desktop/pull/1960) — Surface MCP agent initialization failures.
-  - [bytedance/UI-TARS-desktop#1959](https://github.com/bytedance/UI-TARS-desktop/pull/1959) — Add default search exclusions to the MCP filesystem server.
-  - [bytedance/UI-TARS-desktop#1958](https://github.com/bytedance/UI-TARS-desktop/pull/1958) — Await asynchronous ADB device actions.
-  - [bytedance/UI-TARS-desktop#1957](https://github.com/bytedance/UI-TARS-desktop/pull/1957) — Free the agent server’s stream slot if startup fails.
-  - [QwenLM/qwen-code#12484](https://github.com/QwenLM/qwen-code/pull/12484) — Explain why a saved `qwen-oauth` model is no longer available.
-  - [QwenLM/qwen-code#10580](https://github.com/QwenLM/qwen-code/pull/10580) — Localize untitled session search in the VS Code integration.
-  - [Tencent/WeKnora#3592](https://github.com/Tencent/WeKnora/pull/3592) — Prevent large spreadsheet preview crashes.
-  - [Tencent/WeKnora#3499](https://github.com/Tencent/WeKnora/pull/3499) — Accept SQL uploads and route them through MarkItDown.
+  - [TencentCloud/TencentDB-Agent-Memory#1173](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1173) · Honor <code>recordIds</code> filtering in the SQLite L1 query path.
+  - [TencentCloud/TencentDB-Agent-Memory#1172](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1172) · Allow a fresh initialization after a failed attempt or a store closure.
+  - [TencentCloud/TencentDB-Agent-Memory#1171](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1171) · Keep Node's global proxy dispatcher intact while loading <code>undici@8</code>.
+  - [bytedance/UI-TARS-desktop#1982](https://github.com/bytedance/UI-TARS-desktop/pull/1982) · Reject existing move destinations in the MCP filesystem server.
+  - [bytedance/UI-TARS-desktop#1981](https://github.com/bytedance/UI-TARS-desktop/pull/1981) · Allow recursive directory creation in the MCP filesystem server.
+  - [bytedance/UI-TARS-desktop#1979](https://github.com/bytedance/UI-TARS-desktop/pull/1979) · Preserve literal edit replacement text in the MCP filesystem server.
+  - [bytedance/UI-TARS-desktop#1961](https://github.com/bytedance/UI-TARS-desktop/pull/1961) · Prioritize source workspace results in the contextual selector.
+  - [bytedance/UI-TARS-desktop#1960](https://github.com/bytedance/UI-TARS-desktop/pull/1960) · Surface MCP agent initialization failures.
+  - [bytedance/UI-TARS-desktop#1959](https://github.com/bytedance/UI-TARS-desktop/pull/1959) · Add default search exclusions to the MCP filesystem server.
+  - [bytedance/UI-TARS-desktop#1958](https://github.com/bytedance/UI-TARS-desktop/pull/1958) · Await asynchronous ADB device actions.
+  - [bytedance/UI-TARS-desktop#1957](https://github.com/bytedance/UI-TARS-desktop/pull/1957) · Free the agent server’s stream slot if startup fails.
+  - [QwenLM/qwen-code#12484](https://github.com/QwenLM/qwen-code/pull/12484) · Explain why a saved `qwen-oauth` model is no longer available.
+  - [Tencent/WeKnora#3592](https://github.com/Tencent/WeKnora/pull/3592) · Prevent large spreadsheet preview crashes.
+  - [Tencent/WeKnora#3499](https://github.com/Tencent/WeKnora/pull/3499) · Accept SQL uploads and route them through MarkItDown.
 </details>
 
 <details>
   <summary><strong>Mobile and web interfaces · 4 open PRs</strong></summary>
 
-  - [Tencent/vConsole#739](https://github.com/Tencent/vConsole/pull/739) — Guard reserved request IDs against prototype pollution in the Network panel.
-  - [Tencent/vConsole#737](https://github.com/Tencent/vConsole/pull/737) — Restore inherited event properties in log output.
-  - [baidu/amis#21525](https://github.com/baidu/amis/pull/21525) — Allow spaces in table quick-edit inputs.
-  - [baidu/amis#21517](https://github.com/baidu/amis/pull/21517) — Restore list order on drag reset.
+  - [Tencent/vConsole#739](https://github.com/Tencent/vConsole/pull/739) · Guard reserved request IDs against prototype pollution in the Network panel.
+  - [Tencent/vConsole#737](https://github.com/Tencent/vConsole/pull/737) · Restore inherited event properties in log output.
+  - [baidu/amis#21525](https://github.com/baidu/amis/pull/21525) · Allow spaces in table quick-edit inputs.
+  - [baidu/amis#21517](https://github.com/baidu/amis/pull/21517) · Restore list order on drag reset.
 </details>
 
 <details>
-  <summary><strong>Frontend platforms and tooling · 8 open PRs</strong></summary>
+  <summary><strong>Frontend platforms and tooling · 6 open PRs</strong></summary>
 
-  - [TanStack/router#8438](https://github.com/TanStack/router/pull/8438) — Hydrate route error components consistently in the Solid router.
-  - [TanStack/router#8283](https://github.com/TanStack/router/pull/8283) — Reject unsuccessful JSON responses from server functions.
-  - [radix-ui/primitives#4145](https://github.com/radix-ui/primitives/pull/4145) — Prevent Escape from dismissing the underlying layer.
-  - [radix-ui/primitives#4142](https://github.com/radix-ui/primitives/pull/4142) — Finish toast swipes when pointer capture is lost.
-  - [adobe/react-spectrum#10629](https://github.com/adobe/react-spectrum/pull/10629) — Use the document viewport for page-scrolling LoadMoreItems.
-  - [adobe/react-spectrum#10619](https://github.com/adobe/react-spectrum/pull/10619) — Support disabling entire listboxes.
-  - [adobe/react-spectrum#10596](https://github.com/adobe/react-spectrum/pull/10596) — Preserve the active FocusScope when a sibling unmounts.
-  - [adobe/react-spectrum#10595](https://github.com/adobe/react-spectrum/pull/10595) — Limit `ariaHideOutside` to the target document.
+  - [TanStack/router#8283](https://github.com/TanStack/router/pull/8283) · Reject unsuccessful JSON responses from server functions.
+  - [radix-ui/primitives#4142](https://github.com/radix-ui/primitives/pull/4142) · Finish toast swipes when pointer capture is lost.
+  - [adobe/react-spectrum#10629](https://github.com/adobe/react-spectrum/pull/10629) · Use the document viewport for page-scrolling LoadMoreItems.
+  - [adobe/react-spectrum#10619](https://github.com/adobe/react-spectrum/pull/10619) · Support disabling entire listboxes.
+  - [adobe/react-spectrum#10596](https://github.com/adobe/react-spectrum/pull/10596) · Preserve the active FocusScope when a sibling unmounts.
+  - [adobe/react-spectrum#10595](https://github.com/adobe/react-spectrum/pull/10595) · Limit `ariaHideOutside` to the target document.
 </details>
 
 ### Full footprint
+
+The total includes PRs closed without a merge.
 
 <!--START_SECTION:oss-footprint-->
 | Project | ⭐ | PRs | ✅ Merged | 🚀 Open |
@@ -651,7 +667,7 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 ## GitHub activity
 
 <details>
-<summary>Contribution calendars, streak and achievements</summary>
+<summary>Contribution calendars, streak and trophies</summary>
 
 <p align="center">
   <picture class="trophy-card">

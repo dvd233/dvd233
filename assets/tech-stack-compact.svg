@@ -1,6 +1,6 @@
-<svg id="motion" xmlns="http://www.w3.org/2000/svg" width="480" height="642" viewBox="0 0 480 642" role="img" aria-labelledby="title desc">
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" width="480" height="614" viewBox="0 0 480 614" role="img" aria-labelledby="title desc">
 <title id="title">Tech stack</title>
-<desc id="desc">Interfaces. React · TypeScript · React Flow · Vite. Zustand · JavaScript · HTML · CSS · Webpack · Rspack. Models and agents. Python · PyTorch · LangGraph · MCP. LangChain · Computational imaging. APIs and data. Node.js · NestJS · PostgreSQL · Redis. pgvector · Role-based access control. Clients and tools. SSE · WebSocket · Git · Diff and rollback. Exploring Rust and Tauri for desktop apps.</desc>
+<desc id="desc">Workflow editors. React · TypeScript · React Flow. Zustand · SSE · Virtualized lists. Agent runtime. Node.js · NestJS · MCP. PostgreSQL · pgvector · Hybrid RAG. Java services. Java · MySQL · Redis · RocketMQ. Caffeine · Prometheus · Grafana. Imaging. Python · PyTorch. Camera capture · Spectral reconstruction.</desc>
 <defs>
  <linearGradient id="base" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#111c2d"/><stop offset="1" stop-color="#0b1725"/></linearGradient>
  <radialGradient id="g0"><stop stop-color="#b8aeff" stop-opacity=".13"/><stop offset="1" stop-color="#b8aeff" stop-opacity="0"/></radialGradient>
@@ -16,7 +16,7 @@
  @keyframes glint{0%,40%,100%{opacity:0}17%{opacity:1}}
  @keyframes pass{0%,60%,100%{opacity:0;stroke-dashoffset:15}10%{opacity:1}41%,57%{opacity:0;stroke-dashoffset:-100}}
 </style>
-<rect x="1" y="1" width="478" height="640" rx="17" stroke="#34485e" stroke-width="1.5" fill="url(#base)"/>
+<rect x="1" y="1" width="478" height="612" rx="17" stroke="#34485e" stroke-width="1.5" fill="url(#base)"/>
 <g transform="translate(0 11)">
 
  <g transform="translate(14 8) scale(.89)" color="#b8aeff" style="--phase:-7s">
@@ -32,12 +32,11 @@
 <circle class="spark" cx="65" cy="26" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.54s"/><circle cx="65" cy="44" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
 <circle class="spark" cx="65" cy="44" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.08s"/>
  </g>
- <text x="100" y="43" font-size="27" font-weight="630" fill="#b8aeff">Interfaces</text>
- <text x="24" y="84" font-size="23" font-weight="500" fill="#e7effa">React · TypeScript · React Flow · Vite</text>
- <text x="24" y="119" font-size="20.5" font-weight="400" fill="#b9cbdf">Zustand · JavaScript · HTML · CSS</text>
- <text x="24" y="148" font-size="20.5" font-weight="400" fill="#b9cbdf">Webpack · Rspack</text>
+ <text x="100" y="43" font-size="27" font-weight="630" fill="#b8aeff">Workflow editors</text>
+ <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">React · TypeScript · React Flow</text>
+ <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">Zustand · SSE · Virtualized lists</text>
 </g>
-<g transform="translate(0 185)">
+<g transform="translate(0 159)">
  <path d="M22 0H458" stroke="#2c3d50"/>
  <g transform="translate(14 8) scale(.89)" color="#79d7ff" style="--phase:-5.58s">
   <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g1)"/>
@@ -55,11 +54,11 @@
 <circle class="spark" cx="41" cy="28" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.16s"/><circle cx="41" cy="47" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
 <circle class="spark" cx="41" cy="47" r="3.7199999999999998" fill="currentColor" style="animation-delay:-4.7s"/>
  </g>
- <text x="100" y="43" font-size="27" font-weight="630" fill="#79d7ff">Models and agents</text>
- <text x="24" y="84" font-size="23" font-weight="500" fill="#e7effa">Python · PyTorch · LangGraph · MCP</text>
- <text x="24" y="119" font-size="20.5" font-weight="400" fill="#b9cbdf">LangChain · Computational imaging</text>
+ <text x="100" y="43" font-size="27" font-weight="630" fill="#79d7ff">Agent runtime</text>
+ <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">Node.js · NestJS · MCP</text>
+ <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">PostgreSQL · pgvector · Hybrid RAG</text>
 </g>
-<g transform="translate(0 333)">
+<g transform="translate(0 307)">
  <path d="M22 0H458" stroke="#2c3d50"/>
  <g transform="translate(14 8) scale(.89)" color="#77e6c4" style="--phase:-4.16s">
   <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g2)"/>
@@ -77,25 +76,24 @@
  <path d="M5 31H19 M65 21H80" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
 <path class="travel" d="M5 31H19 M65 21H80" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
  </g>
- <text x="100" y="43" font-size="27" font-weight="630" fill="#77e6c4">APIs and data</text>
- <text x="24" y="84" font-size="23" font-weight="500" fill="#e7effa">Node.js · NestJS · PostgreSQL · Redis</text>
- <text x="24" y="119" font-size="20.5" font-weight="400" fill="#b9cbdf">pgvector · Role-based access control</text>
+ <text x="100" y="43" font-size="27" font-weight="630" fill="#77e6c4">Java services</text>
+ <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">Java · MySQL · Redis · RocketMQ</text>
+ <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">Caffeine · Prometheus · Grafana</text>
 </g>
-<g transform="translate(0 481)">
+<g transform="translate(0 455)">
  <path d="M22 0H458" stroke="#2c3d50"/>
  <g transform="translate(14 8) scale(.89)" color="#ffc58f" style="--phase:-2.74s">
   <ellipse cx="42" cy="28" rx="54" ry="36" fill="url(#g3)"/>
-  <path d="M7 40H78 M19 40C37 40 21 14 40 14H52C70 14 57 40 75 40" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
-<path class="travel" d="M7 40H78 M19 40C37 40 21 14 40 14H52C70 14 57 40 75 40" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
-   <circle cx="14" cy="40" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="14" cy="40" r="3.7199999999999998" fill="currentColor" style="animation-delay:-6.54s"/><circle cx="40" cy="14" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="40" cy="14" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.62s"/><circle cx="54" cy="14" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="54" cy="14" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.16s"/><circle cx="72" cy="40" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
-<circle class="spark" cx="72" cy="40" r="3.7199999999999998" fill="currentColor" style="animation-delay:-4.24s"/>
-   <path d="M38 40h9m-6-4 5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M8 6V49H78 M8 22H78 M8 36H78" stroke="currentColor" opacity=".28" fill="none"/>
+   <path d="M9 42Q15 45 21 39T31 36C43 39 40 10 50 10S56 37 68 33L77 30" fill="none" stroke="currentColor" stroke-opacity=".46" stroke-width="1.5"/>
+<path class="travel" d="M9 42Q15 45 21 39T31 36C43 39 40 10 50 10S56 37 68 33L77 30" stroke="currentColor" fill="none" pathLength="100" stroke-width="2.5" stroke-linecap="round"/>
+   <circle cx="21" cy="39" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="21" cy="39" r="2.7199999999999998" fill="currentColor" style="animation-delay:-6.54s"/><circle cx="50" cy="10" r="4" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="50" cy="10" r="3.7199999999999998" fill="currentColor" style="animation-delay:-5.62s"/><circle cx="68" cy="33" r="3" fill="#102031" stroke="currentColor" stroke-width="1.7"/>
+<circle class="spark" cx="68" cy="33" r="2.7199999999999998" fill="currentColor" style="animation-delay:-4.7s"/>
  </g>
- <text x="100" y="43" font-size="27" font-weight="630" fill="#ffc58f">Clients and tools</text>
- <text x="24" y="84" font-size="23" font-weight="500" fill="#e7effa">SSE · WebSocket · Git · Diff and rollback</text>
- <text x="24" y="119" font-size="20.5" font-weight="400" fill="#b9cbdf">Exploring Rust and Tauri for desktop apps</text>
+ <text x="100" y="43" font-size="27" font-weight="630" fill="#ffc58f">Imaging</text>
+ <text x="24" y="84" font-size="24" font-weight="500" fill="#e7effa">Python · PyTorch</text>
+ <text x="24" y="119" font-size="21" font-weight="400" fill="#c2d3e8">Camera capture · Spectral reconstruction</text>
 </g>
 </svg>
