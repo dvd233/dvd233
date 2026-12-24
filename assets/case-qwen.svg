@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" color="#bdb2ff" role="img" aria-labelledby="title desc">
 <title id="title">Qwen Code · Merged PR #11300</title>
-<desc id="desc">If a post-checkout hook fails, rollback keeps the new branch when its tip has moved. It deletes the branch only if the tip still points to the starting commit. Upstream stars: <!--stars:QwenLM/qwen-code-->31.5k<!--/stars-->.</desc>
+<desc id="desc">If a post-checkout hook fails, rollback keeps the new branch when its tip has moved. It deletes the branch only if the tip still points to the starting commit. Upstream stars: <!--stars:QwenLM/qwen-code-->31.6k<!--/stars-->.</desc>
 <style>
   text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f1f6fc}
   .project{font-size:23px;font-weight:650;letter-spacing:-.5px}
