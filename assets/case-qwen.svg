@@ -3,18 +3,20 @@
 <desc id="desc">If a post-checkout hook fails, rollback keeps the new branch when its tip has moved. It deletes the branch only if the tip still points to the starting commit. Upstream stars: <!--stars:QwenLM/qwen-code-->31.6k<!--/stars-->.</desc>
 <style>
   text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f1f6fc}
-  .project{font-size:23px;font-weight:650;letter-spacing:-.5px}
+  .project{font-size:23px;font-weight:620;letter-spacing:-.5px}
   .pr{font-size:16px;fill:currentColor}
-  .caption{font-size:19px;font-weight:550;letter-spacing:-.28px}
+  .caption{font-size:18px;font-weight:550;letter-spacing:-.18px}
   .muted{fill:#b6c9dd}
   .code,.value{font-family:ui-monospace,Consolas,monospace}
   .value{font-size:25px;font-weight:600}
   .accent{fill:currentColor}
   path{fill:none;stroke-linejoin:round;stroke-linecap:round}
   .trace{stroke-dasharray:100;opacity:0}
+  .light{opacity:.46}
   @media (prefers-reduced-motion:no-preference){
-    #motion:target .trace{animation:draw 7.2s ease-in-out var(--at,0s) infinite}
-    #motion:target .result{animation:reveal 7.2s ease-in-out var(--at,0s) infinite backwards}
+    #motion:target .trace{animation:draw 6s ease-in-out var(--at,0s) infinite}
+    #motion:target .result{animation:reveal 6s ease-in-out var(--at,0s) infinite backwards}
+    #motion:target .light{animation:glow 6s ease-in-out 1.2s infinite}
   }
   @keyframes draw{
     0%{stroke-dashoffset:100;opacity:0}
@@ -22,14 +24,21 @@
     24%,46%{stroke-dashoffset:0;opacity:1}
     62%,100%{stroke-dashoffset:0;opacity:0}
   }
-  @keyframes reveal{0%,94%,100%{opacity:.7}7%,74%{opacity:1}}
+  @keyframes reveal{0%,94%,100%{opacity:.74}7%,74%{opacity:1}}
+  @keyframes glow{0%,70%,100%{opacity:.42}28%{opacity:.94}}
 </style>
-<rect x="2.5" y="2.5" width="415" height="209" rx="13" fill="#0a1422" stroke="#304358"/>
+<defs>
+  <radialGradient id="glow" cx="85%" cy="12%" r="88%">
+    <stop stop-color="#bdb2ff" stop-opacity=".17"/><stop offset="1" stop-color="#bdb2ff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="2.5" y="2.5" width="415" height="209" rx="15" fill="#09131f" stroke="#35465b"/>
+<rect class="light" x="3" y="3" width="414" height="208" rx="15" fill="url(#glow)"/>
 <g aria-hidden="true">
-  <text x="22" y="36" class="project">Qwen Code</text>
-  <text x="374" y="35" class="pr" text-anchor="end">Merged <tspan class="code" font-size="17">#11300</tspan></text>
+  <text x="22" y="37" class="project">Qwen Code</text>
+  <text x="374" y="36" class="pr" text-anchor="end">Merged <tspan class="code" font-size="17">#11300</tspan></text>
   <path d="M387 34l11-11m-11 0h11v11" stroke="currentColor" stroke-width="1.8"/>
-  <path d="M22 52H398M22 163H398" stroke="#2c4056"/>
+  <path d="M22 52H398" stroke="#304156"/>
   <path d="M50 107H65C89 107 82 127 110 127H246" stroke="#889eb6" stroke-width="1.8" stroke-dasharray="5 5"/>
   <path d="M50 107H65C89 107 82 127 110 127H246" class="trace" pathLength="100" stroke="#cad7eb" stroke-width="2" style="--at:3.6s"/>
   <path d="M50 107H65C89 107 82 87 110 87H246" stroke="currentColor" stroke-opacity=".47" stroke-width="1.5"/>
@@ -47,6 +56,7 @@
   </g>
   <path d="M254 121l12 12m0-12-12 12" stroke="#a4b7ce" stroke-width="2" class="result" style="--at:5.05s"/>
   <text x="272" y="133" class="muted">drop branch</text>
-  <text x="22" y="191" class="caption">Rollback keeps the hook’s commit.</text>
+  <path d="M24 181l4 5 10-12" stroke="currentColor" stroke-width="2.4"/>
+  <text x="48" y="187" class="caption">The new commit stays reachable.</text>
 </g>
 </svg>

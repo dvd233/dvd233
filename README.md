@@ -1,11 +1,11 @@
 <p align="center">
   <a id="dvd--ai-full-stack-engineer"></a><picture>
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 1280px)" srcset="assets/spectral-intro.svg" width="846" height="141">
-    <source media="(min-width: 1280px)" srcset="assets/spectral-intro.svg#motion" width="846" height="141">
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 1280px)" srcset="assets/spectral-intro.svg" width="846" height="131">
+    <source media="(min-width: 1280px)" srcset="assets/spectral-intro.svg#motion" width="846" height="131">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 1079px)" srcset="assets/spectral-intro-compact.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-intro.svg">
     <source media="(max-width: 1079px)" srcset="assets/spectral-intro-compact.svg#motion">
-    <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd · AI Full-Stack Engineer. I build Java services and React workflow editors.">
+    <img src="assets/spectral-intro.svg#motion" width="100%" align="top" alt="Hello, I’m dvd. AI Full-Stack Engineer. I build Java services and React workflow editors.">
   </picture><a name="hyperspectral-reconstruction-demo"></a><a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4"><picture>
     <source media="(prefers-reduced-motion: reduce) and (min-width: 1280px)" srcset="assets/spectral-film-still.webp" width="846" height="345">
     <source media="(min-width: 1280px)" srcset="assets/spectral-film.webp" width="846" height="345">
@@ -14,19 +14,19 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/spectral-film-still.webp">
     <source media="(max-width: 520px), (min-width: 768px) and (max-width: 816px)" srcset="assets/spectral-film-mobile.webp">
     <source media="(min-width: 521px) and (max-width: 767px), (min-width: 817px) and (max-width: 1079px)" srcset="assets/spectral-film-medium.webp">
-    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. Compare the camera view with the band where pixel (301, 324) has the strongest signal. The outline marks that band among 30 reconstructions.">
+    <img src="assets/spectral-film.webp" width="100%" align="top" alt="Play the hyperspectral reconstruction demo. The camera view, peak band and spectrum follow pixel (301, 324). The outline tracks the strongest of 30 bands.">
   </picture></a>
 </p>
 
 [**Play**](https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) · [Agents](#user-content-selected-engineering-work) · [Stack](#user-content-tech-stack) · [中文作品集](https://dvd233.github.io/read/) · [Mail](#user-content-contact)
 
-I developed a lightweight model that reconstructs **30 spectral bands from one camera frame**. I prepared the dataset and built desktop tools to capture images, plot a pixel’s spectrum and save the results.<br>
+I built a lightweight model that reconstructs **30 spectral bands from a single camera frame**. I prepared the dataset and built desktop tools to capture images, plot a pixel’s spectrum and save the results.<br>
 <sub>Earlier private prototype · public demo. The source code and data remain private.</sub>
 
 <details>
-<summary><strong>Compare the same pixel</strong> · 650&nbsp;nm and 540&nbsp;nm</summary>
+<summary><strong>Follow one pixel</strong> · 650&nbsp;nm to 540&nbsp;nm</summary>
 
-At pixel `(301, 324)`, the peak shifts from **650&nbsp;nm** on the red figure at 1.46 s to **540&nbsp;nm** on the green tile at 4.13 s.
+Watch the scene change under the crosshair at `(301, 324)`. The signal peaks at **650&nbsp;nm** on the red figure and **540&nbsp;nm** on the green tile.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/dvd233/dvd233@23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4#t=1.46"><picture>
@@ -37,7 +37,7 @@ At pixel `(301, 324)`, the peak shifts from **650&nbsp;nm** on the red figure at
     <img src="assets/sample-540.webp" width="49%" alt="At 4.13 seconds, compare the camera frame and pixel spectrum with the 540 and 650 nm reconstructions below. The peak is at 540 nm. Play from this point."></picture></a>
 </p>
 
-Each outline marks the band with the strongest signal at that pixel. Select either image to play the recording from that point.
+Select the red figure at **1.46 s** or the green tile at **4.13 s** to play the recording from that moment. The outline marks the strongest band in each frame.
 
 [Full-size still](https://github.com/dvd233/dvd233/blob/cb92e3eb0c7bacf655d355e856b35d2cde9550f4/assets/demo-poster-1920x1080.png) · [GitHub animation · 23.4 MiB](https://github.com/dvd233/dvd233/blob/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-loop.webp) · [Download MP4 · 3.45 MiB](https://github.com/dvd233/dvd233/raw/23d05a9d5212d37684a810c4c28137d881070098/assets/demo-sanitized-1080p60-muted.mp4) (1080p, 60 fps, silent)
 
@@ -45,13 +45,13 @@ Each outline marks the band with the strongest signal at that pixel. Select eith
 
 ## <a id="selected-engineering-work"></a>Agent reliability
 
-A `post-checkout` hook can commit, then fail. I fixed **[Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300)** to keep the branch if its tip moved. [Rollback&nbsp;test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676)
+**When should a tool stay connected?** In [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500), I fixed MCP discovery for servers that lack an optional method. HTTP 400 with JSON-RPC `-32601` keeps the tools available. HTTP 401 still disconnects the client. [Connection tests](https://github.com/QwenLM/qwen-code/blob/5f412d2e1db7b47c2f5bb5c796366aadac4bea30/packages/core/src/tools/mcp-client.test.ts#L909-L1072) · [Try three cases in Chinese](https://dvd233.github.io/read/#agent)
 
-An [upstream report generated with Claude Code](https://github.com/QwenLM/qwen-code/pull/11300#issuecomment-5589705907) compares 21 cases in real Git repositories. In 9 cases, the old rollback left a commit without a branch. The fix kept it reachable.
+**Which branch can the agent safely delete?** A `post-checkout` hook can commit and then fail. I changed [Qwen Code](https://github.com/QwenLM/qwen-code/pull/11300) to keep the new branch if its tip moved. [Rollback test](https://github.com/QwenLM/qwen-code/blob/d670d47efe3d7af65ccf152ce2954782edfbbf6c/packages/core/src/utils/git-branches.test.ts#L652-L676) · [Comparison of 21 cases, generated with Claude Code](https://github.com/QwenLM/qwen-code/pull/11300#issuecomment-5589705907)
 
-I also fixed **[MCP discovery](https://github.com/QwenLM/qwen-code/pull/12500)** in Qwen Code. Tools stay available when a legacy server lacks an optional method. Authentication failures and connection resets still trigger a disconnect. [Connection tests](https://github.com/QwenLM/qwen-code/blob/5f412d2e1db7b47c2f5bb5c796366aadac4bea30/packages/core/src/tools/mcp-client.test.ts#L909-L1072) · [Interactive example in Chinese](https://dvd233.github.io/read/#agent)
+**What if trace export fails?** In [Alibaba LoongSuite JS](https://github.com/alibaba/loongsuite-js/pull/66), a failed export could interrupt the `agent_end` handler. I used Codex to catch and log the error so trace cleanup can finish. [Immediate and deferred export tests](https://github.com/alibaba/loongsuite-js/blob/355f72bd634d6be2449a5168409020ec2a4eb91c/opentelemetry-instrumentation-openclaw/test/agent-end-stale-close.test.ts#L199-L283)
 
-### Merged fixes and tests
+### Merged fixes and regression tests
 
 <p align="center">
   <a href="https://github.com/agentic-ai-java/argi/pull/114"><picture>
@@ -84,17 +84,17 @@ I also fixed **[MCP discovery](https://github.com/QwenLM/qwen-code/pull/12500)**
     <img src="assets/case-request.svg#motion" width="49%" alt="Ant Design X, merged PR #2066. A JSON error ends the current request. If request B has already started, an error from A leaves B active."></picture></a>
 </p>
 
-- After a JSON round trip, **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when sorting Java `Integer` and `Long` values together. With AI assistance, I switched to exact `BigInteger` comparisons. [Sorting tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
-- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** dropped four quantities during PDF cleanup. My AI-assisted fix uses the table layout to keep those values while filtering out page numbers. [PDF tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
-- In **[Ant Design X](https://github.com/ant-design/x/pull/2066)**, I checked the request signal so a late error from A can’t clear B’s loading state. [Overlap test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151) · [Follow-up](https://github.com/ant-design/x/pull/2066#issuecomment-6191215436)
+- **[ARGI](https://github.com/agentic-ai-java/argi/pull/114)** could throw `ClassCastException` when JSON decoding produced both `Integer` and `Long` values. With AI assistance, I switched to exact `BigInteger` comparisons. [Sorting tests](https://github.com/agentic-ai-java/argi/blob/317e6ba166d7b28242aea78ba8cd88758bbf8103/argi-graph-core/src/test/java/io/github/agentic/ai/graph/store/stores/BaseStoreIntegralSortingTest.java#L66-L95)
+- **[WeKnora](https://github.com/Tencent/WeKnora/pull/3228)** removed four rows from a PDF table. My AI-assisted fix uses the column layout to distinguish quantities from page numbers. [PDF tests](https://github.com/Tencent/WeKnora/blob/735eeb1f2db4a9fe7fec34aa0a961cbcc8da9f71/docreader/tests/test_pdf_router.py#L638-L648)
+- **[Ant Design X](https://github.com/ant-design/x/pull/2066)** could leave a failed request spinning. I checked the request signal so an error ends its own loading state without interrupting a newer request. [Overlap test](https://github.com/ant-design/x/blob/9077193f1a492ad060d847fd2dbd16061c90f546/packages/x-sdk/src/x-request/__test__/json-state.test.ts#L123-L151) · [Follow-up](https://github.com/ant-design/x/pull/2066#issuecomment-6191215436)
 
 [29 selected projects](#user-content-selected-projects) · [Open proposals](#user-content-open-pull-requests)
 
 ## Tech stack
 
-In a **Java service**, I grouped related writes in MySQL transactions and reserved stock in Redis. I made the RocketMQ consumer idempotent so a repeated message couldn’t issue a second reward.
+In a **Java service**, I grouped related writes in a single MySQL transaction. In a separate rewards service, I reserved stock in Redis and made the RocketMQ consumer idempotent so a retry could not issue a second reward.
 
-I built a **React Flow editor** that checks connections before a workflow runs. A NestJS service executes the graph and streams progress to the editor over SSE.
+I built a **React Flow editor** that validates connections before a run. A NestJS service schedules the nodes and streams progress back to the editor over SSE.
 
 <p align="center">
   <picture>
@@ -109,7 +109,7 @@ I built a **React Flow editor** that checks connections before a workflow runs. 
   </picture>
 </p>
 
-In two [FlowGram editor demos](https://github.com/bytedance/flowgram.ai/pull/1223), I fixed an ID collision that could turn a pasted edge into a self-loop. The [upstream review](https://github.com/bytedance/flowgram.ai/pull/1223#pullrequestreview-5486303999) reports six passing tests per demo.
+In two [FlowGram demos](https://github.com/bytedance/flowgram.ai/pull/1223), pasted nodes could share an ID, turning a connection into a self-loop. I fixed the paste logic to reserve each ID as it was assigned. The [upstream review](https://github.com/bytedance/flowgram.ai/pull/1223#pullrequestreview-5486303999) reports six passing tests per demo.
 
 <details>
 <summary>Coding agents and integrations</summary>
@@ -133,11 +133,11 @@ In two [FlowGram editor demos](https://github.com/bytedance/flowgram.ai/pull/122
 
 ### <a id="selected-projects"></a>Merged contributions
 
-- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) checks both the HTTP status and the JSON-RPC error code. With `-32601`, HTTP 400 can mean an optional method is missing. HTTP 401 still triggers a disconnect.
+- [Qwen Code](https://github.com/QwenLM/qwen-code/pull/12500) keeps working tools available when a legacy MCP server lacks an optional method.
 - [ARGI](https://github.com/agentic-ai-java/argi/pull/114) sorts mixed Java integer types in either direction, even when values exceed `Long.MAX_VALUE`.
-- [SuperSonic](https://github.com/tencentmusic/supersonic/pull/2443) now uses the directory containing `hanlp.properties` as the base for dictionary backups. Without that file, it uses the working directory.
+- [SuperSonic](https://github.com/tencentmusic/supersonic/pull/2443) saves dictionary backups relative to `hanlp.properties`. If the file is missing, it uses the working directory.
 
-Expand a topic for the patches, tests and details of AI assistance. Stars belong to the upstream projects.
+Expand a topic for individual patches, tests and AI assistance disclosures. Stars belong to each upstream project.
 
 <details>
 <summary><strong>AI agents and Java services</strong> · Qwen Code, ARGI, SuperSonic, WeKnora</summary>
@@ -190,7 +190,7 @@ Kept all four values in a PDF quantity column during text extraction <a href="ht
 <summary><strong>Developer tools and agent memory</strong> · open-code-review, AgentScope, TeamAI CLI, OpenViking</summary>
 
 <p><a href="https://github.com/alibaba/open-code-review" title="alibaba/open-code-review"><img src="assets/project/alibaba--open-code-review.svg" width="213" height="26" align="absmiddle" alt="alibaba/open-code-review"></a> &nbsp;<a href="https://github.com/alibaba/open-code-review" title="Upstream stars for alibaba/open-code-review"><kbd>⭐ <!--stars:alibaba/open-code-review-->61.0k<!--/stars--></kbd></a><br>
-Made report writes atomic so a failed update leaves the previous report intact <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
+Wrote each report to a temporary file in the same directory, then replaced the old report atomically <a href="https://github.com/alibaba/open-code-review/pull/1160" title="alibaba/open-code-review#1160"><kbd>#1160</kbd></a>.</p>
 
 <details>
 <summary>4 more PRs · configuration, templates and viewer</summary>
@@ -223,7 +223,7 @@ Added <code>push --branch</code> and stopped the push if refreshing the team rep
 
 <ul>
   <li>Kept configuration changes on the branch selected for a push <a href="https://github.com/Tencent/teamai-cli/pull/820" title="Tencent/teamai-cli#820"><kbd>#820</kbd></a>.</li>
-  <li>Added opt-in DeepSeek Harness hooks with uninstall cleanup <a href="https://github.com/Tencent/teamai-cli/pull/689" title="Tencent/teamai-cli#689"><kbd>#689</kbd></a>.</li>
+  <li>Added opt-in DeepSeek Harness hooks that preserve unrelated entries and remove the generated bridge on uninstall <a href="https://github.com/Tencent/teamai-cli/pull/689" title="Tencent/teamai-cli#689"><kbd>#689</kbd></a>.</li>
   <li>Propagated file deletions during a push <a href="https://github.com/Tencent/teamai-cli/pull/651" title="Tencent/teamai-cli#651"><kbd>#651</kbd></a> and preserved namespaced rule destinations <a href="https://github.com/Tencent/teamai-cli/pull/654" title="Tencent/teamai-cli#654"><kbd>#654</kbd></a>.</li>
   <li>Pulled shared root instructions <a href="https://github.com/Tencent/teamai-cli/pull/653" title="Tencent/teamai-cli#653"><kbd>#653</kbd></a> and anchored project-relative documentation paths <a href="https://github.com/Tencent/teamai-cli/pull/652" title="Tencent/teamai-cli#652"><kbd>#652</kbd></a>.</li>
   <li>Cleaned up OpenCode hook listeners <a href="https://github.com/Tencent/teamai-cli/pull/688" title="Tencent/teamai-cli#688"><kbd>#688</kbd></a> and preserved additional roles selected during initialization <a href="https://github.com/Tencent/teamai-cli/pull/765" title="Tencent/teamai-cli#765"><kbd>#765</kbd></a>.</li>
@@ -232,7 +232,7 @@ Added <code>push --branch</code> and stopped the push if refreshing the team rep
 </details>
 
 <p><a href="https://github.com/volcengine/OpenViking" title="volcengine/OpenViking"><img src="assets/project/volcengine--openviking.svg" width="189" height="26" align="absmiddle" alt="volcengine/OpenViking"></a> &nbsp;<a href="https://github.com/volcengine/OpenViking" title="Upstream stars for volcengine/OpenViking"><kbd>⭐ <!--stars:volcengine/OpenViking-->44.1k<!--/stars--></kbd></a><br>
-AI agents generated this entire patch. It restored memory injection in DeepSeek Harness while keeping older sessions readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
+AI agents generated this entire patch. It restored memory injection in DeepSeek Harness and kept older session tags readable <a href="https://github.com/volcengine/OpenViking/pull/5318" title="volcengine/OpenViking#5318"><kbd>#5318</kbd></a>.</p>
 
 <details>
 <summary>Memory replay diagram and two more AI-generated PRs</summary>
@@ -260,7 +260,7 @@ AI agents generated this entire patch. It restored memory injection in DeepSeek 
 Fixed a stuck loading indicator after a JSON business error. The fix checks which request failed before clearing the loading state.</p>
 
 <p><a href="https://github.com/NervJS/taro" title="NervJS/taro"><img src="assets/project/nervjs--taro.svg" width="107" height="26" align="absmiddle" alt="NervJS/taro"></a> &nbsp;<a href="https://github.com/NervJS/taro" title="Upstream stars for NervJS/taro"><kbd>⭐ <!--stars:NervJS/taro-->37.8k<!--/stars--></kbd></a><br>
-Emitted a stylesheet for each mini-program page when Vite deduplicated identical CSS <a href="https://github.com/NervJS/taro/pull/19492" title="NervJS/taro#19492"><kbd>#19492</kbd></a>.</p>
+Restored a separate stylesheet for each mini-program page when Vite combined identical CSS <a href="https://github.com/NervJS/taro/pull/19492" title="NervJS/taro#19492"><kbd>#19492</kbd></a>.</p>
 
 <details>
 <summary>7 more PRs · components, mini-programs and React Native</summary>
@@ -431,8 +431,8 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 | ☕ **Java backend** | [agentic-ai-java/argi](https://github.com/agentic-ai-java/argi) · [tencentmusic/supersonic](https://github.com/tencentmusic/supersonic) | `2 merged` | Exact integer sorting after JSON deserialization and dictionary backup paths |
 | 🎓 **Interactive learning tooling** | [grafana/grafana-pathfinder-app](https://github.com/grafana/grafana-pathfinder-app) | `31 PRs · 31 merged` | Block editor bulk actions, coda VM lifecycle, docs retrieval, Windows check-runner fixes, linting and end-to-end tests |
 | 🏙️ **Civic data delivery** | [open-city-ai/haidian](https://github.com/open-city-ai/haidian) | `28 PRs · 27 merged` | Structured submissions, geometry sources, deterministic artifacts, review semantics, and a CJK font screenshot regression |
-| 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged · 1 open` | Merged fixes cover Windows compatibility, streamed tool results, rollback and MCP discovery. The open proposal explains why a saved model is unavailable |
-| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) | `17 merged · 5 open` | Chat input, request state, stacked modals, [React ref types](https://github.com/alibaba/hooks/pull/2956), infinite scrolling and [Nuxt UI examples for coding agents](https://github.com/nuxt/ui/pull/6937) |
+| 🤖 **AI agent systems** | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | `10 merged` | Windows compatibility, streamed tool results, Git rollback and MCP discovery |
+| 🧩 **Frontend component ecosystems** | [ant-design/ant-design](https://github.com/ant-design/ant-design) · [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) · [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) · [alibaba/hooks](https://github.com/alibaba/hooks) · [nuxt/ui](https://github.com/nuxt/ui) · [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) · [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) · [mui/material-ui](https://github.com/mui/material-ui) · [ant-design/x](https://github.com/ant-design/x) · [radix-ui/primitives](https://github.com/radix-ui/primitives) | `18 merged · 5 open` | [Toast swipes after pointer capture loss](https://github.com/radix-ui/primitives/pull/4142), [threshold tests](https://github.com/radix-ui/primitives/blob/341a1ca2c21e0cc35322f4d3cae8d5d0e80be0b9/packages/react/toast/src/toast.test.tsx#L329-L373), chat input, request state, stacked modals, [React ref types](https://github.com/alibaba/hooks/pull/2956), infinite scrolling and [Nuxt UI examples for coding agents](https://github.com/nuxt/ui/pull/6937) |
 | 🔍 **Code review tooling** | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | `6 PRs · 5 merged` | Added Pug and Jinja support, made report writes atomic, preserved unknown configuration fields and wrapped long text on mobile |
 | 🔐 **AI safety & evaluation** | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) · [wandb/rai-toolkit](https://github.com/wandb/rai-toolkit) | `2 merged` | Restoring the feedback dialog after confirmation and passing explicit options to adapters |
 | 🛠️ **Web & build tooling** | [pnpm/pnpm](https://github.com/pnpm/pnpm) · [crxjs/chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) · [storybookjs/storybook](https://github.com/storybookjs/storybook) · [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) · [web-infra-dev/rsdoctor](https://github.com/web-infra-dev/rsdoctor) · [ant-design/ant-design-cli](https://github.com/ant-design/ant-design-cli) | `7 merged · 1 open` | Merged fixes cover JSX, software bills of materials, source maps, bundle sizes and module resolution. A byte order mark parsing fix remains open |
@@ -447,7 +447,7 @@ The repository accepted the package for intake. It contains offline HTML and PDF
 
 ### Open pull requests
 
-These proposals were open on 22 December 2026. [See all open upstream PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Advd233+is%3Apublic+-user%3Advd233&type=pullrequests)
+These proposals were open on 26 December 2026. [See all open upstream PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Advd233+is%3Apublic+-user%3Advd233&type=pullrequests)
 
 <details>
   <summary><strong>Kimi Agent SDK, DeepSeek Recipe and GLM-OCR · 3 open PRs</strong></summary>
@@ -459,7 +459,7 @@ These proposals were open on 22 December 2026. [See all open upstream PRs](https
 </details>
 
 <details>
-  <summary><strong>AI agents and retrieval · 14 open PRs</strong></summary>
+  <summary><strong>AI agents and retrieval · 13 open PRs</strong></summary>
 
   - [TencentCloud/TencentDB-Agent-Memory#1173](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1173) · Honor <code>recordIds</code> filtering in the SQLite L1 query path.
   - [TencentCloud/TencentDB-Agent-Memory#1172](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1172) · Allow a fresh initialization after a failed attempt or a store closure.
@@ -472,7 +472,6 @@ These proposals were open on 22 December 2026. [See all open upstream PRs](https
   - [bytedance/UI-TARS-desktop#1959](https://github.com/bytedance/UI-TARS-desktop/pull/1959) · Add default search exclusions to the MCP filesystem server.
   - [bytedance/UI-TARS-desktop#1958](https://github.com/bytedance/UI-TARS-desktop/pull/1958) · Await asynchronous ADB device actions.
   - [bytedance/UI-TARS-desktop#1957](https://github.com/bytedance/UI-TARS-desktop/pull/1957) · Free the agent server’s stream slot if startup fails.
-  - [QwenLM/qwen-code#12484](https://github.com/QwenLM/qwen-code/pull/12484) · Explain why a saved `qwen-oauth` model is no longer available.
   - [Tencent/WeKnora#3592](https://github.com/Tencent/WeKnora/pull/3592) · Prevent large spreadsheet preview crashes.
   - [Tencent/WeKnora#3499](https://github.com/Tencent/WeKnora/pull/3499) · Accept SQL uploads and route them through MarkItDown.
 </details>
@@ -487,10 +486,9 @@ These proposals were open on 22 December 2026. [See all open upstream PRs](https
 </details>
 
 <details>
-  <summary><strong>Frontend platforms and tooling · 6 open PRs</strong></summary>
+  <summary><strong>Frontend platforms and tooling · 5 open PRs</strong></summary>
 
   - [TanStack/router#8283](https://github.com/TanStack/router/pull/8283) · Reject unsuccessful JSON responses from server functions. An AI agent wrote this proposal and I reviewed it.
-  - [radix-ui/primitives#4142](https://github.com/radix-ui/primitives/pull/4142) · Finish toast swipes when pointer capture is lost.
   - [adobe/react-spectrum#10629](https://github.com/adobe/react-spectrum/pull/10629) · Use the document viewport for page-scrolling LoadMoreItems.
   - [adobe/react-spectrum#10619](https://github.com/adobe/react-spectrum/pull/10619) · Support disabling entire listboxes.
   - [adobe/react-spectrum#10596](https://github.com/adobe/react-spectrum/pull/10596) · Preserve the active FocusScope when a sibling unmounts.
@@ -499,7 +497,7 @@ These proposals were open on 22 December 2026. [See all open upstream PRs](https
 
 ### Full footprint
 
-The PR total includes closed, unmerged requests. Star counts belong to the upstream projects.
+The total counts every public PR I opened outside my own repositories, including those closed without a merge. Stars belong to the upstream projects.
 
 <!--START_SECTION:oss-footprint-->
 | Project | ⭐ | PRs | ✅ Merged | 🚀 Open |

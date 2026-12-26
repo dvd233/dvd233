@@ -3,18 +3,20 @@
 <desc id="desc">Request B starts before A returns a JSON business error. A finishes with success: false. B keeps its loading state until its own response arrives.</desc>
 <style>
   text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f1f6fc}
-  .project{font-size:23px;font-weight:650;letter-spacing:-.5px}
+  .project{font-size:23px;font-weight:620;letter-spacing:-.5px}
   .pr{font-size:16px;fill:currentColor}
-  .caption{font-size:19px;font-weight:550;letter-spacing:-.28px}
+  .caption{font-size:18px;font-weight:550;letter-spacing:-.18px}
   .muted{fill:#b6c9dd}
   .code,.value{font-family:ui-monospace,Consolas,monospace}
   .value{font-size:25px;font-weight:600}
   .accent{fill:currentColor}
   path{fill:none;stroke-linejoin:round;stroke-linecap:round}
   .trace{stroke-dasharray:100;opacity:0}
+  .light{opacity:.46}
   @media (prefers-reduced-motion:no-preference){
-    #motion:target .trace{animation:draw 7.2s ease-in-out var(--at,0s) infinite}
-    #motion:target .result{animation:reveal 7.2s ease-in-out var(--at,0s) infinite backwards}
+    #motion:target .trace{animation:draw 6s ease-in-out var(--at,0s) infinite}
+    #motion:target .result{animation:reveal 6s ease-in-out var(--at,0s) infinite backwards}
+    #motion:target .light{animation:glow 6s ease-in-out 1.2s infinite}
     #motion:target .spinner{transform-origin:287px 131px;animation:spin 1.6s linear .83s infinite}
     @keyframes spin{to{transform:rotate(360deg)}}
   }
@@ -24,14 +26,21 @@
     24%,46%{stroke-dashoffset:0;opacity:1}
     62%,100%{stroke-dashoffset:0;opacity:0}
   }
-  @keyframes reveal{0%,94%,100%{opacity:.7}7%,74%{opacity:1}}
+  @keyframes reveal{0%,94%,100%{opacity:.74}7%,74%{opacity:1}}
+  @keyframes glow{0%,70%,100%{opacity:.42}28%{opacity:.94}}
 </style>
-<rect x="2.5" y="2.5" width="415" height="209" rx="13" fill="#0a1422" stroke="#304358"/>
+<defs>
+  <radialGradient id="glow" cx="85%" cy="12%" r="88%">
+    <stop stop-color="#79d7ff" stop-opacity=".17"/><stop offset="1" stop-color="#79d7ff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="2.5" y="2.5" width="415" height="209" rx="15" fill="#09131f" stroke="#35465b"/>
+<rect class="light" x="3" y="3" width="414" height="208" rx="15" fill="url(#glow)"/>
 <g aria-hidden="true">
-  <text x="22" y="36" class="project">Ant Design X</text>
-  <text x="374" y="35" class="pr" text-anchor="end">Merged <tspan class="code" font-size="17">#2066</tspan></text>
+  <text x="22" y="37" class="project">Ant Design X</text>
+  <text x="374" y="36" class="pr" text-anchor="end">Merged <tspan class="code" font-size="17">#2066</tspan></text>
   <path d="M387 34l11-11m-11 0h11v11" stroke="currentColor" stroke-width="1.8"/>
-  <path d="M22 52H398M22 163H398" stroke="#2c4056"/>
+  <path d="M22 52H398" stroke="#304156"/>
   <defs>
     <pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(32)">
       <path d="M2 0V7" stroke="currentColor" stroke-width="2.5"/>
@@ -49,6 +58,7 @@
   <text x="397" y="88" class="code" text-anchor="end">success: false</text>
   <circle cx="287" cy="131" r="9" class="spinner" stroke="currentColor" stroke-width="3" stroke-dasharray="35 32" fill="none" stroke-linecap="round"/>
   <text x="307" y="137" class="code accent">loading</text>
-  <text x="22" y="191" class="caption">Request B stays active when A fails.</text>
+  <path d="M24 181l4 5 10-12" stroke="currentColor" stroke-width="2.4"/>
+  <text x="48" y="187" class="caption">B keeps loading when A fails.</text>
 </g>
 </svg>
