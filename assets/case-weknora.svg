@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="motion" width="420" height="214" viewBox="0 0 420 214" color="#77e6c4" role="img" aria-labelledby="title desc">
 <title id="title">WeKnora · Merged PR #3228</title>
-<desc id="desc">PDF cleanup keeps the four numeric rows under Quantity (124, 237, 68, 91) while filtering page numbers. Upstream stars: <!--stars:Tencent/WeKnora-->40.0k<!--/stars-->.</desc>
+<desc id="desc">PDF cleanup keeps the four numeric rows under Quantity (124, 237, 68, 91) while filtering page numbers. Upstream stars: <!--stars:Tencent/WeKnora-->40.1k<!--/stars-->.</desc>
 <style>
   text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f1f6fc}
   .project{font-size:23px;font-weight:620;letter-spacing:-.5px}
